@@ -62,6 +62,18 @@
     "en"
    ],
    "status": "published"
+  },
+  "2026-11-16": {
+   "items": [
+    "arxiv:2611.15603",
+    "arxiv:2611.14158",
+    "arxiv:2611.11839"
+   ],
+   "languages": [
+    "zh",
+    "en"
+   ],
+   "status": "published"
   }
  },
  "items": {
@@ -84,6 +96,29 @@
    "title": "Agentic cheminformatics with Google Antigravity",
    "track": "main",
    "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/"
+  },
+  "//github.com/emdgroup/baybe/releases/tag/0.15.1": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-11",
+   "rejected_by": [
+    "floor:relevance"
+   ],
+   "score": 3.2,
+   "status": "screened",
+   "title": "emdgroup/baybe released 0.15.1",
+   "track": "rejected",
+   "url": "https://github.com/emdgroup/baybe/releases/tag/0.15.1"
+  },
+  "//github.com/emdgroup/baybe/releases/tag/0.15.2": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-13",
+   "score": 4.8,
+   "status": "screened",
+   "title": "emdgroup/baybe released 0.15.2",
+   "track": "main",
+   "url": "https://github.com/emdgroup/baybe/releases/tag/0.15.2"
   },
   "//www.cell.com/matter/fulltext/S2590-2385(26)00455-8?rss=yes": {
    "first_seen": "2026-11-09",
@@ -177,6 +212,16 @@
    "track": "main",
    "url": "https://www.nature.com/articles/s41524-026-02364-8"
   },
+  "//www.nature.com/articles/s41524-026-02366-6": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-10",
+   "score": 4.1,
+   "status": "screened",
+   "title": "Aligning heterogeneous DFT datasets: a graph neural network approach to cross-functional formation energies",
+   "track": "main",
+   "url": "https://www.nature.com/articles/s41524-026-02366-6"
+  },
   "//www.nature.com/articles/s41524-026-02383-5": {
    "first_seen": "2026-11-09",
    "last_seen": "2026-11-09",
@@ -186,6 +231,16 @@
    "title": "Impact of the glass transition temperature on Li-ion diffusion in amorphous alloy anodes via machine learning",
    "track": "main",
    "url": "https://www.nature.com/articles/s41524-026-02383-5"
+  },
+  "//www.nature.com/articles/s41524-026-02384-4": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-12",
+   "score": 4.2,
+   "status": "screened",
+   "title": "Generative inverse estimation of 3D atomic coordination from near-edge spectra via equivariant diffusion models",
+   "track": "main",
+   "url": "https://www.nature.com/articles/s41524-026-02384-4"
   },
   "//www.nature.com/articles/s41524-026-02385-3": {
    "first_seen": "2026-11-09",
@@ -350,6 +405,21 @@
    "track": "rejected",
    "url": "https://www.plasticstoday.com/automation/why-automation-demand-is-rising-as-factories-downsize"
   },
+  "//www.plasticstoday.com/industry-trends/ai-testing-gaps-threaten-plastics-plant-safety": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-09",
+   "rejected_by": [
+    "gate:new_information",
+    "gate:traceable",
+    "floor:relevance"
+   ],
+   "score": 1.9,
+   "status": "screened",
+   "title": "AI Testing Gaps Threaten Plastics Plant Safety",
+   "track": "rejected",
+   "url": "https://www.plasticstoday.com/industry-trends/ai-testing-gaps-threaten-plastics-plant-safety"
+  },
   "//www.plasticstoday.com/industry-trends/fakuma-round-table-charts-path-to-resilient-growth": {
    "first_seen": "2026-10-19",
    "last_seen": "2026-10-19",
@@ -382,6 +452,22 @@
    "track": "rejected",
    "url": "https://www.plasticstoday.com/industry-trends/plastics-deserve-credit-the-public-narrative-denies"
   },
+  "//www.plasticstoday.com/industry-trends/us-reshoring-jobs-hit-247-000-in-2025": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-09",
+   "rejected_by": [
+    "gate:domain_link",
+    "gate:new_information",
+    "gate:traceable",
+    "floor:relevance"
+   ],
+   "score": 1.0,
+   "status": "screened",
+   "title": "US Reshoring Jobs Hit 247,000 in 2025",
+   "track": "rejected",
+   "url": "https://www.plasticstoday.com/industry-trends/us-reshoring-jobs-hit-247-000-in-2025"
+  },
   "//www.plasticstoday.com/injection-molding/aim-processing-acquires-wisconsin-molder-retlaw": {
    "first_seen": "2026-11-02",
    "last_seen": "2026-11-02",
@@ -396,6 +482,16 @@
    "title": "AIM Processing Acquires Wisconsin Molder Retlaw",
    "track": "rejected",
    "url": "https://www.plasticstoday.com/injection-molding/aim-processing-acquires-wisconsin-molder-retlaw"
+  },
+  "//www.plasticstoday.com/injection-molding/engel-s-smart-software-helps-bic-stretch-thin-engineering-resources": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-13",
+   "score": 4.4,
+   "status": "screened",
+   "title": "Engel's Smart Software Helps BIC Stretch Thin Engineering Resources",
+   "track": "main",
+   "url": "https://www.plasticstoday.com/injection-molding/engel-s-smart-software-helps-bic-stretch-thin-engineering-resources"
   },
   "//www.plasticstoday.com/injection-molding/engel-showcases-ai-precision-molding-at-plastimagen-2026": {
    "first_seen": "2026-11-02",
@@ -503,6 +599,22 @@
    "track": "rejected",
    "url": "https://www.plasticstoday.com/medical/fibra-launches-smart-underwear-for-reproductive-health"
   },
+  "//www.plasticstoday.com/medical/medical-device-outsourcing-m-a-surges-on-specialization-push": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-10",
+   "rejected_by": [
+    "gate:domain_link",
+    "gate:new_information",
+    "gate:traceable",
+    "floor:relevance"
+   ],
+   "score": 0.8,
+   "status": "screened",
+   "title": "Medical Device Outsourcing M&A Surges on Specialization Push",
+   "track": "rejected",
+   "url": "https://www.plasticstoday.com/medical/medical-device-outsourcing-m-a-surges-on-specialization-push"
+  },
   "//www.plasticstoday.com/packaging/emerson-showcases-advanced-packaging-automation-at-pack-expo": {
    "first_seen": "2026-10-11",
    "last_seen": "2026-10-11",
@@ -535,6 +647,22 @@
    "track": "rejected",
    "url": "https://www.plasticstoday.com/packaging/pack-expo-draws-record-crowds-to-chicago"
   },
+  "//www.plasticstoday.com/resin-pricing/valor-material-handling-partners-with-rainbow-dynamics-on-robotics": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-09",
+   "rejected_by": [
+    "gate:domain_link",
+    "gate:new_information",
+    "gate:traceable",
+    "floor:relevance"
+   ],
+   "score": 1.2,
+   "status": "screened",
+   "title": "Valor Material Handling Partners With Rainbow Dynamics on Robotics",
+   "track": "rejected",
+   "url": "https://www.plasticstoday.com/resin-pricing/valor-material-handling-partners-with-rainbow-dynamics-on-robotics"
+  },
   "//www.plasticstoday.com/sustainability/plastic-circularity-faces-real-but-solvable-barriers": {
    "first_seen": "2026-11-02",
    "last_seen": "2026-11-02",
@@ -549,6 +677,22 @@
    "title": "Plastic Circularity Faces Real but Solvable Barriers",
    "track": "rejected",
    "url": "https://www.plasticstoday.com/sustainability/plastic-circularity-faces-real-but-solvable-barriers"
+  },
+  "//www.plasticstoday.com/workforce-training/plastics-manufacturers-reinvent-shift-work-for-retention": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-12",
+   "rejected_by": [
+    "gate:domain_link",
+    "gate:new_information",
+    "gate:traceable",
+    "floor:relevance"
+   ],
+   "score": 1.5,
+   "status": "screened",
+   "title": "Plastics Manufacturers Reinvent Shift Work for Retention",
+   "track": "rejected",
+   "url": "https://www.plasticstoday.com/workforce-training/plastics-manufacturers-reinvent-shift-work-for-retention"
   },
   "//www.therobotreport.com/agco-to-deploy-agility-digit-humanoid-in-kansas-factory": {
    "first_seen": "2026-10-26",
@@ -636,6 +780,35 @@
    "track": "rejected",
    "url": "https://www.therobotreport.com/boston-dynamics-appoints-former-amazon-executive-rohit-prasad-new-ceo/"
   },
+  "//www.therobotreport.com/can-ai-agents-program-industrial-robots-without-training-data-berkeley-says-yes": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-11",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 3.6,
+   "status": "screened",
+   "title": "Can AI agents program industrial robots without training data? Berkeley says yes",
+   "track": "rejected",
+   "url": "https://www.therobotreport.com/can-ai-agents-program-industrial-robots-without-training-data-berkeley-says-yes/"
+  },
+  "//www.therobotreport.com/dynamic-creatures-partners-sixth-wall-studio-bring-hasbro-characters-life-with-robots": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-10",
+   "rejected_by": [
+    "gate:domain_link",
+    "gate:new_information",
+    "floor:relevance"
+   ],
+   "score": 1.5,
+   "status": "screened",
+   "title": "Dynamic Creatures partners with Sixth Wall Studio to bring Hasbro characters to life with robots",
+   "track": "rejected",
+   "url": "https://www.therobotreport.com/dynamic-creatures-partners-sixth-wall-studio-bring-hasbro-characters-life-with-robots/"
+  },
   "//www.therobotreport.com/gecko-robotics-earns-300m-contract-with-the-u-s-navy": {
    "first_seen": "2026-10-26",
    "last_seen": "2026-10-26",
@@ -698,6 +871,21 @@
    "track": "rejected",
    "url": "https://www.therobotreport.com/massrobotics-opens-applications-healthcare-robotics-startup-catalyst-program/"
   },
+  "//www.therobotreport.com/narwal-builds-robot-vacuums-to-serve-regional-needs": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-13",
+   "rejected_by": [
+    "gate:domain_link",
+    "gate:new_information",
+    "floor:relevance"
+   ],
+   "score": 0.5,
+   "status": "screened",
+   "title": "Narwal builds robot vacuums to serve regional needs",
+   "track": "rejected",
+   "url": "https://www.therobotreport.com/narwal-builds-robot-vacuums-to-serve-regional-needs/"
+  },
   "//www.therobotreport.com/north-american-robot-orders-climb-24-8-q3-2026-says-a3": {
    "first_seen": "2026-11-02",
    "last_seen": "2026-11-02",
@@ -711,6 +899,20 @@
    "title": "North American robot orders climb 24.8% in Q3 of 2026, says A3",
    "track": "rejected",
    "url": "https://www.therobotreport.com/north-american-robot-orders-climb-24-8-q3-2026-says-a3/"
+  },
+  "//www.therobotreport.com/nvidia-launches-gr00t-2-isaac-lab-3-0-corl": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-09",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 2.1,
+   "status": "screened",
+   "title": "NVIDIA launches GR00T 2 and Isaac Lab 3.0 at CoRL",
+   "track": "rejected",
+   "url": "https://www.therobotreport.com/nvidia-launches-gr00t-2-isaac-lab-3-0-corl/"
   },
   "//www.therobotreport.com/pegasus-1-6-brings-video-understanding-physical-ai-says-twelvelabs": {
    "first_seen": "2026-10-12",
@@ -787,6 +989,34 @@
    "track": "rejected",
    "url": "https://www.therobotreport.com/robot-integration-brings-high-precision-production-to-midmarket-manufacturers/"
   },
+  "//www.therobotreport.com/runways-praxis-1-world-action-model-for-robotics-is-now-available": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-12",
+   "rejected_by": [
+    "floor:relevance"
+   ],
+   "score": 4.0,
+   "status": "screened",
+   "title": "Runway’s Praxis-1 world action model for robotics is now available",
+   "track": "rejected",
+   "url": "https://www.therobotreport.com/runways-praxis-1-world-action-model-for-robotics-is-now-available/"
+  },
+  "//www.therobotreport.com/six-agibot-g2-robots-complete-1730-tasks-in-24-hour-shanghai-convenience-store-trial": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-13",
+   "rejected_by": [
+    "gate:domain_link",
+    "gate:traceable",
+    "floor:relevance"
+   ],
+   "score": 1.4,
+   "status": "screened",
+   "title": "Six AGIBOT G2 Robots Complete 1,730 Tasks in 24-Hour Shanghai Convenience Store Trial",
+   "track": "rejected",
+   "url": "https://www.therobotreport.com/six-agibot-g2-robots-complete-1730-tasks-in-24-hour-shanghai-convenience-store-trial/"
+  },
   "//www.therobotreport.com/teradyne-robotics-partners-sereact-scale-physical-ai-retail-logistics": {
    "first_seen": "2026-10-26",
    "last_seen": "2026-10-26",
@@ -845,6 +1075,21 @@
    "title": "Why humanoid robot demos still fail the generalization test",
    "track": "rejected",
    "url": "https://www.therobotreport.com/why-humanoid-robot-demos-still-fail-the-generalization-test/"
+  },
+  "//www.therobotreport.com/why-predictive-maintenance-matters-more-as-factories-add-robots": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-10",
+   "rejected_by": [
+    "gate:new_information",
+    "gate:traceable",
+    "floor:relevance"
+   ],
+   "score": 3.1,
+   "status": "screened",
+   "title": "Why predictive maintenance matters more as factories add robots",
+   "track": "rejected",
+   "url": "https://www.therobotreport.com/why-predictive-maintenance-matters-more-as-factories-add-robots/"
   },
   "//www.therobotreport.com/will-boring-robots-win-in-the-real-world-why-robotic-form-should-follow-workflow": {
    "first_seen": "2026-10-12",
@@ -2577,9 +2822,469 @@
    "title": "Fortuitous Cancellation of Competing Effects in the Free Energy of Water Autoionization: Long-Range Electrostatics, System Size, and Nuclear Quantum Effects",
    "track": "main",
    "url": "https://arxiv.org/abs/2611.08874v1"
+  },
+  "arxiv:2611.10629": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-07",
+   "score": 5.9,
+   "status": "screened",
+   "title": "DFT-Agent Bench: Scaffold Effects and Execution Provenance in Autonomous DFT",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.10629v1"
+  },
+  "arxiv:2611.10746": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-07",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 3.5,
+   "status": "screened",
+   "title": "RoadState: A Domain-Prior-Enhanced Vision-Language System for Industrial-Grade Lane-Level Map Updating",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.10746v1"
+  },
+  "arxiv:2611.10889": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-07",
+   "score": 4.8,
+   "status": "screened",
+   "title": "A data-driven approach for systematic correction of electronic bandgaps",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.10889v1"
+  },
+  "arxiv:2611.11030": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-08",
+   "score": 6.8,
+   "status": "screened",
+   "title": "Building and Auditing Chemical Datasets with LLMs: A General LLM-as-a-Judge Framework Applied to Homogeneous Catalytic PET Depolymerisation",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.11030v1"
+  },
+  "arxiv:2611.11554": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-08",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 2.1,
+   "status": "screened",
+   "title": "Kimodo-Policy: Learning Kinematic Action Models for Humanoid Loco-Manipulation",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.11554v1"
+  },
+  "arxiv:2611.11690": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-08",
+   "score": 6.5,
+   "status": "screened",
+   "title": "A Physical Testbed for Self-Driving Laboratories: Comparing Bayesian and Agentic Optimization in a Minimal Closed-Loop Color Formulation Task",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.11690v1"
+  },
+  "arxiv:2611.11743": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-09",
+   "score": 6.0,
+   "status": "screened",
+   "title": "A Review of Measurement System Uncertainty Handoffs Across the Manufacturing Decision Lifecycle",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.11743v1"
+  },
+  "arxiv:2611.11831": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-09",
+   "score": 5.8,
+   "status": "screened",
+   "title": "End-to-End Joint Training of Super-Resolution and Compression Artifact Removal for Industrial Machine Vision",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.11831v1"
+  },
+  "arxiv:2611.11839": {
+   "first_seen": "2026-11-16",
+   "issue": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-09",
+   "score": 7.3,
+   "status": "published",
+   "title": "MOOD: Benchmarking Post-Hoc OOD Detection for Materials Property Prediction",
+   "track": "explore",
+   "url": "https://arxiv.org/abs/2611.11839v1"
+  },
+  "arxiv:2611.12010": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-09",
+   "score": 6.5,
+   "status": "screened",
+   "title": "Scalable Bayesian Optimization for Efficient Exploration of Moire Patterns",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.12010v1"
+  },
+  "arxiv:2611.12018": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-09",
+   "rejected_by": [
+    "floor:relevance"
+   ],
+   "score": 3.4,
+   "status": "screened",
+   "title": "Extending the reach of real-space real-time TDDFT: new developments in the Octopus code",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.12018v1"
+  },
+  "arxiv:2611.12267": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-09",
+   "score": 4.9,
+   "status": "screened",
+   "title": "Defects and Structural Evolution in CrSBr: Machine-Learning Potentials for Atomistic Simulations",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.12267v1"
+  },
+  "arxiv:2611.12383": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-09",
+   "score": 5.3,
+   "status": "screened",
+   "title": "PCTac: Mechanochromic Photonic-Crystal Tactile Sensor for Dexterous Manipulation",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.12383v1"
+  },
+  "arxiv:2611.12487": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-09",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 2.6,
+   "status": "screened",
+   "title": "Detecting AI-Authored Text in Authentic Student Writing: Evidence from PISA 2025",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.12487v1"
+  },
+  "arxiv:2611.12491": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-09",
+   "score": 6.1,
+   "status": "screened",
+   "title": "Out-of-the-Box Tabular Foundation Models for Bayesian Optimization in Materials Discovery",
+   "track": "explore",
+   "url": "https://arxiv.org/abs/2611.12491v2"
+  },
+  "arxiv:2611.12509": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-09",
+   "score": 5.2,
+   "status": "screened",
+   "title": "UniHam: A Large-Scale SOC-Complete Dataset and Benchmark for Hamiltonian Learning in Materials",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.12509v1"
+  },
+  "arxiv:2611.13055": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-09",
+   "score": 5.2,
+   "status": "screened",
+   "title": "Beyond the Document: Compiled Context and Governed Agents for Any Work Product",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.13055v1"
+  },
+  "arxiv:2611.13374": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-09",
+   "score": 6.0,
+   "status": "screened",
+   "title": "TASCopilot: A provenance-preserving assistant for triple-axis neutron scattering",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.13374v1"
+  },
+  "arxiv:2611.13457": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-10",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 3.0,
+   "status": "screened",
+   "title": "Deep Personalization: Continuous Context Observation for Local Proactive Agents",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.13457v1"
+  },
+  "arxiv:2611.13536": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-10",
+   "score": 6.4,
+   "status": "screened",
+   "title": "Adaptive catalyst discovery emerges from composable scientific intelligence",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.13536v1"
+  },
+  "arxiv:2611.13611": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-10",
+   "score": 6.2,
+   "status": "screened",
+   "title": "How anion composition governs structural frameworks and Li-ion transport in oxychloride solid-state electrolytes",
+   "track": "explore",
+   "url": "https://arxiv.org/abs/2611.13611v1"
+  },
+  "arxiv:2611.13983": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-10",
+   "score": 5.2,
+   "status": "screened",
+   "title": "Optimization-Based Path Planning for Industrial Manipulators: Experimental Validation in Additive Manufacturing",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.13983v1"
+  },
+  "arxiv:2611.14158": {
+   "first_seen": "2026-11-16",
+   "issue": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-10",
+   "score": 7.5,
+   "status": "published",
+   "title": "Neural network scaling and generalization for 3D strain fields in heterogeneous materials",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.14158v1"
+  },
+  "arxiv:2611.14462": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-10",
+   "score": 6.0,
+   "status": "screened",
+   "title": "Accurate predictions of properties of energetic materials with tabular foundation models",
+   "track": "explore",
+   "url": "https://arxiv.org/abs/2611.14462v2"
+  },
+  "arxiv:2611.14687": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-10",
+   "score": 6.0,
+   "status": "screened",
+   "title": "High-Fidelity In Silico Dataset of Ordered Binary and Ternary MXenes with Predictive Synthesis Guidance",
+   "track": "explore",
+   "url": "https://arxiv.org/abs/2611.14687v1"
+  },
+  "arxiv:2611.14765": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-10",
+   "score": 4.5,
+   "status": "screened",
+   "title": "SynthCorp: A Platform for Creating Benchmarks for Data Agents",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.14765v1"
+  },
+  "arxiv:2611.15140": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-11",
+   "score": 6.8,
+   "status": "screened",
+   "title": "Low-Data OOD Prediction of SAW Resonators with Simulation-Compensated Transfer Learning",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.15140v1"
+  },
+  "arxiv:2611.15200": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-11",
+   "score": 4.5,
+   "status": "screened",
+   "title": "Competing Octahedral Tilting and $B$-Site Off-Centering Govern the Phase Diagram of CsGe$_{1-x}$Sn$_x$Br$_3$ Perovskite Alloys",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.15200v1"
+  },
+  "arxiv:2611.15235": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-11",
+   "score": 5.9,
+   "status": "screened",
+   "title": "Hybrid Machine Learning for Physically Consistent Prediction of Mutual Diffusion Coefficients in Binary Liquid Mixtures",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.15235v1"
+  },
+  "arxiv:2611.15603": {
+   "first_seen": "2026-11-16",
+   "issue": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-11",
+   "score": 7.6,
+   "status": "published",
+   "title": "Are Scaling Laws of Universal MLIPs Universal?",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.15603v1"
+  },
+  "arxiv:2611.15627": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-11",
+   "score": 5.2,
+   "status": "screened",
+   "title": "Machine-accelerated extraction of experimental superconducting parameters for physical insight and prediction across thousands of materials",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.15627v1"
+  },
+  "arxiv:2611.15786": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-11",
+   "score": 6.9,
+   "status": "screened",
+   "title": "Evidential Deep Regression for Universal Density Functional Theory Hamiltonian Models",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.15786v1"
+  },
+  "arxiv:2611.15939": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-11",
+   "score": 4.2,
+   "status": "screened",
+   "title": "Atomistic simulations of electrochemical systems with machine learning potentials",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.15939v1"
+  },
+  "arxiv:2611.16147": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-12",
+   "score": 5.7,
+   "status": "screened",
+   "title": "Humidity-modulated Ostwald Step Rule in $\\rm FAPbI_3$ Martensitic Transitions",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.16147v1"
+  },
+  "arxiv:2611.16172": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-12",
+   "score": 5.3,
+   "status": "screened",
+   "title": "Self-Supervised Attention-Based Virtual Metrology for CMP MRR Prediction",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.16172v1"
+  },
+  "arxiv:2611.16342": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-12",
+   "score": 6.3,
+   "status": "screened",
+   "title": "HARMONY: an efficient and accurate deep learning framework for prediction of experimental vibrational spectra",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.16342v1"
+  },
+  "arxiv:2611.16792": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-12",
+   "score": 6.1,
+   "status": "screened",
+   "title": "Systematic Evaluation of Training Data Generation Strategies for Machine Learning-Based Molecular and Materials Property Prediction",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.16792v1"
+  },
+  "arxiv:2611.17121": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-12",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 3.2,
+   "status": "screened",
+   "title": "Using an energy pixels approach to estimate the size a 2nd Generation DEL must be to train a high-resolution binding model",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.17121v1"
+  },
+  "arxiv:2611.17539": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-12",
+   "score": 6.8,
+   "status": "screened",
+   "title": "Verifiable pXRD: Hill-climbing pXRD structure determination with LLM agents",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.17539v1"
+  },
+  "arxiv:2611.17547": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-12",
+   "score": 6.2,
+   "status": "screened",
+   "title": "Uncertainty-Aware Continual Learning for 2D XRD Interpretation Using Simulated and Experimental Data",
+   "track": "explore",
+   "url": "https://arxiv.org/abs/2611.17547v1"
+  },
+  "arxiv:2611.17670": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-13",
+   "score": 6.5,
+   "status": "screened",
+   "title": "Crystal Structure Prediction from Search to Learning: A 30-Year Expedition",
+   "track": "explore",
+   "url": "https://arxiv.org/abs/2611.17670v1"
+  },
+  "arxiv:2611.17794": {
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "published_at": "2026-11-13",
+   "score": 6.2,
+   "status": "screened",
+   "title": "Federated Physics-Informed Thermal Field Prediction Across Unseen Geometries in Distributed Additive Manufacturing",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.17794v1"
   }
  },
  "runs": [
+  {
+   "date": "2026-11-16",
+   "failed_sources": [
+    "Nature Communications · Materials science",
+    "npj Materials Degradation"
+   ],
+   "fetched": 62,
+   "new": 60,
+   "note": "",
+   "run_at": "2026-11-16T02:43:17+00:00",
+   "screened": 60,
+   "selected": 3,
+   "status": "published_degraded"
+  },
   {
    "date": "2026-11-09",
    "failed_sources": [
