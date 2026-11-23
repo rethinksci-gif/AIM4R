@@ -74,6 +74,16 @@
     "en"
    ],
    "status": "published"
+  },
+  "2026-11-23": {
+   "items": [
+    "arxiv:2611.19596"
+   ],
+   "languages": [
+    "zh",
+    "en"
+   ],
+   "status": "published"
   }
  },
  "items": {
@@ -187,6 +197,21 @@
    "track": "rejected",
    "url": "https://www.microsoft.com/en-us/research/podcast/called-to-serve-tech-research-and-positive-impact-with-chris-white/"
   },
+  "//www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-17",
+   "rejected_by": [
+    "gate:domain_link",
+    "gate:new_information",
+    "floor:relevance"
+   ],
+   "score": 1.2,
+   "status": "screened",
+   "title": "Can AI help build a healthier future?",
+   "track": "rejected",
+   "url": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/"
+  },
   "//www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-97": {
    "first_seen": "2026-11-02",
    "last_seen": "2026-11-02",
@@ -202,6 +227,30 @@
    "track": "rejected",
    "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-97/"
   },
+  "//www.nature.com/articles/s41467-026-79377-w": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-19",
+   "rejected_by": [
+    "gate:new_information",
+    "floor:relevance"
+   ],
+   "score": 1.7,
+   "status": "screened",
+   "title": "Mitigating brittleness in ceramics via transformation- and twinning-induced plasticity",
+   "track": "rejected",
+   "url": "https://www.nature.com/articles/s41467-026-79377-w"
+  },
+  "//www.nature.com/articles/s41524-026-02343-z": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-17",
+   "score": 3.4,
+   "status": "screened",
+   "title": "Data-driven inference of twin network dynamics: nucleation, co-nucleation, transmission, and incidental contacts",
+   "track": "main",
+   "url": "https://www.nature.com/articles/s41524-026-02343-z"
+  },
   "//www.nature.com/articles/s41524-026-02364-8": {
    "first_seen": "2026-11-09",
    "last_seen": "2026-11-09",
@@ -212,6 +261,16 @@
    "track": "main",
    "url": "https://www.nature.com/articles/s41524-026-02364-8"
   },
+  "//www.nature.com/articles/s41524-026-02365-7": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-18",
+   "score": 4.4,
+   "status": "screened",
+   "title": "Predicting spin-crossover behavior in metal-organic frameworks from limited and noisy data using quantile active learning",
+   "track": "main",
+   "url": "https://www.nature.com/articles/s41524-026-02365-7"
+  },
   "//www.nature.com/articles/s41524-026-02366-6": {
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-16",
@@ -221,6 +280,16 @@
    "title": "Aligning heterogeneous DFT datasets: a graph neural network approach to cross-functional formation energies",
    "track": "main",
    "url": "https://www.nature.com/articles/s41524-026-02366-6"
+  },
+  "//www.nature.com/articles/s41524-026-02378-2": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-20",
+   "score": 4.7,
+   "status": "screened",
+   "title": "Bayesian optimisation and graph-based rheology enable sequence-dependent modelling of DNA materials",
+   "track": "main",
+   "url": "https://www.nature.com/articles/s41524-026-02378-2"
   },
   "//www.nature.com/articles/s41524-026-02383-5": {
    "first_seen": "2026-11-09",
@@ -313,6 +382,19 @@
    "track": "main",
    "url": "https://www.nature.com/articles/s42256-026-01331-8"
   },
+  "//www.nature.com/articles/s42256-026-01339-0": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-20",
+   "rejected_by": [
+    "gate:new_information"
+   ],
+   "score": 3.8,
+   "status": "screened",
+   "title": "Enabling lab autonomy with reward functions and executable workflows",
+   "track": "rejected",
+   "url": "https://www.nature.com/articles/s42256-026-01339-0"
+  },
   "//www.plasticstoday.com/automation/ai-order-automation-moves-beyond-basic-table-stakes": {
    "first_seen": "2026-11-09",
    "last_seen": "2026-11-09",
@@ -358,6 +440,22 @@
    "title": "Kuka Expands European Reach Through TD Synnex",
    "track": "rejected",
    "url": "https://www.plasticstoday.com/automation/kuka-expands-european-reach-through-td-synnex"
+  },
+  "//www.plasticstoday.com/automation/nanotec-launches-compact-linear-actuator-for-automation": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-19",
+   "rejected_by": [
+    "gate:domain_link",
+    "gate:new_information",
+    "gate:traceable",
+    "floor:relevance"
+   ],
+   "score": 1.5,
+   "status": "screened",
+   "title": "Nanotec Launches Compact Linear Actuator for Automation",
+   "track": "rejected",
+   "url": "https://www.plasticstoday.com/automation/nanotec-launches-compact-linear-actuator-for-automation"
   },
   "//www.plasticstoday.com/automation/nanotec-unveils-compact-lba80-linear-actuator": {
    "first_seen": "2026-11-02",
@@ -537,6 +635,35 @@
    "track": "rejected",
    "url": "https://www.plasticstoday.com/injection-molding/the-molding-setup-exception-drill-ai-assisted-shops-need"
   },
+  "//www.plasticstoday.com/injection-molding/why-your-press-panel-deserves-more-attention": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-17",
+   "rejected_by": [
+    "gate:domain_link",
+    "gate:new_information",
+    "floor:relevance"
+   ],
+   "score": 1.7,
+   "status": "screened",
+   "title": "Why Your Press Panel Deserves More Attention",
+   "track": "rejected",
+   "url": "https://www.plasticstoday.com/injection-molding/why-your-press-panel-deserves-more-attention"
+  },
+  "//www.plasticstoday.com/materials/celanese-expands-lcp-production-to-power-ai-growth": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-20",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 1.9,
+   "status": "screened",
+   "title": "Celanese Expands LCP Production to Power AI Growth",
+   "track": "rejected",
+   "url": "https://www.plasticstoday.com/materials/celanese-expands-lcp-production-to-power-ai-growth"
+  },
   "//www.plasticstoday.com/materials/dutch-ai-startup-polyscout-designs-custom-polymers-in-weeks": {
    "first_seen": "2026-10-11",
    "last_seen": "2026-10-11",
@@ -615,6 +742,21 @@
    "track": "rejected",
    "url": "https://www.plasticstoday.com/medical/medical-device-outsourcing-m-a-surges-on-specialization-push"
   },
+  "//www.plasticstoday.com/packaging/ai-designed-packaging-faces-a-taste-perception-gap": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-20",
+   "rejected_by": [
+    "gate:domain_link",
+    "gate:new_information",
+    "floor:relevance"
+   ],
+   "score": 1.1,
+   "status": "screened",
+   "title": "AI-Designed Packaging Faces A Taste Perception Gap",
+   "track": "rejected",
+   "url": "https://www.plasticstoday.com/packaging/ai-designed-packaging-faces-a-taste-perception-gap"
+  },
   "//www.plasticstoday.com/packaging/emerson-showcases-advanced-packaging-automation-at-pack-expo": {
    "first_seen": "2026-10-11",
    "last_seen": "2026-10-11",
@@ -677,6 +819,20 @@
    "title": "Plastic Circularity Faces Real but Solvable Barriers",
    "track": "rejected",
    "url": "https://www.plasticstoday.com/sustainability/plastic-circularity-faces-real-but-solvable-barriers"
+  },
+  "//www.plasticstoday.com/workforce-training/ayoka-links-sap-to-plant-floor-scheduling-system": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-18",
+   "rejected_by": [
+    "gate:new_information",
+    "floor:relevance"
+   ],
+   "score": 2.5,
+   "status": "screened",
+   "title": "Ayoka Links SAP to Plant-Floor Scheduling System",
+   "track": "rejected",
+   "url": "https://www.plasticstoday.com/workforce-training/ayoka-links-sap-to-plant-floor-scheduling-system"
   },
   "//www.plasticstoday.com/workforce-training/plastics-manufacturers-reinvent-shift-work-for-retention": {
    "first_seen": "2026-11-16",
@@ -780,6 +936,20 @@
    "track": "rejected",
    "url": "https://www.therobotreport.com/boston-dynamics-appoints-former-amazon-executive-rohit-prasad-new-ceo/"
   },
+  "//www.therobotreport.com/boston-dynamics-atlas-humanoid-lands-first-non-automotive-trial": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-17",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 2.0,
+   "status": "screened",
+   "title": "Boston Dynamics’ Atlas humanoid lands first non-automotive trial",
+   "track": "rejected",
+   "url": "https://www.therobotreport.com/boston-dynamics-atlas-humanoid-lands-first-non-automotive-trial/"
+  },
   "//www.therobotreport.com/can-ai-agents-program-industrial-robots-without-training-data-berkeley-says-yes": {
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-16",
@@ -855,6 +1025,37 @@
    "title": "How ADI is helping robotics startups scale",
    "track": "rejected",
    "url": "https://www.therobotreport.com/how-adi-is-helping-robotics-startups-scale-2/"
+  },
+  "//www.therobotreport.com/learn-how-ai-is-changing-supply-chain-robotics": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-17",
+   "rejected_by": [
+    "gate:domain_link",
+    "gate:new_information",
+    "gate:traceable",
+    "floor:relevance"
+   ],
+   "score": 1.2,
+   "status": "screened",
+   "title": "Learn how AI is changing supply chain robotics",
+   "track": "rejected",
+   "url": "https://www.therobotreport.com/learn-how-ai-is-changing-supply-chain-robotics/"
+  },
+  "//www.therobotreport.com/massrobotics-launching-marine-robotics-facility-on-boston-harbor": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-20",
+   "rejected_by": [
+    "gate:domain_link",
+    "gate:new_information",
+    "floor:relevance"
+   ],
+   "score": 1.2,
+   "status": "screened",
+   "title": "MassRobotics launching marine robotics facility on Boston Harbor",
+   "track": "rejected",
+   "url": "https://www.therobotreport.com/massrobotics-launching-marine-robotics-facility-on-boston-harbor/"
   },
   "//www.therobotreport.com/massrobotics-opens-applications-healthcare-robotics-startup-catalyst-program": {
    "first_seen": "2026-10-19",
@@ -989,6 +1190,21 @@
    "track": "rejected",
    "url": "https://www.therobotreport.com/robot-integration-brings-high-precision-production-to-midmarket-manufacturers/"
   },
+  "//www.therobotreport.com/rockwell-automation-acquiring-mobile-robot-maker-agilox": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-18",
+   "rejected_by": [
+    "gate:domain_link",
+    "gate:new_information",
+    "floor:relevance"
+   ],
+   "score": 1.9,
+   "status": "screened",
+   "title": "Rockwell Automation acquiring mobile robot maker AGILOX",
+   "track": "rejected",
+   "url": "https://www.therobotreport.com/rockwell-automation-acquiring-mobile-robot-maker-agilox/"
+  },
   "//www.therobotreport.com/runways-praxis-1-world-action-model-for-robotics-is-now-available": {
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-16",
@@ -1031,6 +1247,19 @@
    "track": "rejected",
    "url": "https://www.therobotreport.com/teradyne-robotics-partners-sereact-scale-physical-ai-retail-logistics/"
   },
+  "//www.therobotreport.com/the-manufacturing-data-gap-holding-back-physical-ai": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-21",
+   "rejected_by": [
+    "gate:new_information"
+   ],
+   "score": 4.1,
+   "status": "screened",
+   "title": "The manufacturing data gap holding back physical AI",
+   "track": "rejected",
+   "url": "https://www.therobotreport.com/the-manufacturing-data-gap-holding-back-physical-ai/"
+  },
   "//www.therobotreport.com/warp-sciences-emerges-stealth-apply-robotics-drug-research": {
    "first_seen": "2026-11-02",
    "last_seen": "2026-11-02",
@@ -1044,6 +1273,19 @@
    "title": "Warp Sciences emerges from stealth, to apply robotics to drug research",
    "track": "rejected",
    "url": "https://www.therobotreport.com/warp-sciences-emerges-stealth-apply-robotics-drug-research/"
+  },
+  "//www.therobotreport.com/what-industrial-drone-deployments-reveal-about-real-world-autonomy-challenges": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-19",
+   "rejected_by": [
+    "floor:relevance"
+   ],
+   "score": 3.7,
+   "status": "screened",
+   "title": "What industrial drone deployments reveal about real-world autonomy challenges",
+   "track": "rejected",
+   "url": "https://www.therobotreport.com/what-industrial-drone-deployments-reveal-about-real-world-autonomy-challenges/"
   },
   "//www.therobotreport.com/why-dexterity-is-physical-ai-real-bottleneck": {
    "first_seen": "2026-10-11",
@@ -3268,9 +3510,354 @@
    "title": "Federated Physics-Informed Thermal Field Prediction Across Unseen Geometries in Distributed Additive Manufacturing",
    "track": "main",
    "url": "https://arxiv.org/abs/2611.17794v1"
+  },
+  "arxiv:2611.19596": {
+   "first_seen": "2026-11-23",
+   "issue": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-14",
+   "score": 7.2,
+   "status": "published",
+   "title": "Scaling laws in machine learning on non-ideal experimental data enable inverse design of radiative-cooling coatings",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.19596v1"
+  },
+  "arxiv:2611.19658": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-14",
+   "score": 6.1,
+   "status": "screened",
+   "title": "Mesoscale Neural Operators: Learning Nonlinear Constitutive Laws from Molecular Dynamics for Scalable Fracture Predictions",
+   "track": "explore",
+   "url": "https://arxiv.org/abs/2611.19658v1"
+  },
+  "arxiv:2611.19676": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-15",
+   "score": 4.6,
+   "status": "screened",
+   "title": "Score-Based Stochastic Closure Modeling via Offline Indirect Learning and Online Data Assimilation",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.19676v1"
+  },
+  "arxiv:2611.19799": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-15",
+   "rejected_by": [
+    "floor:relevance"
+   ],
+   "score": 3.8,
+   "status": "screened",
+   "title": "Mixed-Sign Kitaev Exchange in Jahn-Teller-Distorted CrI$_2$",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.19799v1"
+  },
+  "arxiv:2611.20301": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-15",
+   "score": 5.5,
+   "status": "screened",
+   "title": "Multi-output neural network surrogate for double-pulse femtosecond optothermal control of thin silicon films on fused silica",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.20301v1"
+  },
+  "arxiv:2611.20585": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-16",
+   "score": 6.3,
+   "status": "screened",
+   "title": "Scaling a Universal Graph Neural Network Force Field to Billions of Atoms on Desk-Side GPUs",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.20585v1"
+  },
+  "arxiv:2611.20624": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-16",
+   "rejected_by": [
+    "floor:relevance"
+   ],
+   "score": 4.1,
+   "status": "screened",
+   "title": "Miniaturized Low-Cost 3-D Printed High-Permittivity Dielectric Transmissive LP-to-CP Converter for L-Band Satellite Communications",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.20624v1"
+  },
+  "arxiv:2611.21116": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-16",
+   "score": 6.4,
+   "status": "screened",
+   "title": "Out-of-training properties in frozen interatomic potential embeddings are decodable and ordered by physical scale",
+   "track": "explore",
+   "url": "https://arxiv.org/abs/2611.21116v1"
+  },
+  "arxiv:2611.21147": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-16",
+   "score": 5.8,
+   "status": "screened",
+   "title": "Large-scale Monte Carlo/Molecular Dynamics simulations with Atomic Cluster Expansion potentials in LAMMPS",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.21147v1"
+  },
+  "arxiv:2611.21365": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-16",
+   "score": 6.2,
+   "status": "screened",
+   "title": "Exploring the link between predictive uncertainty and the sim-to-real gap in deep learning models utilizing synthetic data",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.21365v2"
+  },
+  "arxiv:2611.21455": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-16",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 1.9,
+   "status": "screened",
+   "title": "Synthetic Doubt and the Integrity of Digital Proof before the International Criminal Court",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.21455v1"
+  },
+  "arxiv:2611.22261": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-17",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 2.4,
+   "status": "screened",
+   "title": "Manufactured Authenticity: How Behavioral Signals Are Produced and Misread in Online Markets",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.22261v1"
+  },
+  "arxiv:2611.22313": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-17",
+   "score": 5.5,
+   "status": "screened",
+   "title": "Supercell periodicity biases octahedral tilting and energetics in high-entropy perovskite oxides",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.22313v1"
+  },
+  "arxiv:2611.23698": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-18",
+   "score": 6.8,
+   "status": "screened",
+   "title": "Fast closed-loop STEM navigation using vision-language models with typed decisions",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.23698v1"
+  },
+  "arxiv:2611.23760": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-18",
+   "score": 6.1,
+   "status": "screened",
+   "title": "Physics-Guided Crystal Structure Elucidation from Powder X-Ray Diffraction with Universal Machine-Learning Interatomic Potentials",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.23760v1"
+  },
+  "arxiv:2611.23873": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-18",
+   "score": 5.3,
+   "status": "screened",
+   "title": "Technical Note on Matlantis PFP v9: Extending the Element and Domain Coverage of the r2SCAN Training Data",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.23873v1"
+  },
+  "arxiv:2611.24097": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-18",
+   "score": 5.1,
+   "status": "screened",
+   "title": "Uncovering the Structural, Electronic, and Electrostatic Landscapes of SrTiO$_3$ Grain Boundaries via Grand Canonical Monte Carlo with a Machine-Learning Interatomic Potential",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.24097v1"
+  },
+  "arxiv:2611.24148": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-18",
+   "score": 5.8,
+   "status": "screened",
+   "title": "Machine learning interatomic potentials and orientational defects in polymers",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.24148v1"
+  },
+  "arxiv:2611.24455": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-18",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 3.9,
+   "status": "screened",
+   "title": "Homeward: No Place Like the Training View",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.24455v2"
+  },
+  "arxiv:2611.24759": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-18",
+   "score": 6.0,
+   "status": "screened",
+   "title": "Characterizing adsorption thermodynamics in carbon capture materials: an efficient first-principles approach",
+   "track": "explore",
+   "url": "https://arxiv.org/abs/2611.24759v1"
+  },
+  "arxiv:2611.25127": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-18",
+   "score": 5.5,
+   "status": "screened",
+   "title": "Machine Learning-Driven High-Throughput Screening of Equimolar and Non-Equimolar High-Entropy Carbides",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.25127v1"
+  },
+  "arxiv:2611.25646": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-19",
+   "score": 5.0,
+   "status": "screened",
+   "title": "AdsNet: A Graph Neural Network for Direct Adsorption Energy Prediction",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.25646v1"
+  },
+  "arxiv:2611.25921": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-19",
+   "score": 5.4,
+   "status": "screened",
+   "title": "A Lightweight Hybrid Approach for Milling Force Reconstruction from Internal Machine Signals",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.25921v1"
+  },
+  "arxiv:2611.25944": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-19",
+   "score": 4.8,
+   "status": "screened",
+   "title": "Alloying effects on the interface cohesion of grain boundaries in the Ni--Fe--Cr system",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.25944v1"
+  },
+  "arxiv:2611.26196": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-19",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 2.7,
+   "status": "screened",
+   "title": "EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.26196v1"
+  },
+  "arxiv:2611.26533": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-19",
+   "score": 5.6,
+   "status": "screened",
+   "title": "Emergent Fatigue Dynamics from Foundational Interatomic Potentials",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.26533v1"
+  },
+  "arxiv:2611.26551": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-19",
+   "rejected_by": [
+    "floor:relevance"
+   ],
+   "score": 4.6,
+   "status": "screened",
+   "title": "GraphEP: A Calibrated Data System and Benchmark for Learning Cardiac Electrophysiology",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.26551v1"
+  },
+  "arxiv:2611.27047": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-20",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 2.6,
+   "status": "screened",
+   "title": "BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.27047v1"
+  },
+  "arxiv:2611.27142": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-20",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 4.1,
+   "status": "screened",
+   "title": "How Does SAM-3 Adapt? Capacity, Update Geometry, and Domain Transfer",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.27142v1"
+  },
+  "arxiv:2611.27580": {
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "published_at": "2026-11-20",
+   "score": 6.2,
+   "status": "screened",
+   "title": "Designing Perovskites for Chemical Looping Hydrogen Production",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.27580v1"
   }
  },
  "runs": [
+  {
+   "date": "2026-11-23",
+   "failed_sources": [],
+   "fetched": 51,
+   "new": 50,
+   "note": "",
+   "run_at": "2026-11-23T03:40:32+00:00",
+   "screened": 50,
+   "selected": 1,
+   "status": "published"
+  },
   {
    "date": "2026-11-16",
    "failed_sources": [
