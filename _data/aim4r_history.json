@@ -84,6 +84,16 @@
     "en"
    ],
    "status": "published"
+  },
+  "2026-11-30": {
+   "items": [
+    "arxiv:2611.34156"
+   ],
+   "languages": [
+    "zh",
+    "en"
+   ],
+   "status": "published"
   }
  },
  "items": {
@@ -106,6 +116,30 @@
    "title": "Agentic cheminformatics with Google Antigravity",
    "track": "main",
    "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/"
+  },
+  "//deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-23",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 3.2,
+   "status": "screened",
+   "title": "Finding faster quantum algorithms with agents and formal verification",
+   "track": "rejected",
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+  },
+  "//deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-24",
+   "score": 5.1,
+   "status": "screened",
+   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "track": "main",
+   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
   },
   "//github.com/emdgroup/baybe/releases/tag/0.15.1": {
    "first_seen": "2026-11-16",
@@ -348,6 +382,20 @@
    "track": "rejected",
    "url": "https://www.nature.com/articles/s42256-026-01316-7"
   },
+  "//www.nature.com/articles/s42256-026-01321-w": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-27",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 3.1,
+   "status": "screened",
+   "title": "A long-context generative foundation model for versatile RNA design",
+   "track": "rejected",
+   "url": "https://www.nature.com/articles/s42256-026-01321-w"
+  },
   "//www.nature.com/articles/s42256-026-01325-6": {
    "first_seen": "2026-10-19",
    "last_seen": "2026-10-19",
@@ -372,6 +420,20 @@
    "track": "explore",
    "url": "https://www.nature.com/articles/s42256-026-01326-5"
   },
+  "//www.nature.com/articles/s42256-026-01330-9": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-27",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 2.9,
+   "status": "screened",
+   "title": "Generating proteins with complex functions",
+   "track": "rejected",
+   "url": "https://www.nature.com/articles/s42256-026-01330-9"
+  },
   "//www.nature.com/articles/s42256-026-01331-8": {
    "first_seen": "2026-10-26",
    "last_seen": "2026-10-26",
@@ -381,6 +443,16 @@
    "title": "Guidelines for evaluating structure-based methods for protein–ligand binding prediction",
    "track": "main",
    "url": "https://www.nature.com/articles/s42256-026-01331-8"
+  },
+  "//www.nature.com/articles/s42256-026-01334-5": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-26",
+   "score": 5.9,
+   "status": "screened",
+   "title": "Accelerating inverse materials design using generative diffusion models with reinforcement learning",
+   "track": "main",
+   "url": "https://www.nature.com/articles/s42256-026-01334-5"
   },
   "//www.nature.com/articles/s42256-026-01339-0": {
    "first_seen": "2026-11-23",
@@ -534,6 +606,21 @@
    "track": "rejected",
    "url": "https://www.plasticstoday.com/industry-trends/fakuma-round-table-charts-path-to-resilient-growth"
   },
+  "//www.plasticstoday.com/industry-trends/microplastic-ocean-color-study-fails-basic-scrutiny": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-23",
+   "rejected_by": [
+    "gate:new_information",
+    "gate:traceable",
+    "floor:relevance"
+   ],
+   "score": 2.5,
+   "status": "screened",
+   "title": "Microplastic Ocean-Color Study Fails Basic Scrutiny",
+   "track": "rejected",
+   "url": "https://www.plasticstoday.com/industry-trends/microplastic-ocean-color-study-fails-basic-scrutiny"
+  },
   "//www.plasticstoday.com/industry-trends/plastics-deserve-credit-the-public-narrative-denies": {
    "first_seen": "2026-10-19",
    "last_seen": "2026-10-19",
@@ -621,6 +708,21 @@
    "track": "rejected",
    "url": "https://www.plasticstoday.com/injection-molding/husky-technologies-returns-to-exhibit-at-fakuma"
   },
+  "//www.plasticstoday.com/injection-molding/shibaura-machine-debuts-vertical-molding-line": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-24",
+   "rejected_by": [
+    "gate:new_information",
+    "gate:traceable",
+    "floor:relevance"
+   ],
+   "score": 1.7,
+   "status": "screened",
+   "title": "Shibaura Machine Debuts Vertical Molding Line",
+   "track": "rejected",
+   "url": "https://www.plasticstoday.com/injection-molding/shibaura-machine-debuts-vertical-molding-line"
+  },
   "//www.plasticstoday.com/injection-molding/the-molding-setup-exception-drill-ai-assisted-shops-need": {
    "first_seen": "2026-11-02",
    "last_seen": "2026-11-02",
@@ -650,6 +752,22 @@
    "track": "rejected",
    "url": "https://www.plasticstoday.com/injection-molding/why-your-press-panel-deserves-more-attention"
   },
+  "//www.plasticstoday.com/legislation-regulations/extended-producer-responsibility-reshapes-corporate-accountability": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-24",
+   "rejected_by": [
+    "gate:domain_link",
+    "gate:new_information",
+    "gate:traceable",
+    "floor:relevance"
+   ],
+   "score": 1.2,
+   "status": "screened",
+   "title": "Extended Producer Responsibility Reshapes Corporate Accountability",
+   "track": "rejected",
+   "url": "https://www.plasticstoday.com/legislation-regulations/extended-producer-responsibility-reshapes-corporate-accountability"
+  },
   "//www.plasticstoday.com/materials/celanese-expands-lcp-production-to-power-ai-growth": {
    "first_seen": "2026-11-23",
    "last_seen": "2026-11-23",
@@ -677,6 +795,20 @@
    "title": "Dutch AI Startup polySCOUT Designs Custom Polymers in Weeks",
    "track": "rejected",
    "url": "https://www.plasticstoday.com/materials/dutch-ai-startup-polyscout-designs-custom-polymers-in-weeks"
+  },
+  "//www.plasticstoday.com/materials/how-scinode-s-ai-matches-chemical-manufacturing-partners": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-24",
+   "rejected_by": [
+    "gate:new_information",
+    "floor:relevance"
+   ],
+   "score": 2.9,
+   "status": "screened",
+   "title": "How Scinode's AI Matches Chemical Manufacturing Partners",
+   "track": "rejected",
+   "url": "https://www.plasticstoday.com/materials/how-scinode-s-ai-matches-chemical-manufacturing-partners"
   },
   "//www.plasticstoday.com/materials/lg-chem-showcases-advanced-materials-at-fakuma": {
    "first_seen": "2026-10-19",
@@ -3844,9 +3976,286 @@
    "title": "Designing Perovskites for Chemical Looping Hydrogen Production",
    "track": "main",
    "url": "https://arxiv.org/abs/2611.27580v1"
+  },
+  "arxiv:2611.28820": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-21",
+   "score": 5.2,
+   "status": "screened",
+   "title": "PointNeXt Adapter Improved Model for BIM Component Defect Association under Construction Images and Design Model Attributes",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.28820v1"
+  },
+  "arxiv:2611.29255": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-22",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 4.2,
+   "status": "screened",
+   "title": "NoeVera: Can Knowledge Guide Experiments and Experiments Refine Knowledge?",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.29255v1"
+  },
+  "arxiv:2611.29349": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-22",
+   "score": 5.7,
+   "status": "screened",
+   "title": "Graph Neural Networks for Accurate Quasiparticle Energy Levels in Large Supercells of Transition Metal Dichalcogenides",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.29349v1"
+  },
+  "arxiv:2611.29539": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-22",
+   "score": 6.0,
+   "status": "screened",
+   "title": "AmorphGen: A Python package for amorphous structure generation with machine-learning and classical interatomic potentials",
+   "track": "explore",
+   "url": "https://arxiv.org/abs/2611.29539v1"
+  },
+  "arxiv:2611.30066": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-23",
+   "score": 6.3,
+   "status": "screened",
+   "title": "Diagnostic Accuracy Is Not Deployment Value: Decision-Aligned Reliability Evaluation for Foundation MLIPs in Materials Discovery",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.30066v1"
+  },
+  "arxiv:2611.30073": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-23",
+   "score": 5.3,
+   "status": "screened",
+   "title": "SF-Flow: Spectral Flow Matching with High Structural Fidelity for Hallucination-Suppressed Scientific Image Generation",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.30073v1"
+  },
+  "arxiv:2611.30348": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-23",
+   "score": 6.5,
+   "status": "screened",
+   "title": "Strain-Induced Tetragonal-to-Cubic Transition in MAPbI$_3$ from Machine-Learned Molecular Dynamics",
+   "track": "explore",
+   "url": "https://arxiv.org/abs/2611.30348v1"
+  },
+  "arxiv:2611.31402": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-23",
+   "rejected_by": [
+    "floor:relevance"
+   ],
+   "score": 3.9,
+   "status": "screened",
+   "title": "A Constraint-Preserving Preconditioned Quantum Solver for Heterogeneous Brinkman Flo",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.31402v1"
+  },
+  "arxiv:2611.31822": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-24",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 4.2,
+   "status": "screened",
+   "title": "G0.7: Scaling Up a Fast World Action Model with Long Context",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.31822v2"
+  },
+  "arxiv:2611.32325": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-24",
+   "score": 5.2,
+   "status": "screened",
+   "title": "A recursive self-improvement framework for electron microscopy analysis",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.32325v1"
+  },
+  "arxiv:2611.33089": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-24",
+   "score": 5.6,
+   "status": "screened",
+   "title": "Anharmonic enhancement of thermal conductivity in amorphous Ge$_2$Sb$_2$Te$_5$: A consistent picture from molecular dynamics and Wigner transport",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.33089v1"
+  },
+  "arxiv:2611.33408": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-24",
+   "score": 6.3,
+   "status": "screened",
+   "title": "Computing hydration free energies and crystalline solubility of drug-like molecules with MACE",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.33408v1"
+  },
+  "arxiv:2611.33514": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-24",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 2.9,
+   "status": "screened",
+   "title": "Model Predictive Control of a Multirotor UAV with a Cable-Suspended Payload: A Comparison of Shifted and Transformer-Based Warm Starts",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.33514v1"
+  },
+  "arxiv:2611.33913": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-25",
+   "score": 6.2,
+   "status": "screened",
+   "title": "PerovAgent: Autonomous Ligand Design for Halide Perovskite Nanocrystals",
+   "track": "explore",
+   "url": "https://arxiv.org/abs/2611.33913v1"
+  },
+  "arxiv:2611.34156": {
+   "first_seen": "2026-11-30",
+   "issue": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-25",
+   "score": 7.6,
+   "status": "published",
+   "title": "Foundation interatomic potentials capture structural disorder in metallic glasses",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.34156v1"
+  },
+  "arxiv:2611.34310": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-25",
+   "score": 5.1,
+   "status": "screened",
+   "title": "Interpretable identification of constitutive parameter field for three-dimensional heterogeneous and graded hyperelastic materials from full-field displacements",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.34310v1"
+  },
+  "arxiv:2611.34551": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-25",
+   "score": 4.4,
+   "status": "screened",
+   "title": "EGQCA Code: automated high-throughput thermodynamic modeling of solid solutions",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.34551v1"
+  },
+  "arxiv:2611.34618": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-25",
+   "score": 5.8,
+   "status": "screened",
+   "title": "Automated Batch-Variable Selection for ComBat-Based Radiomic Harmonization",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.34618v1"
+  },
+  "arxiv:2611.34696": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-25",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 1.7,
+   "status": "screened",
+   "title": "Distance from the Truth: Why Fragmented Merchant Underwriting Misses Risk, and What Source-Attributable Evidence Changes",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.34696v1"
+  },
+  "arxiv:2611.35133": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-25",
+   "score": 4.3,
+   "status": "screened",
+   "title": "Hit Expansion via Localized Exploration of Synthesizable Chemical Space",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2611.35133v1"
+  },
+  "arxiv:2611.35402": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-26",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 3.0,
+   "status": "screened",
+   "title": "Bio-Skin-Palm: An Open-Source Multimodal Tactile Sensor for the Palm of Dexterous Robotic Hands",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.35402v1"
+  },
+  "arxiv:2611.35443": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-26",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 4.2,
+   "status": "screened",
+   "title": "When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.35443v1"
+  },
+  "arxiv:2611.35605": {
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "published_at": "2026-11-26",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 3.9,
+   "status": "screened",
+   "title": "What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2611.35605v1"
   }
  },
  "runs": [
+  {
+   "date": "2026-11-30",
+   "failed_sources": [
+    "npj Computational Materials",
+    "Nature Communications · Materials science",
+    "npj Materials Degradation"
+   ],
+   "fetched": 37,
+   "new": 35,
+   "note": "",
+   "run_at": "2026-11-30T04:08:53+00:00",
+   "screened": 35,
+   "selected": 1,
+   "status": "published_degraded"
+  },
   {
    "date": "2026-11-23",
    "failed_sources": [],
