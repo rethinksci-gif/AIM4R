@@ -105,6 +105,17 @@
     "en"
    ],
    "status": "published"
+  },
+  "2026-12-14": {
+   "items": [
+    "arxiv:2612.10520",
+    "arxiv:2612.18676"
+   ],
+   "languages": [
+    "zh",
+    "en"
+   ],
+   "status": "published"
   }
  },
  "items": {
@@ -185,6 +196,16 @@
    "track": "main",
    "url": "https://www.cell.com/matter/fulltext/S2590-2385(26)00455-8?rss=yes"
   },
+  "//www.cell.com/matter/fulltext/S2590-2385(26)00493-5?rss=yes": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-10",
+   "score": 5.0,
+   "status": "screened",
+   "title": "Beyond simple mixing: Rational design of high-entropy MOF electrocatalysts for multi-site synergy",
+   "track": "main",
+   "url": "https://www.cell.com/matter/fulltext/S2590-2385(26)00493-5?rss=yes"
+  },
   "//www.cell.com/patterns/fulltext/S2666-3899(26)00243-6?rss=yes": {
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
@@ -240,6 +261,21 @@
    "title": "From synthetic enterprise data evaluations to real Microsoft Copilot AI confidence",
    "track": "rejected",
    "url": "https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/"
+  },
+  "//www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-11",
+   "rejected_by": [
+    "gate:domain_link",
+    "gate:new_information",
+    "floor:relevance"
+   ],
+   "score": 2.4,
+   "status": "screened",
+   "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+   "track": "rejected",
+   "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/"
   },
   "//www.microsoft.com/en-us/research/blog/solving-a-31-year-old-grand-challenge-in-mathematics-the-kls-conjecture": {
    "first_seen": "2026-10-26",
@@ -727,6 +763,21 @@
    "track": "rejected",
    "url": "https://www.plasticstoday.com/injection-molding/aim-processing-acquires-wisconsin-molder-retlaw"
   },
+  "//www.plasticstoday.com/injection-molding/ari-streamlines-fanuc-robots-for-injection-molding": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-10",
+   "rejected_by": [
+    "gate:new_information",
+    "gate:traceable",
+    "floor:relevance"
+   ],
+   "score": 2.1,
+   "status": "screened",
+   "title": "ARI streamlines Fanuc robots for injection molding",
+   "track": "rejected",
+   "url": "https://www.plasticstoday.com/injection-molding/ari-streamlines-fanuc-robots-for-injection-molding"
+  },
   "//www.plasticstoday.com/injection-molding/engel-s-smart-software-helps-bic-stretch-thin-engineering-resources": {
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-16",
@@ -750,6 +801,21 @@
    "title": "Engel Showcases AI, Precision Molding at Plastimagen 2026",
    "track": "rejected",
    "url": "https://www.plasticstoday.com/injection-molding/engel-showcases-ai-precision-molding-at-plastimagen-2026"
+  },
+  "//www.plasticstoday.com/injection-molding/human-judgment-still-anchors-smarter-part-production": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-10",
+   "rejected_by": [
+    "gate:new_information",
+    "gate:traceable",
+    "floor:relevance"
+   ],
+   "score": 1.8,
+   "status": "screened",
+   "title": "Human judgment still anchors smarter part production",
+   "track": "rejected",
+   "url": "https://www.plasticstoday.com/injection-molding/human-judgment-still-anchors-smarter-part-production"
   },
   "//www.plasticstoday.com/injection-molding/husky-technologies-returns-to-exhibit-at-fakuma": {
    "first_seen": "2026-10-19",
@@ -916,6 +982,22 @@
    "title": "Fibra Launches Smart Underwear for Reproductive Health",
    "track": "rejected",
    "url": "https://www.plasticstoday.com/medical/fibra-launches-smart-underwear-for-reproductive-health"
+  },
+  "//www.plasticstoday.com/medical/flex-spinout-sharpens-focus-on-plastics-growth": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-11",
+   "rejected_by": [
+    "gate:domain_link",
+    "gate:new_information",
+    "gate:traceable",
+    "floor:relevance"
+   ],
+   "score": 0.8,
+   "status": "screened",
+   "title": "Flex Spinout Sharpens Focus on Plastics Growth",
+   "track": "rejected",
+   "url": "https://www.plasticstoday.com/medical/flex-spinout-sharpens-focus-on-plastics-growth"
   },
   "//www.plasticstoday.com/medical/medical-device-outsourcing-m-a-surges-on-specialization-push": {
    "first_seen": "2026-11-16",
@@ -4643,9 +4725,383 @@
    "title": "Plasmod: An Agent-Native Database for Event-Derived Memory, State, and Evidence",
    "track": "main",
    "url": "https://arxiv.org/abs/2612.07772v1"
+  },
+  "arxiv:2612.08954": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-05",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 3.3,
+   "status": "screened",
+   "title": "Learning carries the bias of its physical implementation",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2612.08954v1"
+  },
+  "arxiv:2612.09139": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-05",
+   "score": 6.7,
+   "status": "screened",
+   "title": "Vision-based reinforcement learning framework for real-time control of extrusion-based bioprinting",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.09139v1"
+  },
+  "arxiv:2612.09154": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-05",
+   "score": 5.7,
+   "status": "screened",
+   "title": "Evolutionary Search Beyond the Training Distribution: The Role of Genotype Spaces on Discovering Optimal Processing Histories",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.09154v1"
+  },
+  "arxiv:2612.09861": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-06",
+   "score": 5.3,
+   "status": "screened",
+   "title": "On Data Sets for Machine-Learned Energy Functions",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.09861v1"
+  },
+  "arxiv:2612.10228": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-07",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 3.2,
+   "status": "screened",
+   "title": "Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2612.10228v1"
+  },
+  "arxiv:2612.10273": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-07",
+   "score": 5.0,
+   "status": "screened",
+   "title": "Raman-Active Modes and Doping Effects in Boron Nitride Nanotubes",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.10273v1"
+  },
+  "arxiv:2612.10403": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-07",
+   "score": 6.7,
+   "status": "screened",
+   "title": "Crystallographic disorder as a learning resource for molecular crystals",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.10403v1"
+  },
+  "arxiv:2612.10520": {
+   "first_seen": "2026-12-14",
+   "issue": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-07",
+   "score": 7.0,
+   "status": "published",
+   "title": "HiMat: Hierarchical Informativeness for Materials Discovery under Distribution Shift",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.10520v1"
+  },
+  "arxiv:2612.10940": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-07",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 2.2,
+   "status": "screened",
+   "title": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2612.10940v1"
+  },
+  "arxiv:2612.11493": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-07",
+   "score": 6.0,
+   "status": "screened",
+   "title": "Non-Myopic Multi-Fidelity Bayesian Optimization via Direct Regret Optimization",
+   "track": "explore",
+   "url": "https://arxiv.org/abs/2612.11493v1"
+  },
+  "arxiv:2612.11853": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-07",
+   "score": 6.2,
+   "status": "screened",
+   "title": "Surface graph convolutional neural networks for surface energy prediction and equilibrium morphology of inorganic crystals",
+   "track": "explore",
+   "url": "https://arxiv.org/abs/2612.11853v1"
+  },
+  "arxiv:2612.12548": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-08",
+   "score": 5.1,
+   "status": "screened",
+   "title": "Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.12548v1"
+  },
+  "arxiv:2612.12825": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-08",
+   "score": 4.8,
+   "status": "screened",
+   "title": "GPTFF-metal: A machine learning interatomic potential for metals and alloys validated across multiple properties",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.12825v1"
+  },
+  "arxiv:2612.12839": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-08",
+   "score": 6.9,
+   "status": "screened",
+   "title": "Ultra-high-capacity and Stable Cathodes for Sodium-ion Batteries Discovered by Lifecycle-aware Active Learning",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.12839v1"
+  },
+  "arxiv:2612.12893": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-08",
+   "score": 5.1,
+   "status": "screened",
+   "title": "KDBoost: Probabilistic Boosting with Domain Kernels for Interpretable Scientific Prediction",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.12893v1"
+  },
+  "arxiv:2612.13036": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-08",
+   "score": 5.0,
+   "status": "screened",
+   "title": "Learning Disturbance-Rejecting Controllers from Closed-Loop Data",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.13036v1"
+  },
+  "arxiv:2612.13390": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-08",
+   "score": 5.7,
+   "status": "screened",
+   "title": "Machine-Learning-Accelerated Crystal Structure Prediction of the Chalcohalide CuBiSeCl$_2$: Competing Phases and Optoelectronic Properties",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.13390v1"
+  },
+  "arxiv:2612.13593": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-08",
+   "score": 5.2,
+   "status": "screened",
+   "title": "Automated extraction of the Curie temperature and critical exponents within a standardised global scaling optimisation framework",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.13593v1"
+  },
+  "arxiv:2612.14710": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-09",
+   "score": 5.5,
+   "status": "screened",
+   "title": "Vectaix C1: Compact Bilingual Chemistry Reasoning, Calibrated Verification, and Budget-Optimal Multi-Model Fusion",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.14710v1"
+  },
+  "arxiv:2612.15054": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-09",
+   "score": 4.3,
+   "status": "screened",
+   "title": "Hindered Translation Dominates Entropy Changes in Laser-Induced Temperature-Jump Measurements at Pt(111) Electrodes",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.15054v1"
+  },
+  "arxiv:2612.15193": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-09",
+   "score": 5.5,
+   "status": "screened",
+   "title": "Simulations of Vapor-Liquid and Adsorption Equilibria using Machine Learned Interatomic Potentials",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.15193v1"
+  },
+  "arxiv:2612.15987": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-10",
+   "score": 4.9,
+   "status": "screened",
+   "title": "Optimal Crystal Flow for Fast and Reliable Crystal Generation",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.15987v1"
+  },
+  "arxiv:2612.16453": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-10",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 2.1,
+   "status": "screened",
+   "title": "Descript: Creating and Composing Reusable Image-Based Palettes from Hand-Crafted Material",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2612.16453v1"
+  },
+  "arxiv:2612.16487": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-10",
+   "score": 5.8,
+   "status": "screened",
+   "title": "Recurrent Neural Network Architectures for Predicting Microstructure Evolution in Laser-Based Additive Manufacturing",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.16487v1"
+  },
+  "arxiv:2612.17071": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-10",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 2.7,
+   "status": "screened",
+   "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2612.17071v1"
+  },
+  "arxiv:2612.17267": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-10",
+   "score": 4.8,
+   "status": "screened",
+   "title": "Massively Parallel Simulation of Peptide Interactions",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.17267v1"
+  },
+  "arxiv:2612.17340": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-10",
+   "score": 5.1,
+   "status": "screened",
+   "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.17340v1"
+  },
+  "arxiv:2612.17788": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-10",
+   "score": 6.0,
+   "status": "screened",
+   "title": "Recovering Variable-Level Sensitivities in Controlled Koopman Models",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.17788v1"
+  },
+  "arxiv:2612.18233": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-11",
+   "score": 6.2,
+   "status": "screened",
+   "title": "CrashDefNet: Autoregressive Crash Prediction on Finite Element Meshes with Contact and Material State in the Loop",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.18233v1"
+  },
+  "arxiv:2612.18676": {
+   "first_seen": "2026-12-14",
+   "issue": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-11",
+   "score": 6.4,
+   "status": "published",
+   "title": "Electronic observables at scale from learned non-orthogonal Hamiltonians",
+   "track": "explore",
+   "url": "https://arxiv.org/abs/2612.18676v1"
+  },
+  "arxiv:2612.18677": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-11",
+   "rejected_by": [
+    "floor:relevance"
+   ],
+   "score": 4.1,
+   "status": "screened",
+   "title": "Sulfur Adsorption on Ir(111) and Intercalation at the Graphene/Ir(111) Interface",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2612.18677v1"
+  },
+  "arxiv:2612.18839": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-11",
+   "rejected_by": [
+    "gate:domain_link",
+    "floor:relevance"
+   ],
+   "score": 4.2,
+   "status": "screened",
+   "title": "Learning Inference Clocks for Finite-Step Generative ODEs",
+   "track": "rejected",
+   "url": "https://arxiv.org/abs/2612.18839v1"
+  },
+  "arxiv:2612.18909": {
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "published_at": "2026-12-11",
+   "score": 5.4,
+   "status": "screened",
+   "title": "Traveling Light: A Bayesian Optimization Layer for Parallel Experimental Design",
+   "track": "main",
+   "url": "https://arxiv.org/abs/2612.18909v1"
   }
  },
  "runs": [
+  {
+   "date": "2026-12-14",
+   "failed_sources": [
+    "npj Computational Materials",
+    "Nature Communications · Materials science",
+    "Nature Machine Intelligence"
+   ],
+   "fetched": 44,
+   "new": 40,
+   "note": "",
+   "run_at": "2026-12-14T10:34:33+00:00",
+   "screened": 40,
+   "selected": 2,
+   "status": "published_degraded"
+  },
   {
    "date": "2026-12-07",
    "failed_sources": [
