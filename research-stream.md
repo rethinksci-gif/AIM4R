@@ -96,6 +96,12 @@ Prediction of Electrical Characteristics and Inverse Process Optimization of VDM
 
 <https://doi.org/10.1088/2631-8695/aed10f>
 
+2026-12-20 · economics · abstract
+
+Productivity Dead-End When Not Everything We Value Can Be Produced: Long-Term Welfare with Scarce Assets and AI Acceleration
+
+<https://doi.org/10.65864/uuqyj1oec7>
+
 2026-12-20 · materials · abstract
 
 Large-scale Unified Integration and Structural Archive of Solid-State Electrolyte Databases Enabled by Retrieval-Augmented Generation (RAG)
@@ -107,6 +113,12 @@ Large-scale Unified Integration and Structural Archive of Solid-State Electrolyt
 Coverage-aware and process-informed sequential learning for filament width prediction in extrusion bioprinting
 
 <https://arxiv.org/abs/2612.32438>
+
+2026-12-19 · economics · abstract
+
+AI and Learning: Teacher AI Adoption and Student Achievement
+
+<https://doi.org/10.65864/xn4cpu8an7>
 
 2026-12-18 · materials · abstract
 
@@ -137,6 +149,12 @@ What Will Happen in AI in 2027? Eight Predictions from Stanford HAI Experts
 An Effective Energy Consumption Prediction Model in Robot-assisted Additive Manufacturing Using Physics-informed LSTM Neural Network
 
 <https://arxiv.org/abs/2612.28301>
+
+2026-12-17 · materials · abstract
+
+Machine Learning-Guided Design and Selection of Magnesium Alloys for Structural and Biomedical Applications
+
+<https://doi.org/10.3390/ma19245393>
 
 2026-12-17 · physical · abstract
 
