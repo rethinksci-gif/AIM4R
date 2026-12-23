@@ -6,6 +6,42 @@ lang: zh
 
 <div class="method-page" markdown="1">
 
+## AIM4R 2.0 · 编辑方法 / Editorial method
+
+[AIM4R 研究流 / Stream]({{ '/' | relative_url }}) · [来源与运行记录 / Source checks]({{ '/source-health.json' | relative_url }}) · [月度样本 / Monthly sample]({{ '/monthly.json' | relative_url }})
+
+AIM4R 是 RethinkSciLab 的研究项目。我们跟踪 AI 如何改变科学实验、材料、生产和工程决策。每条记录保留原始链接。标题和摘要片段沿用来源语言。研究流供发现原文，周刊才展开分析。
+
+| 八周编辑方向 / Eight-week target | 比例 |
+|---|---:|
+| 材料智能 · Materials intelligence | 20% |
+| 物理 AI 与世界模型 · Physical AI | 15% |
+| 智能制造 · Manufacturing | 20% |
+| AI 与科学发现 · Science | 15% |
+| 产业经济 · Economics | 10% |
+| 人、组织与知识 · People | 10% |
+| 循环与系统设计 · Circularity | 10% |
+
+每日检查原有 RSS、MIT News 与 Crossref 中英文检索。GitHub 工具发布仍可通过旧版 Horizon 收集。斯坦福与清华为单篇收录。机器初筛要求技术与应用同时相关，排除仅有元数据的条目。常规候选最低分 0.55，证据信号至少 0.5。历史精选与逐篇编写的机构观察单独标注来源。按相关性 20%、证据 20%、产业关联 15%、新增信息 15%、迁移 10%、战略意义 10%、批判价值 10% 评分。词语命中只是初筛信号。相近分数优先补充其他类型和方向。无配额。
+
+证据类型、同行评审、原文访问范围与成熟度分列。全文、摘要、官方摘要、局部文本、元数据只说明实际接触的材料。M0 概念，M1 模拟，M2 受控实验，M3 试点，M4 工业运行，M5 跨生产环境重复部署。未知表示证据不足。观点不适用。该分级仅供编辑判断。专家预测、企业自报和编辑推论均不计为独立实证。研究流的大多数成果尚未核查验证场景。
+
+周一生成候选与有依据的双语周刊，每月首日汇总样本，按斯德哥尔摩日期执行。无合格分析时只保留线索与上次周刊。分析可由模型辅助。数字一致与摘录匹配不能证明论断正确。新增来源、缺失摘要、检索上限和语言覆盖均会影响分布。趋势中的 critical 是文本提示词，不能作为实际事故统计。
+
+### How to read the evidence
+
+This project tracks AI in science and industry. Daily RSS and Crossref discovery feeds a multilingual index. MIT News is a feed. Stanford HAI and Tsinghua entries were selected individually. Search results are leads. A 0.55 screening threshold and 0.5 evidence floor apply to regular candidates. The seven weights are mission and evidence 20% each, industry and novelty 15% each, transfer, strategy and critical questions 10% each. Lexical indicators help ranking. Perspectives, corporate reports and research have separate lanes. Eight-week shares break close ties.
+
+Full text, abstract, official summary, partial text and metadata describe access. Metadata stays in the queue. Editorial maturity runs from concept (M0), simulation (M1), controlled lab (M2), pilot (M3), operation (M4) to repeated deployment (M5). Unknown means unresolved. Opinion is outside the scale. These are editorial judgments, separate from peer review and official TRLs. A company report remains attributed. Forecasts are not observations.
+
+Weekly analysis and monthly sample reviews use Stockholm dates. Assisted drafts share an evidence record. Automated comparisons check limited numerical consistency and source excerpts. They cannot establish factual accuracy or independent replication. If analysis is unavailable only the shortlist updates. Treat topic counts, especially critical keywords, as coverage of this index. Time windows, feed caps and changing coverage preclude broader trend inference.
+
+---
+
+## 历史版方法 / Legacy Horizon editions
+
+以下内容说明旧版周刊的规则，保留供查阅历史期次。
+
 ## 这个雷达为谁服务
 
 面向有材料化学、实验放大、质量工程与工业研发背景的材料工程师。当前重点是聚合物与再生塑料，长期方向是 Material Intelligence：用数据和 AI 让研发决策更快、更可靠。每期帮助读者判断四件事：**什么值得读、证据支持到哪里、与我的问题有什么关系、下一步验证什么。**

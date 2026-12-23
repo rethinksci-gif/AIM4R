@@ -1,0 +1,24 @@
+{% assign casefile = site.data.cases | where: "slug", page.case_id | first %}
+{% assign item = casefile[page.lang] %}
+{% assign zh = false %}{% if page.lang == 'zh' %}{% assign zh = true %}{% endif %}
+<p class="case-meta">RETHINKSCILAB · {{ casefile.question }} · {% if zh %}基于摘要的 AI 辅助解读{% else %}AI-assisted reading of abstracts{% endif %}</p>
+<p>{{ item.intro | escape }}</p>
+<h2>{% if zh %}研究证据{% else %}Reported evidence{% endif %}</h2>
+<p>{{ item.evidence | escape }}</p>
+{% if page.case_id == 'batch' %}
+<figure class="errors">
+<figcaption>RMSE · MPa ↓</figcaption>
+{% for bar in site.data.splits %}
+<div>{{ bar[page.lang] }} <b>{{ bar.rmse }} MPa</b></div>
+<div class="bar" style="width:{{ bar.rmse | times: 12.5 }}%"></div>
+{% endfor %}
+</figure>
+{% endif %}
+<h2>{% if zh %}机制与边界 · 编辑分析{% else %}Mechanism and limits · Editorial analysis{% endif %}</h2>
+<p>{{ item.mechanism | escape }}</p><p>{{ item.limit | escape }}</p>
+<aside class="practice"><strong>{{ item.ask | escape }}</strong>
+<details><summary>{% if zh %}先想一个方案，再对照验证建议{% else %}Plan a test, then compare approaches{% endif %}</summary><p>{{ item.test | escape }}</p></details></aside>
+<h2>{% if zh %}核对原文{% else %}Check the sources{% endif %}</h2>
+{% for ref in casefile.sources %}<p><a href="{{ ref.url | escape }}">{{ ref.title | escape }} ↗</a><br><small>{{ ref.date }} · {{ ref.access }}</small></p>{% endfor %}
+<p><a href="https://x.com/RethinkSciLab">@RethinkSciLab ↗</a></p>
+{% include series.html language=page.lang %}

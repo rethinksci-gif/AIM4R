@@ -286,3 +286,33 @@ a.rs-directory:focus-visible { outline: 2px solid currentColor; outline-offset: 
   .hero-intro .hero-copy { line-height: 1.75; text-wrap: pretty; }
   header button, header nav a { min-height: 44px; }
 }
+
+.lab {padding:2rem 0; overflow-wrap:anywhere;line-height:1.65;scroll-margin-top:2rem}
+.lab nav,.lab .controls {display:flex;flex-wrap:wrap;gap:.45rem;margin:1rem 0}
+.lab :is(button,input,select) {max-width:100%;min-width:0;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);padding:.45rem .7rem;border-radius:3px}
+.lab button,.lab summary {cursor:pointer}
+.lab button:hover,.lab button[aria-pressed=true] {background:var(--ink);color:var(--paper)}
+.lab input {flex:1 1 16rem}
+.lab select {flex:1 1 10rem}
+.lab article {padding:1.15rem 0;border-top:1px solid var(--line)}
+.lab h3 {margin:.3rem 0;font-size:1.12em}
+.lab p {margin:.35rem 0;max-width:78ch}
+.lab small,.lab summary {color:var(--muted)}
+.lab a {text-decoration:underline;text-underline-offset:.2em}
+.lab details {margin-top:.7rem}
+.lab .counts {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem}
+.lab .counts section {background:var(--surface);padding:1rem}
+.lab .counts p {display:flex;justify-content:space-between;gap:.5rem}
+.research-hero .hero-intro h1 {font-size:clamp(2rem,4vw,3.8rem);line-height:1.12}
+.latest-card {min-width:0;overflow-wrap:anywhere}
+
+.series {padding:1.4rem 0;border-bottom:1px solid var(--line)}
+.series a {display:grid;grid-template-columns:3rem 1fr auto;align-items:baseline;gap:.45rem;padding:.85rem 0;border-top:1px solid var(--line);text-decoration:none}
+.series a:hover strong {text-decoration:underline}
+.series small,.case-meta {color:var(--muted);font: .85rem/1.6 "DM Mono",monospace}
+.practice,.errors {background:var(--surface);padding:1.25rem;margin:1.5rem 0;line-height:1.65}
+.practice summary {cursor:pointer;text-decoration:underline;margin-top:.7rem}
+.errors figcaption {font-weight:bold;margin-bottom:1rem}
+.errors b {float:right}
+.errors .bar {height:.7rem;background:var(--muted);margin:.35rem 0 1rem;clear:both}
+.errors .bar:last-child {background:var(--ink)}

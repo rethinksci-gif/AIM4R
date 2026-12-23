@@ -1,0 +1,5 @@
+[
+ {"zh":"随机分配记录","en":"Random records","rmse":3.55},
+ {"zh":"相同输入分在同一组","en":"Group identical inputs","rmse":3.52},
+ {"zh":"留出整篇文献","en":"Hold out publications","rmse":7.63}
+]

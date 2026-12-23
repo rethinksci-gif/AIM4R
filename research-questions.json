@@ -1,0 +1,325 @@
+{
+ "schema": 2,
+ "questions": {
+  "Q01": {
+   "en": "Automation or redesign of value-chain decisions?",
+   "zh": "自动化与价值链决策重构，哪种改变更深？",
+   "reviews": [],
+   "related": [],
+   "candidates": [
+    "2ba46c1978c39cf6",
+    "085c042dea0cecad",
+    "253530a76ce893de",
+    "a5b81df3b1651f11",
+    "931e7df22ebdc003"
+   ]
+  },
+  "Q02": {
+   "en": "Which physical resources become scarce as intelligence gets cheaper?",
+   "zh": "智能成本下降后，哪些物理资源会更稀缺？",
+   "reviews": [],
+   "related": [],
+   "candidates": [
+    "feabd484c960b2e9",
+    "f7d4c7fc8449dcf5",
+    "9d71e4d2c917cf26",
+    "fd96fb029db5ae36",
+    "26fa130febca9ada"
+   ]
+  },
+  "Q03": {
+   "en": "Where does AI create the most value in materials-intensive manufacturing?",
+   "zh": "材料密集型制造中，AI 在哪里创造最大经济价值？",
+   "reviews": [
+    {
+     "date": "2026-12-23",
+     "related": [
+      "253530a76ce893de"
+     ],
+     "support": [],
+     "contradictions": [],
+     "zh": [
+      "比较材料时应纳入运行历史。",
+      "产量仍是估算值。仅凭电压漂移无法判断寿命、每千克氢的成本或排放。",
+      "重放同一电价曲线，分别关闭斜率控制与待机功能，记录产气质量、用电量和电压漂移。"
+     ],
+     "en": [
+      "Operating history belongs in the comparison between materials.",
+      "Estimated production leaves the mass balance open. Voltage drift alone cannot establish lifetime, cost or emissions per kilogram.",
+      "Replay the same price trace with ramp control and standby independently disabled. Log gas mass, energy and voltage drift."
+     ]
+    }
+   ],
+   "related": [
+    "253530a76ce893de"
+   ],
+   "candidates": [
+    "085c042dea0cecad",
+    "a5b81df3b1651f11",
+    "249fe7552c14902e",
+    "20444e11d07faa1a",
+    "aceaf77e2ba75494"
+   ]
+  },
+  "Q04": {
+   "en": "Can adaptive control handle recycled feedstock variation better than tighter specifications?",
+   "zh": "自适应控制能否比收紧规格更有效地应对再生料波动？",
+   "reviews": [],
+   "related": [],
+   "candidates": [
+    "04bfa95bbb263abc",
+    "3d82855a450c7bc7",
+    "deeecb7039eda7dd",
+    "ee7bde5b3602440a",
+    "d392cdcb97a33c91"
+   ]
+  },
+  "Q05": {
+   "en": "Can production adapt to variable materials?",
+   "zh": "生产系统能否主动适应原料变化？",
+   "reviews": [],
+   "related": [],
+   "candidates": [
+    "2ba46c1978c39cf6",
+    "085c042dea0cecad",
+    "253530a76ce893de",
+    "a5b81df3b1651f11",
+    "931e7df22ebdc003"
+   ]
+  },
+  "Q06": {
+   "en": "How can operator knowledge retain its operating context?",
+   "zh": "如何保留操作经验所依赖的现场条件？",
+   "reviews": [],
+   "related": [],
+   "candidates": [
+    "2ba46c1978c39cf6",
+    "d790e9727e796c4b",
+    "9ac5fb2b47cf014e",
+    "aceaf77e2ba75494",
+    "5fdbb2793f333610"
+   ]
+  },
+  "Q07": {
+   "en": "What blocks transfer from autonomous labs to production?",
+   "zh": "自主实验室的发现为何难以进入生产？",
+   "reviews": [],
+   "related": [],
+   "candidates": [
+    "feabd484c960b2e9",
+    "f7d4c7fc8449dcf5",
+    "9d71e4d2c917cf26",
+    "fd96fb029db5ae36",
+    "26fa130febca9ada"
+   ]
+  },
+  "Q08": {
+   "en": "Do world models hold under unseen physical conditions?",
+   "zh": "世界模型在未见物理条件下是否可靠？",
+   "reviews": [
+    {
+     "date": "2026-12-23",
+     "related": [
+      "6f66490e0880ce09"
+     ],
+     "support": [],
+     "contradictions": [],
+     "zh": [
+      "微小的夹具变化可能也值得独立验收。",
+      "摘要未提供生产节拍或接管成本。模型排名无法预测单次失败。",
+      "保持照明不变，按任务阶段对比失败情况，再改变照明重复测试。"
+     ],
+     "en": [
+      "A small fixture change may merit its own acceptance test.",
+      "The abstract gives no production cycle times or cost of intervention. A model ranking cannot predict an individual failure.",
+      "Compare failures by task stage at fixed illumination, then repeat under changed illumination."
+     ]
+    }
+   ],
+   "related": [
+    "6f66490e0880ce09"
+   ],
+   "candidates": [
+    "989fbdd4329ecb73",
+    "e77e3a85e59dbea6",
+    "f7d4c7fc8449dcf5",
+    "89d0c54d5e1469e4",
+    "d790e9727e796c4b"
+   ]
+  },
+  "Q09": {
+   "en": "Can product optimization reconcile cost, production, durability, user experience, carbon and recovery?",
+   "zh": "如何同时优化成本、制造、耐用性、体验、碳排与回收？",
+   "reviews": [],
+   "related": [],
+   "candidates": [
+    "04bfa95bbb263abc",
+    "3d82855a450c7bc7",
+    "deeecb7039eda7dd",
+    "ee7bde5b3602440a",
+    "d392cdcb97a33c91"
+   ]
+  },
+  "Q10": {
+   "en": "What is the economic value of a reusable failed experiment?",
+   "zh": "可复用的失败实验有多少经济价值？",
+   "reviews": [],
+   "related": [],
+   "candidates": [
+    "feabd484c960b2e9",
+    "f7d4c7fc8449dcf5",
+    "9d71e4d2c917cf26",
+    "fd96fb029db5ae36",
+    "26fa130febca9ada"
+   ]
+  },
+  "Q11": {
+   "en": "Who decides among engineers, domain models and general AI?",
+   "zh": "工程师、领域模型与通用 AI 如何分配决策权？",
+   "reviews": [
+    {
+     "date": "2026-12-23",
+     "related": [
+      "e77e3a85e59dbea6"
+     ],
+     "support": [],
+     "contradictions": [],
+     "zh": [
+      "交接本身可以作为独立的运行分析单元。",
+      "数据量无法证明安全失效率。摘要未提供独立工厂验证。",
+      "查阅存档轨迹中缺失的重启决策，对比不同平台的恢复标注。"
+     ],
+     "en": [
+      "A handover can be a separate unit of operational analysis.",
+      "Dataset size does not establish a safe failure rate. The abstract gives no independent factory validation.",
+      "Audit archived trajectories for missing restart decisions and compare recovery labels across platforms."
+     ]
+    }
+   ],
+   "related": [
+    "e77e3a85e59dbea6"
+   ],
+   "candidates": [
+    "2ba46c1978c39cf6",
+    "d790e9727e796c4b",
+    "9ac5fb2b47cf014e",
+    "aceaf77e2ba75494",
+    "5fdbb2793f333610"
+   ]
+  },
+  "Q12": {
+   "en": "Why do successful deployments fail to transfer between factories?",
+   "zh": "为什么成功部署的系统换厂后会失效？",
+   "reviews": [
+    {
+     "date": "2026-12-23",
+     "related": [
+      "249fe7552c14902e"
+     ],
+     "support": [],
+     "contradictions": [],
+     "zh": [
+      "异常恢复由谁负责，可能决定任务可行的边界。",
+      "该段未提供接管记录或成本对照。",
+      "控制零件组合，对比换供应商前后的异常记录。"
+     ],
+     "en": [
+      "Recovery responsibility may define a viable task boundary.",
+      "The passage supplies no intervention logs or cost comparison.",
+      "Compare exception logs before and after the change, controlling for part mix."
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "related": [
+      "a5b81df3b1651f11",
+      "249fe7552c14902e"
+     ],
+     "support": [],
+     "contradictions": [],
+     "zh": [
+      "汇总值可用于估计总体暴露程度。本地优先级还需要另一种比较。",
+      "覆盖全体成员国的区间中仅五个排除了零。该设计不能估计消除某一障碍的效果。",
+      "在共同报告样本上复算，并按行业列出缺失观测。"
+     ],
+     "en": [
+      "An aggregate is useful for estimating total exposure. Local priorities require another comparison.",
+      "Only five intervals spanning all member states excluded zero. The design does not estimate the effect of removing a barrier.",
+      "Repeat the comparison on a common reporting panel and tabulate missing observations by industry."
+     ]
+    }
+   ],
+   "related": [
+    "a5b81df3b1651f11",
+    "249fe7552c14902e"
+   ],
+   "candidates": [
+    "2ba46c1978c39cf6",
+    "085c042dea0cecad",
+    "253530a76ce893de",
+    "931e7df22ebdc003",
+    "152535d65ae37c79"
+   ]
+  },
+  "Q13": {
+   "en": "Can AI cut experimental costs and accelerate scale-up?",
+   "zh": "AI 能否降低试验成本并加快放大？",
+   "reviews": [],
+   "related": [],
+   "candidates": [
+    "253530a76ce893de",
+    "e8f6b3cf9f0db20e",
+    "ea240e88dc4b2066",
+    "6f9fcf81523548fa",
+    "0806e02851f35cec"
+   ]
+  },
+  "Q14": {
+   "en": "Which engineering skills gain value as AI improves?",
+   "zh": "哪些材料与工程能力会随 AI 进步而升值？",
+   "reviews": [
+    {
+     "date": "2026-12-23",
+     "related": [
+      "51dd749bfd9f4180"
+     ],
+     "support": [],
+     "contradictions": [],
+     "zh": [
+      "按物性绘制失效区间可能比综合排名更实用。",
+      "纯液体结果不足以判断混合配方中的表现。",
+      "匹配分子大小，留出官能团类别，用经验力场对照带符号误差。"
+     ],
+     "en": [
+      "A property-specific exclusion map may be more useful than one ranking.",
+      "These neat liquids cannot establish performance in formulated mixtures.",
+      "Match solvents by size, hold out functional groups and compare signed errors against an empirical force field."
+     ]
+    }
+   ],
+   "related": [
+    "51dd749bfd9f4180"
+   ],
+   "candidates": [
+    "253530a76ce893de",
+    "e8f6b3cf9f0db20e",
+    "ea240e88dc4b2066",
+    "6f9fcf81523548fa",
+    "0806e02851f35cec"
+   ]
+  },
+  "Q15": {
+   "en": "Can technical optimization undermine customer value?",
+   "zh": "技术最优是否可能损害客户价值？",
+   "reviews": [],
+   "related": [],
+   "candidates": [
+    "085c042dea0cecad",
+    "a5b81df3b1651f11",
+    "249fe7552c14902e",
+    "20444e11d07faa1a",
+    "aceaf77e2ba75494"
+   ]
+  }
+ }
+}
