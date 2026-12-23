@@ -1571,6 +1571,7 @@ class TestHTTPStatusHandling:
             assert "[green]" in printed
         self._cleanup()
 
+    @patch("src.url_security._resolve_hostname", new=AsyncMock(return_value={"93.184.216.34"}))
     def test_3xx_redirect_prints_warning(self):
         notifier = self._make_notifier()
         mock_response = MagicMock()

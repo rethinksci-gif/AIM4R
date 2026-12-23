@@ -1,0 +1,79 @@
+{
+ "schema": 2,
+ "reviews": {
+  "2026-12-23": {
+   "pillars": {
+    "manufacturing": 12,
+    "economics": 2,
+    "physical": 41,
+    "materials": 27,
+    "science": 12,
+    "people": 1,
+    "circularity": 3
+   },
+   "sources": {
+    "Crossref · University of Michigan manufacturing digital twin": 1,
+    "Crossref · AI adoption manufacturing tacit knowledge": 3,
+    "MIT News": 2,
+    "arXiv · Autonomous experiments & experiment design": 48,
+    "Crossref · machine learning injection molding process optimization": 3,
+    "arXiv · AI for materials & polymers": 21,
+    "Crossref · Georgia Tech industrial AI manufacturing": 2,
+    "Stanford HAI": 2,
+    "arXiv · Manufacturing process, inspection & sorting": 3,
+    "arXiv · Uncertainty, shift & provenance in materials/process data": 1,
+    "Crossref · recycled polymer machine learning validation": 3,
+    "AIM4R archive · arXiv": 6,
+    "Crossref · self-driving laboratory experimental throughput": 2,
+    "Crossref · industrial AI manufacturing field experiment productivity": 1
+   },
+   "evidence": {
+    "insufficient evidence": 10,
+    "institution-reported comparison": 1,
+    "preprint": 85,
+    "forecast": 1,
+    "expert opinion": 1
+   },
+   "priorities": [
+    "20444e11d07faa1a",
+    "ea240e88dc4b2066",
+    "085c042dea0cecad",
+    "f8f3cf33dc225afa",
+    "833b424010e174e1",
+    "931e7df22ebdc003",
+    "81307da70db299f4"
+   ],
+   "analysis": {
+    "en": [
+     "A control policy changed voltage drift, a benchmark change reversed some sector comparisons, and perturbation tests separated robot capabilities. The practical question is which comparison matches the intended decision.",
+     "Both robotics projects extend evaluation beyond completion. Perturbation and recovery are distinct endpoints, so this is methodological overlap only.",
+     "Landay expects narrow tasks to lead adoption. Position sensitivity qualifies that forecast because even a fixed task may leave the training distribution. There is no direct contradiction.",
+     "Neither a ranking of adoption barriers nor simulated solvent errors establish the cost per qualified product. That link requires a local comparator, operating history and intervention records.",
+     "If exception losses become measurable, narrowly bounded controllers could become easier to qualify.",
+     "Isolate standby effects first, test grouped errors next, then price manual recovery."
+    ],
+    "zh": [
+     "控制策略改变了电压漂移，更换参照基准逆转了部分行业比较，扰动测试则区分了机器人能力。关键在于比较口径是否对应实际决策。",
+     "两个机器人项目都扩展了任务完成之外的评价维度。一个研究变化，一个记录恢复，尚无同一指标的独立复现。",
+     "Landay 看好边界明确的任务。位置变化带来的困难提示，任务相同也可能超出训练范围。这是对预测的限制，尚不足以否定预测。",
+     "采用障碍排名和溶剂模拟误差都不能说明单位合格品成本。还需要当地对照、运行历史和干预记录。",
+     "若现场能连续记录异常及损失，限定工况的控制策略可能更容易通过验收。",
+     "先隔离待机效应，再检验分组误差，最后核算人工恢复成本。"
+    ]
+   },
+   "access": {
+    "abstract": 91,
+    "official summary": 2,
+    "partial text": 2,
+    "full text": 3
+   },
+   "questions": [
+    "Q03",
+    "Q08",
+    "Q11",
+    "Q12",
+    "Q14"
+   ]
+  }
+ }
+}

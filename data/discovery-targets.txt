@@ -1,0 +1,96 @@
+Stanford HAI|world models physical reliability
+Stanford Digital Economy Lab|AI adoption productivity field experiment
+MIT CSAIL|robotics failure recovery
+MIT Sloan|AI adoption human oversight
+UC Berkeley|materials autonomous laboratory
+Lawrence Berkeley National Laboratory|materials discovery active learning
+Carnegie Mellon University|industrial robotics generalization
+Harvard Business School|AI work productivity field experiment
+Princeton University|AI physical reasoning
+Northwestern University|polymer machine learning
+Georgia Tech|industrial AI manufacturing
+University of Michigan|manufacturing digital twin
+University of Illinois Urbana-Champaign|materials informatics
+NBER|automation productivity empirical
+Argonne National Laboratory|autonomous experiment materials
+Oak Ridge National Laboratory|AI manufacturing
+NIST|manufacturing uncertainty
+ETH Zurich|robot learning transfer
+EPFL|materials machine learning validation
+Cambridge Institute for Manufacturing|AI adoption factory
+University of Oxford|AI tacit knowledge
+Imperial College London|chemical process optimization
+Alan Turing Institute|industrial digital twins
+University College London|technology diffusion AI
+Technical University of Munich|robotics factory
+Max Planck|machine learning materials
+Fraunhofer IPA|industrial automation
+Fraunhofer IML|logistics industrial AI
+Fraunhofer IWM|machine learning polymer
+RWTH Aachen|injection molding machine learning
+TU Delft|recycling data driven
+Eindhoven University of Technology|polymer processing machine learning
+KU Leuven|AI sorting recycling
+Chalmers|industrial AI lifecycle
+KTH|AI adaptive manufacturing
+Lund University|AI production
+RISE Sweden|AI polymer recycling
+WASP Sweden|robotics generalization
+VTT Finland|machine learning recycling
+Technical University of Denmark|AI process control
+SINTEF|industrial digital twin
+University of Toronto Acceleration Consortium|self-driving laboratory
+Vector Institute|AI materials discovery
+University of British Columbia|AI materials
+McGill University|machine learning chemistry
+清华大学|具身智能 工业制造 真实场景
+北京大学|人工智能 材料研发 实验验证
+浙江大学|工业大模型 工艺优化
+上海交通大学|机器学习 注塑 成型 工艺参数
+中国科学技术大学|自驱动实验室 材料发现
+中国科学院|人工智能 科研范式 变革
+上海人工智能实验室|世界模型 物理一致性
+西湖大学|人工智能 材料发现
+南方科技大学|工业智能体 制造系统
+香港科技大学|人工智能 传统制造业 生产效率
+National University of Singapore|materials informatics
+Nanyang Technological University|automated laboratory
+A*STAR|AI manufacturing
+University of Tokyo|polymer informatics
+RIKEN|robotics transfer
+NIMS Japan|machine learning materials
+KAIST|industrial AI defect detection
+Google DeepMind|world model physical consistency
+Microsoft Research|AI science experiments
+NVIDIA Research|sim to real robotics
+IBM Research|materials AI
+Meta FAIR|robot learning generalization
+Physical Intelligence|robotics manipulation
+Toyota Research Institute|machine learning materials
+Siemens|industrial AI deployment
+ABB|robotics factory
+Bosch Research|machine learning defect detection
+Schneider Electric|AI manufacturing energy
+Rockwell Automation|predictive maintenance factory
+Dassault Systèmes|digital twins manufacturing
+Autodesk Research|AI engineering product design
+Ansys|machine learning simulation
+AspenTech|chemical process control AI
+BASF|AI chemical production
+Dow|machine learning polymer
+Covestro|machine learning polymer
+Borealis|machine learning recycling
+LyondellBasell|AI recycling
+SABIC|machine learning formulation
+Evonik|materials machine learning
+Mitsubishi Chemical|AI materials
+OECD|AI industrial productivity
+World Economic Forum|industrial AI deployment
+International Energy Agency|AI industrial energy
+UNIDO|AI manufacturing adoption
+European Commission Joint Research Centre|AI circular economy
+European Patent Office|AI technology diffusion
+International Federation of Robotics|automation economics
+Bruegel|AI economic productivity
+Stanford AI Index|AI robotics adoption
+MIT Work of the Future|AI workplace adoption

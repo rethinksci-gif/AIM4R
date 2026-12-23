@@ -1,76 +1,63 @@
 name: AIM4R Research Radar
-
 on:
   schedule:
-    # Weekly, Sunday 23:00 UTC (Monday 07:00 Asia/Shanghai). The research
-    # config looks back one week (nine days for arXiv, to cover its
-    # announcement lag) and the history ledger removes items already handled,
-    # so a delayed run loses nothing and the overlap duplicates nothing.
-    - cron: '0 23 * * 0'
-  workflow_dispatch:      # Allow manual trigger
-
+    - cron: '15 5 * * *'
+  workflow_dispatch:
+    inputs:
+      period:
+        type: choice
+        options: [auto, daily, weekly, monthly]
+        default: auto
 concurrency:
   group: aim4r-radar
   cancel-in-progress: false
-
 jobs:
   research-radar:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     permissions:
-      contents: write  # Needed to publish to gh-pages
-
+      contents: write
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v6
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Install uv
-        uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v6
         with:
           version: "0.11.26"
-
-      - name: Install dependencies
-        run: uv sync
-
-      - name: Restore run history from gh-pages
-        # The ledger of seen items and run statuses lives next to the
-        # published site. A missing ledger (first run) starts empty.
+      - run: uv sync --frozen
+      - name: Restore published editions and incremental indexes
         run: |
-          mkdir -p docs/_data
-          if git fetch --depth=1 origin gh-pages \
-             && git show FETCH_HEAD:_data/aim4r_history.json > docs/_data/aim4r_history.json; then
-            echo "Restored history ledger."
-          else
-            rm -f docs/_data/aim4r_history.json
-            echo "No history ledger on gh-pages yet; starting fresh."
-          fi
-
-      - name: Run research radar
-        id: radar
+          git fetch --depth=1 origin gh-pages
+          git archive FETCH_HEAD _posts _data/aim4r_history.json | tar -x -C docs
+          for name in research-stream research-questions institutions source-health weekly-brief monthly; do
+            if git cat-file -e "FETCH_HEAD:$name.json" 2>/dev/null; then
+              git show "FETCH_HEAD:$name.json" > "docs/$name.json"
+            fi
+          done
+      - uses: actions/cache@v4
+        with:
+          path: .aim4r/cache
+          key: aim4r-public-v2-${{ github.run_id }}
+          restore-keys: aim4r-public-v2-
+      - name: Update research stream and due reviews
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: uv run horizon --config data/config.material-intel.json
-
-      - name: Set current date as environment variable
-        if: always()
-        run: echo "DATE=$(date -u +'%Y-%m-%d')" >> $GITHUB_ENV
-
-      - name: Deploy edition and run status to GitHub Pages
-        # Runs after failures too, so the site shows "collection failed" or
-        # "processing failed" instead of silently showing nothing. A failed
-        # run writes no post, only its status. The job still fails, so the
-        # failure is also reported by GitHub.
-        if: always() && hashFiles('docs/_data/aim4r_history.json') != ''
+          PERIOD: ${{ inputs.period || 'auto' }}
+        run: |
+          case "$PERIOD" in
+            weekly) uv run python -m src.intelligence --weekly ;;
+            monthly) uv run python -m src.intelligence --monthly --days 30 ;;
+            daily) uv run python -m src.intelligence ;;
+            auto) uv run python -m src.intelligence --auto ;;
+            *) exit 1 ;;
+          esac
+          uv run python scripts/verify_indexes.py
+      - name: Publish valid site only
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./docs
-          keep_files: true  # Keep existing editions on gh-pages branch
-          commit_message: "Research radar: ${{ env.DATE }} (${{ steps.radar.outcome }})"
+          keep_files: true
           publish_branch: gh-pages
           enable_jekyll: true

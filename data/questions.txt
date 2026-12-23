@@ -1,0 +1,15 @@
+Automation or redesign of value-chain decisions?|自动化与价值链决策重构，哪种改变更深？|manufacturing
+Which physical resources become scarce as intelligence gets cheaper?|智能成本下降后，哪些物理资源会更稀缺？|science
+Where does AI create the most value in materials-intensive manufacturing?|材料密集型制造中，AI 在哪里创造最大经济价值？|economics
+Can adaptive control handle recycled feedstock variation better than tighter specifications?|自适应控制能否比收紧规格更有效地应对再生料波动？|circularity
+Can production adapt to variable materials?|生产系统能否主动适应原料变化？|manufacturing
+How can operator knowledge retain its operating context?|如何保留操作经验所依赖的现场条件？|people
+What blocks transfer from autonomous labs to production?|自主实验室的发现为何难以进入生产？|science
+Do world models hold under unseen physical conditions?|世界模型在未见物理条件下是否可靠？|physical
+Can product optimization reconcile cost, production, durability, user experience, carbon and recovery?|如何同时优化成本、制造、耐用性、体验、碳排与回收？|circularity
+What is the economic value of a reusable failed experiment?|可复用的失败实验有多少经济价值？|science
+Who decides among engineers, domain models and general AI?|工程师、领域模型与通用 AI 如何分配决策权？|people
+Why do successful deployments fail to transfer between factories?|为什么成功部署的系统换厂后会失效？|manufacturing
+Can AI cut experimental costs and accelerate scale-up?|AI 能否降低试验成本并加快放大？|materials
+Which engineering skills gain value as AI improves?|哪些材料与工程能力会随 AI 进步而升值？|materials
+Can technical optimization undermine customer value?|技术最优是否可能损害客户价值？|economics

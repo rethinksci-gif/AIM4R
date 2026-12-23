@@ -2,8 +2,8 @@
 layout: default
 page_kind: home
 lang: zh-CN
-title: AIM4R · 材料研发研究雷达
-description: AI for Materials R&D & Manufacturing — 面向材料研发工程师的研究雷达：值得读什么、证据到哪里、下一步验证什么。
+title: AIM4R · AI、材料与物理世界
+description: AI, Materials & the Physical World · RethinkSciLab
 ---
 
 {% assign languages = 'zh,en' | split: ',' %}
@@ -15,34 +15,25 @@ description: AI for Materials R&D & Manufacturing — 面向材料研发工程�
 <div class="digest-language" id="lang-{{ language }}" lang="{{ language }}">
   <section class="research-hero">
     <div class="hero-intro">
-      <p class="eyebrow"><span class="live-dot"></span> AIM4R / AI FOR MATERIALS R&amp;D &amp; MANUFACTURING</p>
+      <p class="eyebrow">AIM4R / <a href="https://x.com/RethinkSciLab">RethinkSciLab ↗</a></p>
       {% if language == 'zh' %}
-      <h1>材料研发的 AI 研究雷达。<br><span>先看证据，再谈意义。</span></h1>
-      <p class="hero-copy">每周围绕配方设计、实验选择、跨批次验证与制造质量，从论文、预印本、研究机构和工业来源中精选原文：主刊最多三条，另设最多一条探索内容，说明它新增了什么、证据成立在什么材料和条件上、哪里还没有被证明，以及下一步可以验证什么。没有合格内容的一周不凑数。</p>
+      <h1>AI、材料与物理世界</h1>
+      <p class="hero-copy">持续追踪人工智能如何改变科学发现、材料研发、传统制造业与现实世界的价值创造。</p>
+      <p>追踪证据。理解机制。质疑假设。探索产业影响。</p>
       {% else %}
-      <h1>An AI research radar for materials R&amp;D.<br><span>Evidence first, significance second.</span></h1>
-      <p class="hero-copy">Each week, up to three main picks and one exploration item on formulation, experiment selection, cross-batch validation and manufacturing quality — drawn from papers, preprints, research labs and industry — with what is new, which materials and conditions the evidence covers, what is not yet shown, and what to verify next. Quiet weeks stay empty.</p>
+      <h1>AI, Materials &amp; the Physical World</h1>
+      <p class="hero-copy">Research intelligence on how AI is changing science, materials, manufacturing and traditional industries.</p>
+      <p>Follow the evidence. Understand the mechanisms. Question the assumptions. Explore the industrial implications.</p>
       {% endif %}
-      <ul class="topic-strip" aria-label="{% if language == 'zh' %}关注方向{% else %}Coverage{% endif %}">
-        {% if language == 'zh' %}
-        <li><a href="#topics-{{ language }}-ai-materials">AI × 材料与聚合物研发</a></li>
-        <li><a href="#topics-{{ language }}-lab-automation">实验自动化与制造闭环</a></li>
-        <li><a href="#topics-{{ language }}-data-trust">数据上下文、验证与可信决策</a></li>
-        <li><a href="#topics-{{ language }}-transferable-methods">可迁移方法与开源工具</a></li>
-        {% else %}
-        <li><a href="#topics-{{ language }}-ai-materials">AI × Materials &amp; Polymer R&amp;D</a></li>
-        <li><a href="#topics-{{ language }}-lab-automation">Lab Automation &amp; Manufacturing Loops</a></li>
-        <li><a href="#topics-{{ language }}-data-trust">Data Context, Validation &amp; Trust</a></li>
-        <li><a href="#topics-{{ language }}-transferable-methods">Transferable Methods &amp; Open Tools</a></li>
-        {% endif %}
-      </ul>
+      <p>A research intelligence project by RethinkSciLab.</p>
+      <a class="primary-action" href="#lab-{{ language }}">{% if language == 'zh' %}浏览研究流{% else %}Research stream{% endif %} ↓</a>
     </div>
     <aside class="latest-card">
       <p class="eyebrow">{% if language == 'zh' %}最新一期{% else %}LATEST EDITION{% endif %} <span aria-hidden="true">↗</span></p>
       {% if latest %}
       <time class="latest-date" datetime="{{ latest.date | date_to_xmlschema }}">{{ latest.date | date: '%m.%d' }}<small>{{ latest.date | date: '%Y' }} / {{ language | upcase }}</small></time>
       <ol class="latest-picks">
-        {% for pick in latest.picks %}
+        {% for pick in latest.picks limit:3 %}
         <li><a href="{{ latest.url | relative_url }}#{{ pick.anchor }}"><strong>{{ pick.title | escape }}</strong>{% if pick.why %}<span>{{ pick.why | escape }}</span>{% endif %}</a></li>
         {% endfor %}
       </ol>
@@ -54,9 +45,11 @@ description: AI for Materials R&D & Manufacturing — 面向材料研发工程�
     </aside>
   </section>
 
+  {% include series.html language=language %}
+  <section class="lab" id="lab-{{ language }}"><a href="research-stream.json">Research stream · JSON</a></section>
   {% if radar_runs %}
   <section class="run-status" aria-labelledby="status-{{ language }}">
-    <h2 class="section-number" id="status-{{ language }}">{% if language == 'zh' %}最近运行状态{% else %}RECENT RUNS{% endif %}</h2>
+    <h2 class="section-number" id="status-{{ language }}">{% if language == 'zh' %}旧版周刊运行记录{% else %}HORIZON RUN HISTORY{% endif %}</h2>
     <ol class="run-list">
       {% for run in radar_runs limit: 7 %}
       <li data-status="{{ run.status }}"><time>{{ run.date }}</time>
@@ -75,31 +68,6 @@ description: AI for Materials R&D & Manufacturing — 面向材料研发工程�
     </ol>
   </section>
   {% endif %}
-
-  <section class="topic-browse" aria-labelledby="topics-heading-{{ language }}">
-    <div class="archive-heading"><div><p class="section-number">{% if language == 'zh' %}按主题浏览{% else %}BROWSE BY TOPIC{% endif %}</p><h2 id="topics-heading-{{ language }}">{% if language == 'zh' %}近期精选{% else %}Recent picks{% endif %}</h2></div></div>
-    <div class="topic-grid">
-      {% assign topic_ids = 'ai-materials,lab-automation,data-trust,transferable-methods' | split: ',' %}
-      {% for topic_id in topic_ids %}
-      <article class="topic-column" id="topics-{{ language }}-{{ topic_id }}">
-        <h3>{% case topic_id %}
-          {% when 'ai-materials' %}{% if language == 'zh' %}AI × 材料与聚合物研发{% else %}AI × Materials &amp; Polymer R&amp;D{% endif %}
-          {% when 'lab-automation' %}{% if language == 'zh' %}实验自动化与制造闭环{% else %}Lab Automation &amp; Manufacturing Loops{% endif %}
-          {% when 'data-trust' %}{% if language == 'zh' %}数据上下文、验证与可信决策{% else %}Data Context, Validation &amp; Trust{% endif %}
-          {% else %}{% if language == 'zh' %}可迁移方法与开源工具{% else %}Transferable Methods &amp; Open Tools{% endif %}
-        {% endcase %}</h3>
-        <ul>
-          {% assign shown = 0 %}
-          {% for edition in editions %}{% for pick in edition.picks %}{% if pick.topic == topic_id and shown < 5 %}
-          <li><a href="{{ edition.url | relative_url }}#{{ pick.anchor }}">{{ pick.title | escape }}</a><span class="topic-meta">{{ edition.date | date: '%m-%d' }}{% if pick.track == 'explore' %} · {% if language == 'zh' %}探索{% else %}explore{% endif %}{% endif %}</span></li>
-          {% assign shown = shown | plus: 1 %}
-          {% endif %}{% endfor %}{% endfor %}
-          {% if shown == 0 %}<li class="topic-empty">{% if language == 'zh' %}暂无精选{% else %}No picks yet{% endif %}</li>{% endif %}
-        </ul>
-      </article>
-      {% endfor %}
-    </div>
-  </section>
 
   <section class="archive-section" id="archive-{{ language }}">
     <div class="archive-heading"><div><p class="section-number">{% if language == 'zh' %}归档 / {{ posts.size }} 期{% else %}THE ARCHIVE / {{ posts.size }} EDITIONS{% endif %}</p><h2>{% if language == 'zh' %}全部期次{% else %}All editions{% endif %}</h2></div><a href="{{ '/feed-' | append: language | append: '.xml' | relative_url }}">{% if language == 'zh' %}订阅中文 RSS{% else %}Subscribe via RSS{% endif %} ↗</a></div>

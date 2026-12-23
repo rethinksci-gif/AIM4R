@@ -64,3 +64,8 @@ logs/*.log
 todo.txt
 .ruff_cache
 .pytest_cache
+research-vault/
+.aim4r/
+docs/.jekyll-cache/
+
+!docs/_posts/*-brief-*.md

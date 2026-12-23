@@ -6,3 +6,4 @@
 <link rel="alternate" type="application/atom+xml" title="AIM4R English Digest" href="{{ '/feed-en.xml' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/aim4r.css' | relative_url }}">
 <script src="{{ '/assets/js/aim4r.js' | relative_url }}" defer></script>
+{% if page.page_kind == "home" %}<script src="{{ "/assets/js/stream.js" | relative_url }}" defer></script>{% endif %}

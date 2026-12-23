@@ -1,0 +1,36 @@
+{
+ "schema": 2,
+ "institutions": {
+  "MIT News": {
+   "ids": [
+    "253530a76ce893de",
+    "1fa1935d31dccbd0",
+    "e652a8cea9964851",
+    "f4d5cc76792a20c6",
+    "e07fedf840f05ba0",
+    "babb1d695637283d",
+    "87631feae5b67cf1"
+   ],
+   "mode": "feed"
+  },
+  "Stanford HAI": {
+   "ids": [
+    "249fe7552c14902e",
+    "70fb7f95a06ff084"
+   ],
+   "mode": "curated"
+  },
+  "Microsoft Research Blog": {
+   "ids": [
+    "bafa68df361fc999"
+   ],
+   "mode": "feed"
+  },
+  "清华大学": {
+   "ids": [
+    "1df5fd09f9251f31"
+   ],
+   "mode": "curated"
+  }
+ }
+}

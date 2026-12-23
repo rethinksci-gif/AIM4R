@@ -1,0 +1,115 @@
+[
+  {
+    "slug": "batch",
+    "question": "Q04",
+    "ids": [
+      "3d82855a450c7bc7",
+      "8a493bbe312deef2"
+    ],
+    "zh": {
+      "title": "预测下一批再生料，测试集该留出什么？",
+      "intro": "假设同一批原料做了多次试验。随机拆分记录后，模型可能已经见过测试样本所属批次。采购团队下一次遇到的却是一整批陌生原料。",
+      "evidence": "Gao 等在再生骨料混凝土强度预印本中，分析了来自 110 篇文献的 1,649 条记录。XGBoost 的均方根误差随划分方式变化。下图数值均来自摘要。",
+      "mechanism": "把相同输入放在一起，误差几乎没变。留出整篇文献后，模型还要应对不同来源之间的差异，例如原料、设备或测量方式。仅凭这些数据无法区分各因素的贡献。另一项纤维增强聚合物复合材料研究按材料配置留出，发现考虑织物结构的简单基线也很有竞争力。",
+      "limit": "文献来源与生产批次是两种不同的分组。不能把混凝土的误差倍数套用到再生聚丙烯，也不能据此认定模型记住了批次。",
+      "ask": "如果模型要决定是否接收新供应商的首批原料，只留出一个批次够吗？",
+      "test": "先按供应商分组，确保测试供应商的全部批次都未参与训练和调参。再做同一供应商内按时间留批的对照。分别比较误收、误拒和需要人工复检的比例，并与现行验收规则比较。两种划分回答不同的采购问题。"
+    },
+    "en": {
+      "title": "What should you hold out before predicting the next recycled lot?",
+      "intro": "Several specimens can come from one lot. A random split may let the model see that lot during training. A buyer evaluating a new delivery faces an entire lot the model has never seen.",
+      "evidence": "In a preprint on recycled aggregate concrete strength, Gao and colleagues analysed 1,649 records from 110 publications. The abstract reports the following XGBoost root mean squared errors under different splits.",
+      "mechanism": "Grouping identical inputs barely changed the error. Holding out publications introduces differences between sources, potentially including feedstock, equipment and measurement practices. These results cannot separate those effects. A separate fibre-reinforced polymer study held out material configurations and found simple weave-aware baselines competitive.",
+      "limit": "A publication and a production lot represent different groups. The concrete error ratio cannot be transferred to recycled polypropylene, and the result alone cannot establish batch memorisation.",
+      "ask": "If the decision concerns a new supplier’s first delivery, is holding out a single lot enough?",
+      "test": "Exclude every lot from the test supplier during training and tuning. Separately, hold out later lots from known suppliers. Compare false acceptance, false rejection and manual inspection rates against current acceptance rules. Each split tests a different purchasing decision."
+    },
+    "sources": [
+      {
+        "title": "Publication-level validation reveals higher errors in machine learning predictions of recycled aggregate concrete compressive strength",
+        "url": "https://doi.org/10.21203/rs.3.rs-11974309/v1",
+        "date": "2026-12-17",
+        "access": "abstract"
+      },
+      {
+        "title": "Material-grouped validation of machine-learning surrogates for fibre-reinforced polymer composites with implications for additive manufacturing and AI-assisted design",
+        "url": "https://doi.org/10.1007/s44578-026-00010-1",
+        "date": "2026-11-16",
+        "access": "abstract"
+      }
+    ]
+  },
+  {
+    "slug": "carryover",
+    "question": "Q05",
+    "ids": [
+      "1ef32f19eb90e0c2"
+    ],
+    "zh": {
+      "title": "换配方后，上一锅还在影响下一次实验吗？",
+      "intro": "两次配方表完全相同的试验，前一批材料却不同。模型看到的是同一个输入，设备经历的是两段不同的历史。",
+      "evidence": "Hernández-del-Valle 等的 ChemRxiv 预印本摘要描述了聚丙烯配色中的换料残留。另一组 PLA/PBAT/抗冲改性剂试验经过 4 轮优化，新增 20 个配方，实验观察到的帕累托超体积相对初始设计增加 29.8%。部分工位之间仍由人员转运。",
+      "mechanism": "如果设备残留改变实际组成，投料设定与样品组成就会偏离。连续推荐相近配方时，模型可能把顺序效应归因于某种添加剂。这个解释仍需试验区分。",
+      "limit": "两组试验不能合并归因。超体积衡量多个目标之间可选方案的扩展，无法据此推算单项强度、生产良率或经济回报。",
+      "ask": "怎样区分换料残留、仪器漂移和真正的配方效应？",
+      "test": "让同一目标配方分别跟在不同前序配方之后，随机安排这些组合，插入固定参照样。记录清机用量、取样顺序和色差随时间的变化。若参照样也同步漂移，优先检查测量系统。"
+    },
+    "en": {
+      "title": "Does the previous formulation still influence the next experiment?",
+      "intro": "Two runs can share a recipe and follow different materials. The model sees identical inputs while the equipment has two different histories.",
+      "evidence": "A ChemRxiv preprint by Hernández-del-Valle and colleagues reports carryover during polypropylene colour matching. A separate PLA/PBAT/impact-modifier campaign added 20 formulations over 4 rounds. Observed Pareto hypervolume increased 29.8% relative to the initial design. Some station transfers required operators.",
+      "mechanism": "Residual material could move actual composition away from the recipe. When successive recommendations are similar, a model might attribute sequence effects to an additive. That explanation needs testing.",
+      "limit": "The two campaigns cannot establish a shared cause. Hypervolume describes the extent of multi-objective trade-offs. It cannot establish gains in strength, production yield or financial return.",
+      "ask": "How could you distinguish carryover from instrument drift and a genuine formulation effect?",
+      "test": "Run the same target after different predecessor formulations, randomise those pairs and interleave a fixed reference specimen. Record purge mass, sampling order and colour difference over time. Parallel drift in the reference would warrant checking the measurement system."
+    },
+    "sources": [
+      {
+        "title": "A SELF-DRIVING LABORATORY FOR CLOSED-LOOP OPTIMIZATION OF THERMOPLASTIC FORMULATIONS",
+        "url": "https://doi.org/10.26434/chemrxiv.15013837/v1",
+        "date": "2026-12-13",
+        "access": "abstract"
+      }
+    ]
+  },
+  {
+    "slug": "recovery",
+    "question": "Q11",
+    "ids": [
+      "e77e3a85e59dbea6",
+      "6f66490e0880ce09"
+    ],
+    "zh": {
+      "title": "机器人停下之后，谁负责恢复生产？",
+      "intro": "一段录像在机器人停止动作时结束。读者可以判断它停了下来，却看不到重新定位、等待确认和返工分别耗费了多少时间。",
+      "evidence": "SafeRobo 预印本摘要报告了 500 小时、38,148 条完整轨迹，记录了干扰发生、停止和恢复的过程。另一篇预印本 EmbodiGrade 对 21 个模型的受控评估发现，新的物体位置和动作尤其困难。",
+      "mechanism": "恢复时，工件可能已偏离原位置。把中断事件和恢复后的首件质量关联起来，才有机会判断再次启动是否真正恢复了合格产出。",
+      "limit": "两项研究各自研究不同问题。摘要没有给出工厂的接管工时、停机成本或独立安全认证。",
+      "ask": "两条线任务完成率相同，怎样判断哪条线的人工负担更重？",
+      "test": "用现有事件日志拆分等待、人工介入和恢复到首件合格三个阶段。按异常类型与产品组合分层，比较每百件合格品的人工介入分钟数，并单独检查极长的恢复事件。"
+    },
+    "en": {
+      "title": "Who gets production moving again after a robot stops?",
+      "intro": "A recording ends when a robot stops. You can see the stop. You cannot see how long repositioning, waiting for approval or rework took.",
+      "evidence": "The SafeRobo preprint abstract describes 500 hours and 38,148 complete trajectories covering interference, stops and resumption. A separate preprint, EmbodiGrade, reports that new object positions and actions were particularly difficult in controlled tests of 21 models.",
+      "mechanism": "The workpiece may have shifted during an interruption. Linking each event to the quality of the first part after restart could show whether the line actually resumed producing acceptable parts.",
+      "limit": "These studies address different questions. Their abstracts establish neither factory intervention time nor downtime cost or independent safety certification.",
+      "ask": "Two lines show equal completion rates. How would you compare their demands on operators?",
+      "test": "Use existing logs to separate waiting, hands-on intervention and time to the first conforming part. Stratify by incident and product mix. Compare operator minutes per hundred conforming parts and inspect unusually long recoveries separately."
+    },
+    "sources": [
+      {
+        "title": "SafeRobo: Real-World Data for Training Generalist Robots in Safe Manipulation",
+        "url": "https://arxiv.org/abs/2612.35137",
+        "date": "2026-12-21",
+        "access": "abstract"
+      },
+      {
+        "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+        "url": "https://arxiv.org/abs/2612.34004",
+        "date": "2026-12-21",
+        "access": "abstract"
+      }
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "ids": [
+   "253530a76ce893de",
+   "a5b81df3b1651f11",
+   "6f66490e0880ce09",
+   "e77e3a85e59dbea6",
+   "51dd749bfd9f4180",
+   "249fe7552c14902e"
+  ],
+  "text": {
+   "en": [
+    "A control policy changed voltage drift, a benchmark change reversed some sector comparisons, and perturbation tests separated robot capabilities. The practical question is which comparison matches the intended decision.",
+    "Both robotics projects extend evaluation beyond completion. Perturbation and recovery are distinct endpoints, so this is methodological overlap only.",
+    "Landay expects narrow tasks to lead adoption. Position sensitivity qualifies that forecast because even a fixed task may leave the training distribution. There is no direct contradiction.",
+    "Neither a ranking of adoption barriers nor simulated solvent errors establish the cost per qualified product. That link requires a local comparator, operating history and intervention records.",
+    "If exception losses become measurable, narrowly bounded controllers could become easier to qualify.",
+    "Isolate standby effects first, test grouped errors next, then price manual recovery."
+   ],
+   "zh": [
+    "控制策略改变了电压漂移，更换参照基准逆转了部分行业比较，扰动测试则区分了机器人能力。关键在于比较口径是否对应实际决策。",
+    "两个机器人项目都扩展了任务完成之外的评价维度。一个研究变化，一个记录恢复，尚无同一指标的独立复现。",
+    "Landay 看好边界明确的任务。位置变化带来的困难提示，任务相同也可能超出训练范围。这是对预测的限制，尚不足以否定预测。",
+    "采用障碍排名和溶剂模拟误差都不能说明单位合格品成本。还需要当地对照、运行历史和干预记录。",
+    "若现场能连续记录异常及损失，限定工况的控制策略可能更容易通过验收。",
+    "先隔离待机效应，再检验分组误差，最后核算人工恢复成本。"
+   ]
+  }
+ }
+]

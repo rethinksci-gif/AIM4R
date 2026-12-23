@@ -1,6 +1,6 @@
 theme: jekyll-theme-cayman
-title: AIM4R · 材料研发研究雷达
-description: AI for Materials R&D & Manufacturing — 面向材料研发工程师的研究雷达
+title: AIM4R · AI、材料与物理世界
+description: AI, Materials & the Physical World · RethinkSciLab
 baseurl: "/AIM4R" # the subpath of your site, e.g. /blog
 url: "https://rethinksci-gif.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 

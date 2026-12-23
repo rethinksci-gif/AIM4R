@@ -1,0 +1,247 @@
+<!doctype html><!-- AIM4R generated -->
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>RethinkSciLab · 研究与写作</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:clamp(16px,4vw,48px);max-width:1180px;background:#f6f5ef;color:#172f39;font:16px/1.7 system-ui;overflow-wrap:anywhere}
+header,footer{border-block:1px solid #aeb9b5;padding:14px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+main{display:grid;grid-template-columns:30% minmax(0,1fr);gap:4%;margin:24px 0}
+h1{font-size:clamp(22px,3vw,34px);line-height:1.35;margin:.3em 0}
+h2{font-size:18px;border-top:1px solid #b5c3c0;padding-top:18px;margin:26px 0 8px}
+a,summary,b,small{color:#145c56}small{display:block}
+button,select{cursor:pointer;background:transparent;border:1px solid #708989;color:inherit;padding:8px 12px;font:inherit;max-width:100%}
+button:hover,button[aria-current=true]{background:#164949;color:white}
+nav button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #ced8d3;font-size:15px}
+nav button[aria-current=true] small{color:white}
+textarea,input[type=text]{font:inherit;width:100%;background:white;color:inherit;padding:12px;border:1px solid #aab9b6}
+label{display:block;margin:10px 0}
+details{margin:16px 0;background:#e6eeea;padding:14px}summary{cursor:pointer;font-weight:650}
+#stats{flex:1}#status{font-size:14px;color:#77471d}
+@media(max-width:720px){main{display:block}nav{max-height:180px;overflow:auto;margin-bottom:20px}}
+#plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:12px}
+#plan button{display:flex;flex-direction:column;text-align:left;gap:6px;border:0;border-top:3px solid #347569;background:#e6eeea;padding:14px}
+#plan button:hover{background:#d6e5df;color:#172f39}
+#plan span{font-size:.9em}
+#plan b{line-height:1.45}
+#desk{scroll-margin:20px}
+</style>
+<header><strong>RethinkSciLab / 私人工作台</strong><span id="stats"></span><span id="status"></span></header>
+<h2>本周先做什么？</h2>
+<div id="plan"></div>
+<p><button id="week">导出本周研究计划</button> <small>按到期练习、待核对反馈、未完成判断和新选题动态排序。每题给出一项行动。</small></p>
+<details id="review"><summary>账号复盘 · 哪些问题带来了新证据？</summary>
+<p>按研究问题汇总手动记录的结果。优先追踪能核对的新来源与反例。不同曝光量、发布时间和受众会影响反馈，少量样本只供回顾。</p>
+<div id="report"></div></details>
+<main><aside><small>BUILD_DATE · 仅本机使用</small>
+<select id="filter" aria-label="任务"><option value="">所有选题</option><option>待复习</option><option>未开始</option><option>起草中</option><option>已发布</option><option>已复盘</option></select><nav></nav></aside>
+<section id="desk"></section></main>
+<footer><button id="backup">导出记录 JSON</button><button id="markdown">导出本题 Markdown</button>
+<label>恢复备份 <input type="file" id="restore" accept=".json"></label></footer>
+<p>记录只保存在当前浏览器。换浏览器、移动文件或清除数据前请导出备份。复习按上次练习后 7 天提醒。单击原文才会访问外部网站。没有自动发布功能。</p>
+<script>
+const items=ITEM_DATA;
+const $=s=>document.querySelector(s), ns='aim4r.studio.1';
+let state={},active=items[0],desk=$('#desk');
+try{state=JSON.parse(localStorage.getItem(ns)||'{}')}catch{$('#status').textContent='无法读取本地存储，请使用备份'}
+const stages=['未开始','起草中','已发布','已复盘'];
+function add(parent,tag,text=''){
+ const e=document.createElement(tag);e.textContent=text;parent.append(e);return e;
+}
+const due=s=>s?.next&&Date.now()>=s.next;
+function recommendations(){
+ const ranked=[];
+ for(const item of items){
+  const s=state[item.key]||{}, last=s.history?.at(-1);
+  const suggest=(priority,label,why,action)=>ranked.push({item,priority,label,why,action,when:s.next||0});
+  const freshFeedback=['feedback','nextIdea','sources','challenges'].some(k=>s[k]&&s[k]!==last?.[k]);
+  if(due(s)){
+   suggest(0,'到期复习','距上次练习已满七天。','先独立作答，再展开上一次判断。指出一项仍成立的前提和一项需要修改的前提。');
+  }else if(freshFeedback){
+   const why=s.challenges>0?'有待核对的反例。':s.sources>0?'有新来源需要核实。':'记录了新的同行反馈或追问。';
+   suggest(1,'核实反馈',why,s.nextIdea?.trim()||'核对原文的样本、基线和适用条件，记录这条反馈是否改变了你的结论。');
+  }else if(s.prior?.trim()||s.stage==='起草中'){
+   suggest(2,'完成判断','你已经开始这一题。','把观察、解释和可以推翻解释的实验各写成一句话。');
+  }else if(!last && (s.published||s.stage==='已发布')){
+   suggest(3,'发文复盘','已发布，尚未保存判断变化。','记录同行指出的一个边界条件。没有反馈时，自拟一个最强反例。');
+  }else if(!last && s.stage!=='已复盘'){
+   const exercise={
+    batch:['跨批次验证','先检验再生材料模型能否迁移。','画出批次、供应商和工厂三层数据结构。为新供应商首批验收选择留出单位。'],
+    carryover:['工艺与实验设计','检验模型输入是否漏掉加工历史。','设计一个能区分配方效应、换料残留与仪器漂移的对照。'],
+    recovery:['生产经济性','把机器人任务指标连接到合格产出。','比较两条完成率相同的产线，列出核算恢复工时需要的日志字段。']
+   }[item.key];
+   if(exercise)suggest(4,...exercise);
+   else if(!item.key.startsWith('lead-'))suggest(5,'周刊精读','已有来源与分析可供对照。',item.ask);
+   else if(item.current)suggest(6,'原文核查','该领域最近的未分析线索。',item.ask);
+  }
+ }
+ ranked.sort((a,b)=>a.priority-b.priority||a.when-b.when);
+ const selected=[],seen=new Set();
+ for(const r of ranked){
+  if(r.priority>1&&seen.has(r.item.question))continue;
+  selected.push(r);seen.add(r.item.question);
+  if(selected.length===3)break;
+ }
+ return selected;
+}
+function plan(){
+ const panel=$('#plan');panel.replaceChildren();
+ const picks=recommendations();
+ $('#week').disabled=!picks.length;
+ if(!picks.length)add(panel,'p','本轮已完成，等待新线索或下次复习。');
+ for(const {item,label,why,action} of picks){
+  const button=add(panel,'button');
+  add(button,'small',item.question+' · '+label);
+  add(button,'b',item.title);
+  add(button,'span',why+' '+action);
+  button.onclick=()=>{active=item;$('#filter').value='';show();desk.scrollIntoView()};
+ }
+}
+$('#week').onclick=()=>{
+ const day=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm'}).format(new Date());
+ const lines=['# RethinkSciLab · '+day];
+ for(const {item,label,why,action} of recommendations()){
+  lines.push('## '+item.title,item.question+' · '+label,why,'- [ ] '+action,
+    '- [ ] 记录能改变结论的证据。','- [ ] 写下同行最可能质疑的地方。',...item.sources.map(r=>r.url));
+ }
+ download('AIM4R-week-'+day+'.md',lines.join('\n\n'));
+};
+window.addEventListener('focus',()=>menu());
+function report(){
+ const groups=new Map(),panel=$('#report');
+ panel.replaceChildren();
+ for(const [key,s] of Object.entries(state)){
+  if(!s.published)continue;
+  const topic=items.find(i=>i.key===key)?.question||s.topic||'其他';
+  if(!groups.has(topic))groups.set(topic,[]);
+  groups.get(topic).push(s);
+ }
+ if(!groups.size)add(panel,'p','在已发选题中填写日期与反馈后，这里会显示值得继续追问的问题。');
+ for(const [topic,rows] of groups){
+  add(panel,'strong',topic+' · '+rows.length+' 篇');
+  const metrics=[['replies','实质讨论'],['sources','新来源'],['challenges','反例']];
+  add(panel,'p',metrics.map(([k,label])=>{
+    const measured=rows.filter(s=>Number.isSafeInteger(s[k]));
+    return label+' '+(measured.length?measured.reduce((n,s)=>n+s[k],0)+'（'+measured.length+' 篇有记录）':'未记录');
+  }).join(' · '));
+  for(const s of rows)if(s.nextIdea)add(panel,'p',s.published+' → '+s.nextIdea);
+ }
+}
+function menu(){
+ report();plan();
+ const nav=$('nav'),filter=$('#filter').value;
+ nav.replaceChildren();
+ const all=Object.values(state);
+ $('#stats').textContent='已写判断 '+all.filter(s=>s.prior?.trim()||s.history?.length).length+' · 已复盘 '+all.filter(s=>s.history?.length).length+' · 到期 '+all.filter(due).length;
+ for(const i of items){
+  const s=state[i.key]||{},stage=s.stage||stages[0];
+  if(filter && (filter==='待复习'?!due(s):stage!==filter))continue;
+  const b=add(nav,'button',i.title);add(b,'small',i.question+' · '+stage+(due(s)?' · 待复习':''));
+  b.setAttribute('aria-current',String(i===active));b.onclick=()=>{active=i;show()};
+ }
+ if(!nav.children.length)add(nav,'p','暂无匹配选题');
+}
+function save(){
+ try{localStorage.setItem(ns,JSON.stringify(state));$('#status').textContent='已保存到浏览器'}
+ catch{$('#status').textContent='浏览器未保存，请导出 JSON'}
+}
+function show(){
+ const i=active,s=state[i.key]||{};
+ function update(){s.topic=i.question;state[i.key]=s;save()}
+ function field(key,label,rows=3,initial=''){
+   const box=add(desk,'label',label),input=add(box,'textarea');
+   input.rows=rows;input.value=s[key]??initial;
+   input.oninput=()=>{s[key]=input.value;update();menu()};
+   return input;
+ }
+ menu();desk.replaceChildren();add(desk,'small',i.question);
+ add(desk,'h1',i.title);
+ const select=add(desk,'select');select.setAttribute('aria-label','进度');
+ stages.forEach(x=>add(select,'option',x));select.value=s.stage||stages[0];
+ select.onchange=()=>{s.stage=select.value;update();menu()};
+ add(desk,'h2','01　先做判断');add(desk,'p',i.ask);
+ field('prior','先写你的预测，以及什么结果会让你改观');
+ if(i.key==='batch'){
+  const exercise=add(desk,'fieldset');
+  add(exercise,'legend','检验一下 · 预测新供应商的首批表现时，以下哪种验证最贴近决策？');
+  const response=add(exercise,'p');response.setAttribute('role','status');
+  const options=[
+    ['随机留出试样','同一批次可能同时进入训练和测试。这个设计难以检验新供应商。'],
+    ['在已知供应商中留出未来批次','可以检验同一供应商随时间的变化，但测试供应商已在训练中出现。'],
+    ['留出供应商的全部批次','最贴近目标。调参和预处理也须隔离测试供应商，还应检查设备、地区与供应商是否混杂。']
+  ];
+  for(const [name,text] of options){
+   const b=add(exercise,'button',name);
+   b.onclick=()=>{response.textContent=text;exercise.append(response);
+    if(!s.attempt){s.attempt=name;update()}
+   };
+  }
+ }
+ const reveal=add(desk,'details');add(reveal,'summary','对照证据、局限与下一步');
+ for(const line of [i.evidence,i.limit,i.test])add(reveal,'p',line);
+ for(const ref of i.sources){
+  const a=add(add(desk,'p'),'a',ref.date+' · '+ref.access+' · '+ref.title+' ↗');
+  if(/^https?:\/\//i.test(ref.url)){a.href=ref.url;a.target='_blank';a.rel='noopener noreferrer'}
+ }
+ add(desk,'h2','02　写给同行');
+ field('angle','用自己的话说明工程决策会怎样改变，最强反例是什么？');
+ const draft=field('draft','英文草稿 · 仅供编辑',5,i.draft);
+ const checks=add(desk,'small');
+ function check(){
+  const v=draft.value;
+  checks.textContent=Array.from(v).length+' 字符（非平台计数） · '+(i.sources.some(r=>v.includes(r.url))?'含来源链接':'需补原文链接')+' · 核实数字、单位和证据范围后再使用';
+ }
+ draft.addEventListener('input',check);check();
+ add(desk,'button','复制草稿').onclick=async()=>{draft.select();try{await navigator.clipboard.writeText(draft.value);$('#status').textContent='已复制'}catch{$('#status').textContent='已选中，请手动复制'}};
+ add(desk,'h2','03　把反馈变成研究问题');
+ const metrics=add(desk,'details');add(metrics,'summary','已发帖？记录相同观察期内的反馈');
+ add(metrics,'small','建议统一在发布后 7 天记录。未核对时留空，确认没有才填 0。');
+ for(const [key,label] of [['published','发帖日期'],['replies','包含技术细节的讨论数'],['sources','可核对的新来源数'],['challenges','具体反例数']]){
+  const input=add(add(metrics,'label',label),'input');
+  input.type=key==='published'?'date':'number';if(input.type==='number')input.min=0;
+  input.value=s[key]??'';
+  input.oninput=()=>{
+   if(!input.validity.valid)return;
+   if(!input.value)delete s[key];else s[key]=input.type==='date'?input.value:input.valueAsNumber;
+   if(s.published&&(!s.stage||stages.indexOf(s.stage)<2)){s.stage='已发布';select.value=s.stage}
+   update();menu()
+  };
+ }
+ field('feedback','记录帖子链接、同行反例及可以核实的新来源');
+ field('nextIdea','下次跟进哪个具体变量，向谁求证？',2);
+ field('revision','写下修正后的判断和下一个可证伪的预测');
+ for(const h of s.history||[]){
+  const d=add(desk,'details');add(d,'summary',h.day+' · 回看上次判断');
+  for(const key of ['attempt','prior','angle','draft','feedback','nextIdea','revision'])add(d,'p',h[key]||'');
+ }
+ const finish=add(desk,'button','保存本次复盘 · 7 天后再测');
+ finish.onclick=()=>{
+  if(!s.prior?.trim()||!s.revision?.trim()){$('#status').textContent='请填写预测与修正后的判断';return}
+  (s.history??=[]).push({attempt:s.attempt,day:new Date().toLocaleDateString(),prior:s.prior,angle:s.angle,draft:draft.value,feedback:s.feedback,nextIdea:s.nextIdea,challenges:s.challenges,sources:s.sources,revision:s.revision});
+  delete s.attempt;s.next=Date.now()+7*86400000;s.stage='已复盘';s.prior='';s.revision='';update();show()
+ };
+ if(s.next)add(desk,'small','下次练习 '+new Date(s.next).toLocaleDateString());
+}
+function download(name,text){
+ const a=document.createElement('a');a.download=name;a.href=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
+$('#filter').onchange=menu;
+$('#backup').onclick=()=>download('AIM4R-private.json',JSON.stringify({schema:1,state},null,2));
+$('#markdown').onclick=()=>{
+ const i=active,s=state[i.key]||{};
+ download(i.key+'.md',['# '+i.title,i.ask,s.prior,i.evidence,i.limit,i.test,...i.sources.map(r=>r.url),s.angle,s.draft??i.draft,s.feedback,s.nextIdea,s.revision,JSON.stringify({published:s.published,replies:s.replies,sources:s.sources,challenges:s.challenges}),...(s.history||[]).map(h=>Object.values(h).join('\n\n'))].join('\n\n'));
+};
+$('#restore').onchange=async e=>{
+ try{
+  const b=JSON.parse(await e.target.files[0].text());
+  if(b.schema!==1||!b.state||Array.isArray(b.state)||typeof b.state!=='object')throw Error();
+  for(const [k,v] of Object.entries(b.state)){
+   if(!/^[a-z0-9-]+$/.test(k)||!v||typeof v!=='object'||!Array.isArray(v.history??[])||(v.history||[]).some(h=>!h||typeof h!=='object'))throw Error();
+   for(const field of ['prior','draft','feedback','revision','angle','stage','nextIdea'])if(field in v&&typeof v[field]!=='string')throw Error();
+  }
+  if(confirm('合并备份？同一选题的记录会被备份覆盖。')){state={...state,...b.state};save();show()}
+ }catch{$('#status').textContent='无法读取备份'}
+};
+active=recommendations()[0]?.item||items[0];
+show();
+</script></html>

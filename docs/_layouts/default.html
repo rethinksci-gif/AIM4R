@@ -9,7 +9,7 @@
 <body class="{% if page.page_kind == 'home' %}home-page{% else %}reading-page{% endif %}">
   <a class="skip-link" href="#content">跳转正文 / Skip to content</a>
   <header class="site-masthead">
-    <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="AIM4R 首页"><span class="brand-mark" aria-hidden="true">A<span>↗</span></span><span>AIM4R<span class="wordmark-sub">AI FOR MATERIALS R&amp;D &amp; MANUFACTURING</span></span></a>
+    <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="AIM4R 首页"><span class="brand-mark" aria-hidden="true">A<span>↗</span></span><span>AIM4R<span class="wordmark-sub">AI, MATERIALS &amp; THE PHYSICAL WORLD</span></span></a>
     <nav aria-label="主导航 / Navigation"><a data-nav="archive" href="{{ '/' | relative_url }}#archive">期次 / Editions</a><a data-nav="method" href="{{ '/method.html' | relative_url }}">方法与来源 / Method</a><a data-nav="feed" href="{{ '/feed-zh.xml' | relative_url }}">RSS ↗</a></nav>
     {% if page.page_kind == 'home' %}
     <div class="language-switch" aria-label="Language"><button type="button" data-lang="zh" aria-pressed="true">中文</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
@@ -17,6 +17,7 @@
       {% assign alternate_url = page.url | replace: '-zh', '-en' %}
       {% if page.lang == 'en' %}{% assign alternate_url = page.url | replace: '-en', '-zh' %}{% endif %}
       {% assign alternate = site.posts | where: 'url', alternate_url | first %}
+      {% if page.case_id %}{% assign alternate = site.pages | where: 'url', alternate_url | first %}{% endif %}
       {% if alternate and alternate.url != page.url %}<a class="alternate-language" href="{{ alternate.url | relative_url }}" lang="{{ alternate.lang }}">{% if page.lang == 'en' %}中文{% else %}EN{% endif %}</a>{% endif %}
     {% endif %}
     <details class="reading-settings"><summary aria-label="阅读设置 / Reading settings">Aa</summary><div class="settings-panel"><label for="theme-setting">外观 / Appearance</label><select id="theme-setting"><option value="system">跟随系统 / System</option><option value="light">浅色 / Light</option><option value="dark">深色 / Dark</option></select><label for="size-setting">字号 / Text size</label><select id="size-setting"><option value="standard">标准 / Standard</option><option value="large">大号 / Large</option></select></div></details>

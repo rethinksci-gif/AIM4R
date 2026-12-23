@@ -5,6 +5,9 @@ on:
     branches: [main]
     paths: ['docs/**']
 
+concurrency:
+  group: aim4r-radar
+  cancel-in-progress: false
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -16,6 +19,15 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v6
+
+      - name: Preserve live research indexes on documentation changes
+        run: |
+          git fetch --depth=1 origin gh-pages
+          for name in research-stream research-questions institutions source-health weekly-brief monthly; do
+            if git cat-file -e "FETCH_HEAD:$name.json" 2>/dev/null; then
+              git show "FETCH_HEAD:$name.json" > "docs/$name.json"
+            fi
+          done
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4

@@ -1,0 +1,93 @@
+{
+ "targets": {
+  "materials": 20,
+  "physical": 15,
+  "manufacturing": 20,
+  "science": 15,
+  "economics": 10,
+  "people": 10,
+  "circularity": 10
+ },
+ "weights": {
+  "mission": 20,
+  "evidence": 20,
+  "industry": 15,
+  "novelty": 15,
+  "transfer": 10,
+  "strategy": 10,
+  "critical": 10
+ },
+ "limits": {
+  "rows": 12,
+  "per_feed": 200,
+  "concurrency": 3,
+  "retries": 2,
+  "timeout": 35,
+  "weekly": 8,
+  "threshold": 0.55,
+  "calls": 8,
+  "tokens": 48000,
+  "cost_usd": 0,
+  "max_usd_per_million": 0,
+  "rotating_queries": 2
+ },
+ "feeds": {
+  "MIT News": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+ },
+ "queries": [
+  "machine learning injection molding process optimization",
+  "industrial AI manufacturing field experiment productivity",
+  "robotics failure recovery physical consistency",
+  "recycled polymer machine learning validation",
+  "self-driving laboratory experimental throughput",
+  "AI adoption manufacturing tacit knowledge",
+  "人工智能 制造业 组织变革",
+  "再生塑料 机器学习 质量预测",
+  "具身智能 工业制造 真实场景"
+ ],
+ "alternatives": {
+  "Nature Machine Intelligence": "Nature Machine Intelligence robotics",
+  "Nature Communications · Materials science": "Nature Communications materials machine learning",
+  "npj Computational Materials": "npj Computational Materials machine learning",
+  "npj Materials Degradation": "npj Materials Degradation machine learning"
+ },
+ "technology": "\\bai\\b|machine.learn|machine learning|neural|reinforcement learning|artificial intelligence|bayesian optimi|active learning|digital twin|deep learning|foundation model|world model|autonomous|computer vision|robotic|data.driven|language model|人工智能|机器学习|具身智能|大模型|数字孪生",
+ "topics": {
+  "circularity": "recycl|circular economy|waste sorting|life.cycle assessment|再生塑料|回收|循环经济",
+  "people": "tacit knowledge|human.ai|workforce|organizational|human factors|worker|deskilling|oversight|组织变革|隐性知识",
+  "economics": "productivity|return on investment|cost of automation|technology diffusion|adoption|经济效益|生产效率",
+  "manufacturing": "manufactur|injection mold|injection mould|extrusion|process control|defect detection|predictive maintenance|production line|process optimi|electrolyzer|industrial robot|industrial process|制造|注塑|工艺优化|工业智能体",
+  "physical": "robot|world model|sim.to.real|physical reasoning|tactile|embodied|sensor fusion|具身|世界模型",
+  "science": "self.driving lab|autonomous lab|active learning|bayesian optimi|automated experiment|scientific discovery|design of experiments|自驱动实验室|科研范式",
+  "materials": "polymer|materials?|alloy|composite|formulation|coating|adhesive|molecular dynamics|interatomic|electrolyte|analog chip|semiconductor|材料|塑料|聚合物"
+ },
+ "exclude": "digital governance|professional education|crypto(currency| asset)|adoption in higher education|triage|human tissues|bioprocess|social language|drug discovery",
+ "institutions": [
+  "MIT News",
+  "Stanford HAI",
+  "清华大学",
+  "Microsoft Research Blog",
+  "Google DeepMind Blog",
+  "NIST News"
+ ],
+ "synonyms": {
+  "injection molding": [
+   "injection moulding"
+  ],
+  "machine learning": [
+   "data driven",
+   "neural network"
+  ],
+  "polymers": [
+   "thermoplastics",
+   "plastics"
+  ],
+  "AI": [
+   "artificial intelligence"
+  ],
+  "人工智能": [
+   "机器学习",
+   "工业智能"
+  ]
+ }
+}

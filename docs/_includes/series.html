@@ -1,0 +1,7 @@
+<section class="series">
+<p class="section-number">RETHINKSCILAB / {% if include.language == 'zh' %}工程判断练习{% else %}Engineering decisions{% endif %}</p>
+{% for entry in site.data.cases %}{% unless entry.slug == page.case_id %}
+{% assign copy = entry[include.language] %}
+<a href="{{ '/notes/' | append: entry.slug | append: '-' | append: include.language | append: '.html' | relative_url }}"><small>{{ entry.question }}</small><strong>{{ copy.title | escape }}</strong><span>↗</span></a>
+{% endunless %}{% endfor %}
+</section>
