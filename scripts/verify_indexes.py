@@ -53,11 +53,13 @@ if len(sys.argv) > 1:
     for page in [
         root / "index.html",
         root / "method.html",
+        root / "library.html",
+        root / "archive.html",
         *root.glob("notes/*.html"),
         *root.glob("20*/*/*/*brief*.html"),
     ]:
         html = BeautifulSoup(page.read_text(), "html.parser")
-        for link in html.select("a[href],script[src],link[href]"):
+        for link in html.select("a[href],script[src],link[href],img[src]"):
             u = urlsplit(link.get("href") or link["src"])
             if u.scheme or u.netloc:
                 continue

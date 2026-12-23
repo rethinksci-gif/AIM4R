@@ -1,26 +1,38 @@
 {
   "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222": {
-    "zh": "调度能否在维持产量的同时减缓电解槽老化？",
-    "en": "Can dispatch slow electrolyzer ageing without sacrificing output?",
+    "zh": "改变电流调度，能减缓电解槽老化吗？",
+    "en": "Could a different operating schedule slow electrolyzer ageing?",
     "topic": {
       "zh": "智能制造",
       "en": "Manufacturing"
+    },
+    "dek": {
+      "zh": "MIT 报告，200 小时试验中槽电压增幅约减少 60%。实际寿命仍待验证。",
+      "en": "MIT reports about 60% less voltage rise over 200 hours. The effect on lifetime remains open."
     }
   },
   "https://doi.org/10.20944/preprints202612.2380.v1": {
-    "zh": "更换参照基准会逆转对采用障碍的判断吗？",
-    "en": "Can the benchmark reverse a conclusion about barriers to adoption?",
+    "zh": "哪些行业更难采用 AI？答案取决于参照系",
+    "en": "Which industries face greater barriers to AI adoption?",
     "topic": {
       "zh": "产业经济",
       "en": "Economics"
+    },
+    "dek": {
+      "zh": "一篇预印本比较了欧盟汇总值与各国差异的中位数，832 组比较中有 302 组方向相反。",
+      "en": "A preprint finds that switching from the EU aggregate to a typical country reversed 302 of 832 comparisons."
     }
   },
   "https://arxiv.org/abs/2612.34004": {
-    "zh": "机器人基准能否识别导致策略失效的具体变化？",
-    "en": "Can a robot benchmark reveal which changes break a policy?",
+    "zh": "工件换个位置，机器人还能完成任务吗？",
+    "en": "What happens when the part moves?",
     "topic": {
       "zh": "物理 AI",
       "en": "Physical AI"
+    },
+    "dek": {
+      "zh": "EmbodiGrade 对 21 个模型的测试发现，物体位置和动作变化尤其难应对。",
+      "en": "In EmbodiGrade tests of 21 models, unfamiliar object positions and actions were particularly challenging."
     }
   }
 }

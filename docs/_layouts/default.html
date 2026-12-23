@@ -9,14 +9,16 @@
 <body class="{% if page.page_kind == 'home' %}home-page{% else %}reading-page{% endif %}">
   <a class="skip-link" href="#content">跳转正文 / Skip to content</a>
   <header class="site-masthead">
-    <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="AIM4R 首页"><svg viewBox="0 0 40 40" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 2 36 11V29L20 38 4 29V11Z M4 11 20 20 36 11 M20 20V38 M4 29 20 2 36 29Z"/><circle cx="20" cy="20" r="4.3" fill="var(--hot)" stroke="none"/></svg>AIM4R</a>
-    {% if page.page_kind == 'home' %}
+    <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="AIM4R 首页">AIM4R<span>.</span></a>
+    <a class="publisher" href="https://x.com/RethinkSciLab">RethinkSciLab</a>
     <nav class="sections" aria-label="主导航 / Navigation">
-      <a data-nav="brief" href="#brief-zh">周刊</a><a data-nav="lab" href="#lab-zh">研究流</a><a data-nav="cases" href="#cases-zh">专题</a><a data-nav="archive" href="#archive-zh">归档</a><a data-nav="method" href="{{ '/method.html' | relative_url }}">方法</a><a data-nav="feed" href="feed-zh.xml">RSS ↗</a>
+      <a data-nav="brief" href="{{ '/' | relative_url }}#brief-{{ page.lang | default: 'zh' | slice: 0,2 }}">{% if page.lang == 'en' %}Brief{% else %}周刊{% endif %}</a>
+      <a data-nav="cases" href="{{ '/' | relative_url }}#cases-{{ page.lang | default: 'zh' | slice: 0,2 }}">{% if page.lang == 'en' %}Notes{% else %}工程笔记{% endif %}</a>
+      <a data-nav="lab" href="{{ '/library.html' | relative_url }}"{% if page.view == 'lab' %} aria-current="page"{% endif %}>{% if page.lang == 'en' %}Library{% else %}研究库{% endif %}</a>
+      <a data-nav="archive" href="{{ '/archive.html' | relative_url }}"{% if page.view == 'archive' %} aria-current="page"{% endif %}>{% if page.lang == 'en' %}Archive{% else %}归档{% endif %}</a>
+      <a data-nav="method" href="{{ '/method.html' | relative_url }}">{% if page.lang == 'en' %}Method{% else %}方法{% endif %}</a>
     </nav>
-    {% else %}
-    <nav aria-label="主导航 / Navigation"><a data-nav="archive" href="{{ '/' | relative_url }}#archive">期次 / Editions</a><a data-nav="method" href="{{ '/method.html' | relative_url }}">方法与来源 / Method</a><a data-nav="feed" href="{{ '/feed-zh.xml' | relative_url }}">RSS ↗</a></nav>
-    {% endif %}
+    <a class="find" href="{{ '/library.html' | relative_url }}#search" aria-label="搜索 / Search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg></a>
     {% if page.page_kind == 'home' %}
     <div class="language-switch" aria-label="Language"><button type="button" data-lang="zh" aria-pressed="true">中文</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
     {% else %}
@@ -30,10 +32,14 @@
   </header>
   <main id="content" class="main-content" tabindex="-1">
     {% if page.page_kind == 'home' %}{{ content }}{% else %}
-    <div class="article-shell"><aside class="article-sidebar"><a class="back-link" href="{{ '/' | relative_url }}#archive">← 首页 / Home</a><nav class="article-toc" aria-label="文章目录 / Contents" hidden><p class="section-number">本页目录 / CONTENTS</p><ol></ol></nav></aside><article class="article-body{% if page.edition == 'research-radar' %} research-edition{% endif %}">{% if page.preview %}<p class="preview-banner" role="note">{% if page.lang == 'en' %}EDITORIAL PREVIEW — not a published edition. {{ page.preview_note | escape }}{% else %}编辑预览 · 非正式发布。{{ page.preview_note | escape }}{% endif %}</p>{% endif %}<header class="article-heading"><p class="eyebrow">AIM4R / {% if page.date %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y.%m.%d' }}</time>{% else %}REFERENCE{% endif %}</p><h1>{% if page.lang == 'zh' %}{{ page.title | replace: 'Horizon Summary:', 'AIM4R 日报 ·' | remove: '(ZH)' | escape }}{% else %}{{ page.title | replace: 'Horizon Summary:', 'AIM4R Digest ·' | remove: '(EN)' | escape }}{% endif %}</h1></header><div class="article-content">{{ content }}</div><a class="back-link article-end" href="{{ '/' | relative_url }}#archive">← 返回首页 / Home</a></article></div>
+    <div class="article-shell"><aside class="article-sidebar"><a class="back-link" href="{{ '/' | relative_url }}">{% if page.lang == 'en' %}← Home{% else %}← 首页{% endif %}</a><nav class="article-toc" aria-label="文章目录 / Contents" hidden><p class="section-number">本页目录 / CONTENTS</p><ol></ol></nav></aside><article class="article-body{% if page.edition == 'research-radar' %} research-edition{% endif %}">{% if page.preview %}<p class="preview-banner" role="note">{% if page.lang == 'en' %}EDITORIAL PREVIEW — not a published edition. {{ page.preview_note | escape }}{% else %}编辑预览 · 非正式发布。{{ page.preview_note | escape }}{% endif %}</p>{% endif %}<header class="article-heading"><p class="eyebrow">AIM4R / {% if page.date %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y.%m.%d' }}</time>{% else %}REFERENCE{% endif %}</p><h1>{% if page.lang == 'zh' %}{{ page.title | replace: 'Horizon Summary:', 'AIM4R 日报 ·' | remove: '(ZH)' | escape }}{% else %}{{ page.title | replace: 'Horizon Summary:', 'AIM4R Digest ·' | remove: '(EN)' | escape }}{% endif %}</h1></header><div class="article-content">{{ content }}</div><a class="back-link article-end" href="{{ '/' | relative_url }}">{% if page.lang == 'en' %}← Home{% else %}← 返回首页{% endif %}</a></article></div>
     {% endif %}
   </main>
-  <a class="rs-directory" href="https://rethinksci-gif.github.io/#publications"><strong>Rethink Science</strong><span>All research sites · 全部专题 <span aria-hidden="true">↗</span></span></a>
-    <footer class="signal-footer"><a href="{{ '/' | relative_url }}">AIM4R / 材料研发研究雷达</a><span>AI × 材料研发 · 实验自动化 · 数据可信 · 可迁移方法</span><a href="https://github.com/rethinksci-gif/AIM4R">GitHub ↗</a></footer>
+  <footer class="signal-footer">
+    <a href="{{ '/' | relative_url }}">AIM4R · RethinkSciLab</a>
+    <a href="https://rethinksci-gif.github.io/#publications">Rethink Science ↗</a>
+    <a data-nav="feed" href="{% if page.lang == 'en' %}{{ '/feed-en.xml' | relative_url }}{% else %}{{ '/feed-zh.xml' | relative_url }}{% endif %}">RSS</a>
+    <a href="https://github.com/rethinksci-gif/AIM4R">GitHub ↗</a>
+  </footer>
 </body>
 </html>
