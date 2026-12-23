@@ -13,41 +13,45 @@ description: AI, Materials & the Physical World · RethinkSciLab
 {% assign editions = posts | where: 'edition', 'research-radar' %}
 {% assign latest = editions | first %}
 <div class="digest-language" id="lang-{{ language }}" lang="{{ language }}">
-  <section class="research-hero">
-    <div class="hero-intro">
-      <p class="eyebrow">AIM4R / <a href="https://x.com/RethinkSciLab">RethinkSciLab ↗</a></p>
-      {% if language == 'zh' %}
+  {% assign zh = false %}{% if language == 'zh' %}{% assign zh = true %}{% endif %}
+  <section class="cover">
+    <div>
+      <a class="byline" href="https://x.com/RethinkSciLab">RethinkSciLab ↗</a>
+      {% if zh %}
       <h1>AI、材料与物理世界</h1>
-      <p class="hero-copy">持续追踪人工智能如何改变科学发现、材料研发、传统制造业与现实世界的价值创造。</p>
-      <p>追踪证据。理解机制。质疑假设。探索产业影响。</p>
+      <p>持续追踪人工智能如何改变科学发现、材料研发、传统制造业与现实世界的价值创造。</p>
       {% else %}
       <h1>AI, Materials &amp; the Physical World</h1>
-      <p class="hero-copy">Research intelligence on how AI is changing science, materials, manufacturing and traditional industries.</p>
-      <p>Follow the evidence. Understand the mechanisms. Question the assumptions. Explore the industrial implications.</p>
+      <p>Research intelligence on how AI is changing science, materials, manufacturing and traditional industries.</p>
       {% endif %}
-      <p>A research intelligence project by RethinkSciLab.</p>
-      <a class="primary-action" href="#lab-{{ language }}">{% if language == 'zh' %}浏览研究流{% else %}Research stream{% endif %} ↓</a>
     </div>
-    <aside class="latest-card">
-      <p class="eyebrow">{% if language == 'zh' %}最新一期{% else %}LATEST EDITION{% endif %} <span aria-hidden="true">↗</span></p>
-      {% if latest %}
-      <time class="latest-date" datetime="{{ latest.date | date_to_xmlschema }}">{{ latest.date | date: '%m.%d' }}<small>{{ latest.date | date: '%Y' }} / {{ language | upcase }}</small></time>
-      <ol class="latest-picks">
-        {% for pick in latest.picks limit:3 %}
-        <li><a href="{{ latest.url | relative_url }}#{{ pick.anchor }}"><strong>{{ pick.title | escape }}</strong>{% if pick.why %}<span>{{ pick.why | escape }}</span>{% endif %}</a></li>
-        {% endfor %}
-      </ol>
-      <a class="primary-action" href="{{ latest.url | relative_url }}">{% if language == 'zh' %}阅读本期{% else %}Read this edition{% endif %}<span aria-hidden="true">→</span></a>
-      {% else %}
-      <h2>{% if language == 'zh' %}第一期研究雷达即将发布{% else %}The first radar edition is coming{% endif %}</h2>
-      <p>{% if language == 'zh' %}新定位的首期发布后会显示在这里；往期通用科技简报仍保留在下方归档中。{% else %}The first edition under the new focus will appear here; earlier general tech digests remain in the archive below.{% endif %}</p>
-      {% endif %}
-    </aside>
+    <div class="mesh" aria-hidden="true"></div>
   </section>
-
-  {% include series.html language=language %}
-  <section class="lab" id="lab-{{ language }}"><a href="research-stream.json">Research stream · JSON</a></section>
+  <section class="issue-feature latest-card" id="brief-{{ language }}">
+    <div class="section-top">
+      <h2>{% if zh %}本周精选{% else %}Weekly brief{% endif %}</h2>
+      {% if latest %}
+      <time datetime="{{ latest.date | date_to_xmlschema }}">{{ latest.date | date: '%Y.%m.%d' }}</time>
+      <a class="primary-action" href="{{ latest.url | relative_url }}">{% if zh %}阅读本期{% else %}Full brief{% endif %} <span>→</span></a>
+      {% endif %}
+    </div>
+    <ol class="highlights">
+      {% for pick in latest.picks limit:3 %}
+      {% assign entry = site.data.headlines[pick.url] %}
+      <li><a href="{{ latest.url | relative_url }}#{{ pick.anchor }}">
+        <small>0{{ forloop.index }}{% if entry %}　{{ entry.topic[language] | escape }}{% elsif pick.pillar %}　{{ pick.pillar | escape }}{% endif %}</small>
+        <h3>{{ pick.question | default: entry[language] | default: pick.title | escape }}</h3>
+        {% if pick.why %}<p>{{ pick.why | escape }}</p>{% endif %}
+      </a></li>
+      {% else %}<li>{% if zh %}本期暂无精选{% else %}No selections yet{% endif %}</li>{% endfor %}
+    </ol>
+  </section>
+  <div class="reading-grid">
+    <section class="lab" id="lab-{{ language }}"><a href="research-stream.json">Research stream · JSON</a></section>
+    <aside id="cases-{{ language }}">{% include series.html language=language %}</aside>
+  </div>
   {% if radar_runs %}
+  <details class="legacy-log"><summary>{% if zh %}旧版周刊运行记录{% else %}Horizon run history{% endif %}</summary>
   <section class="run-status" aria-labelledby="status-{{ language }}">
     <h2 class="section-number" id="status-{{ language }}">{% if language == 'zh' %}旧版周刊运行记录{% else %}HORIZON RUN HISTORY{% endif %}</h2>
     <ol class="run-list">
@@ -66,7 +70,7 @@ description: AI, Materials & the Physical World · RethinkSciLab
         {% endcase %}</span>{% if run.failed_sources.size > 0 %}<span class="run-failed">{% if language == 'zh' %}失败来源{% else %}Failed{% endif %}: {{ run.failed_sources | join: ', ' | escape }}</span>{% endif %}</li>
       {% endfor %}
     </ol>
-  </section>
+  </section></details>
   {% endif %}
 
   <section class="archive-section" id="archive-{{ language }}">

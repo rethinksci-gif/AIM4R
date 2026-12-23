@@ -197,6 +197,8 @@ def post(rows, summary):
             dict(
                 anchor=f"pick-{i}",
                 title=r["title"],
+                question=r["analysis"][lang][0],
+                pillar=r["pillar"],
                 why=r["analysis"][lang][9],
                 url=r["url"],
             )

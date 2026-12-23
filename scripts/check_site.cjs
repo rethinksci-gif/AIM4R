@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 (async()=>{
  const b=await chromium.launch({args:['--no-sandbox']});
  try{
- for(const width of [320,390,1440]){
+ for(const width of [320,390,768,1024,1440]){
  const page=await b.newPage({viewport:{width,height:850}});
  page.setDefaultTimeout(5000);
  const errors=[];
@@ -11,15 +11,28 @@ const assert=require('node:assert/strict');
  await page.route(/fonts\.google/,route=>route.abort());
  await page.goto('http://127.0.0.1:4189/AIM4R/');
  await page.waitForSelector('#lab-zh article');
+ await page.evaluate(()=>{document.documentElement.dataset.size='large';document.documentElement.dataset.theme='dark'});
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),width);
  await page.click('[data-lang=en]');
  const root=page.locator('#lab-en');
  const check=async()=>assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),width);
  await check();
+ await root.locator('button[aria-expanded]').click();
+ await check();
+ await root.locator('select').nth(3).selectOption('MIT News');
+ await root.locator('button[aria-expanded]').click();
+ assert.match(await root.locator('button[aria-expanded]').textContent(),/1/);
+ await root.getByText('Reset',{exact:true}).click();
+ await root.locator('input').fill('nonexistent-abc123');
+ assert.equal(await root.locator('article').count(),0);
  await root.locator('input').fill('electrolyzer');
  assert.ok(await root.locator('article').count()>0);
  await root.locator('input').fill('');
  await root.locator('select').nth(2).selectOption('physical');
  assert.equal(await root.locator('article small').first().innerText().then(x=>x.includes('physical')),true);
+ await page.click('[data-lang=zh]');
+ assert.equal(await page.locator('#lab-zh select').nth(2).inputValue(),'physical');
+ await page.click('[data-lang=en]');
  for(let i=1;i<6;i++){await root.locator('nav button').nth(i).click();await check()}
  await page.locator('#lang-en .latest-card .primary-action').click();
  await page.waitForSelector('#pick-1');await check();

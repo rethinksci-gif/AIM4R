@@ -17,14 +17,22 @@
   for(const root of document.querySelectorAll('.lab')){
     const lang=root.closest('[lang]').lang, zh=lang==='zh', t=(a,b)=>zh?a:b;
     const topic=k=>zh?({materials:'材料智能',physical:'物理 AI',manufacturing:'智能制造',science:'科学发现',economics:'产业经济',people:'人与组织',circularity:'循环与系统设计'})[k]||k:k;
+    const vocab={'abstract':'摘要','official summary':'官方摘要','partial text':'部分原文','full text':'全文','preprint':'预印本','expert opinion':'专家观点','forecast':'预测','insufficient evidence':'证据不足','Unknown':'成熟度待核实','N/A':'不适用','industrial self-report':'企业自报','institution-reported comparison':'机构报告的对照结果'};
     const tabs=t(['研究流','洞见','研究问题','机构','趋势','来源状态'],['Research stream','Insights','Questions','Institutions','Trends','Source health']);
     root.replaceChildren();
     const sources=Object.entries(health.sources);
-    add(root,'small',t('最近生成','Generated')+' · '+health.generated.slice(0,16).replace('T',' ')+' Stockholm · '+sources.filter(([,h])=>!h.failures).length+'/'+sources.length+t(' 项检查成功',' checks successful'));
-    const nav=add(root,'nav'),main=add(root,'div');
+    const rail=document.getElementById('cases-'+lang);
+    const healthNote=add(rail,'div','',{class:'health-note'});
+    const failed=sources.filter(([,h])=>h.failures).length;
+    add(healthNote,'small',t('更新于','Generated')+' '+health.generated.slice(0,16).replace('T',' ')+' Stockholm');
+    add(healthNote,'small',(sources.length-failed)+' / '+sources.length+t(' 项检查成功',' checks successful'),{class:failed?'partial':'ok'});
+    const nav=add(root,'nav','',{'aria-label':t('研究浏览','Explore research')}),main=add(root,'div');
     const button=(p,label,fn)=>{const b=add(p,'button',label,{type:'button'});b.onclick=fn;return b};
     const citation=(p,r)=>{if(r)link(add(p,'p'),r.title+' ↗',r.url)};
+    let lastTab=0;
+    const values={};
     const open=(i,filter={})=>{
+      lastTab=i;
       main.replaceChildren();
       Array.from(nav.children).forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
       if(i===0){
@@ -44,21 +52,45 @@
           filters[k]=dropdown(fields[j],[['',fields[j]],...values.map(v=>[v,topic(v)])]);
           if(filter[k])filters[k].value=filter[k];
         });
+        const more=add(controls,'div','',{class:'extras',hidden:''});
+        for(const [k,s] of Object.entries(filters))if(k!=='pillar')more.append(s);
+        const toggle=button(controls,t('筛选','Filters'),()=>{
+          more.hidden=!more.hidden;
+          toggle.setAttribute('aria-expanded',String(!more.hidden));render();
+        });
+        toggle.setAttribute('aria-expanded','false');
+        controls.append(more);
+        const controlsByName={input,days,order,...filters};
+        for(const [k,v] of Object.entries(controlsByName))v.value=filter[k]??values[k]??v.value;
         const status=add(main,'p','',{role:'status'}), list=add(main,'div');
         let limit=15;
         function render(){
+          for(const [k,v] of Object.entries(controlsByName))values[k]=v.value;
           list.replaceChildren();
           const group=records.filter(r=>(!+days.value||age(r)<+days.value)&&[r.title,r.summary,r.authors,r.source,r.date,r.analysis?.[lang],r.domains,r.venue,r.doi].join(' ').toLowerCase().includes(input.value.toLowerCase().trim())&&Object.entries(filters).every(([k,s])=>!s.value||[r[k]].flat().includes(s.value)));
           const value=r=>({quality:r.scores.evidence,level:/^M\d/.test(r.maturity)?+r.maturity[1]:-1,score:r.score,date:Date.parse(r.date)})[order.value];
           group.sort((a,b)=>value(b)-value(a));
-          status.textContent=group.length+t(' 条记录 · 原文摘录或索引说明，非独立核验',' records · Source extracts or index notes, independently unverified');
+          const count=Object.values(filters).filter(s=>s.value&&s!==filters.pillar).length;
+          toggle.textContent=t('筛选','Filters')+(count?' ('+count+')':'')+(more.hidden?' ＋':' −');
+          status.replaceChildren();
+          add(status,'span',group.length+t(' 条记录 · 摘录未经独立核验',' records · Extracts not independently verified'));
+          if(count||filters.pillar.value||input.value||+days.value||order.value!=='date'){
+            button(status,t('重置','Reset'),()=>{for(const k in values)delete values[k];open(0);main.querySelector('input').focus()});
+          }
+          if(!group.length)add(list,'p',t('未找到匹配结果，请调整关键词或筛选条件。','No results. Try another term or clear filters.'));
+
           for(const r of group.slice(0,limit)){
             const a=add(list,'article');
-            add(a,'small',[r.date,topic(r.pillar),r.venue||r.source,r.type].join('   /   '));
+            const meta=add(a,'small');
+            add(meta,'b',topic(r.pillar));
+            add(meta,'time',r.date);
+            add(meta,'span',r.venue||r.source.split(' · ')[0]);
             link(add(a,'h3'),r.title+' ↗',r.url);
             add(a,'p',r.analysis?.[lang][9]||r.summary);
             const d=add(a,'details');
-            add(d,'summary',[r.evidence,r.access,r.maturity,r.score].join(' · '));
+
+            add(d,'summary',[r.evidence,r.access,r.maturity].map(v=>zh?vocab[v]||v:v).join(' · '));
+            add(d,'p',r.type+' · '+t('相关度','Relevance')+' '+r.score);
             add(d,'p',r.authors.join(', ')+(r.event_date?' · '+r.event_date:''));
             add(d,'p',r.reason);
             if(r.analysis) add(d,'p',r.analysis[lang][3]+' '+r.analysis[lang][4]);
@@ -102,26 +134,44 @@
           add(main,'h3',n+t(' 天',' days')+' / '+g.length+(n===56?t(' 条周刊精选',' weekly picks'):''));
           const box=add(main,'div','',{class:'counts'});
           for(const k of (n===56?['pillar']:['pillar','evidence','maturity','critical','question'])){
-            const b=add(box,'section');add(b,'strong',k+(n===56?t(' · 样本 / 目标',' · sample / target'):''));
+            const b=add(box,'section');const title=({pillar:t('研究方向','Pillars'),evidence:t('证据类型','Evidence'),maturity:t('成熟度','Maturity'),critical:t('约束关键词','Constraint keywords'),question:t('关联问题','Linked questions')})[k];
+            add(b,'strong',title+(n===56?t(' · 条数 / 目标占比',' · count / target share'):''));
             const counts={};
             for(const r of g){
               const key=k==='critical'?r.explanations.critical:k==='question'?r.analysis?.question:r[k];
               if(key&&key!=='no direct signal')counts[key]=(counts[key]||0)+1;
             }
             if(n===56)for(const key of Object.keys(targets))counts[key]??=0;
-            for(const [key,count] of Object.entries(counts))add(add(b,'p',topic(key)),'b',count+(n===56?' / '+targets[key]+'%':''));
+            for(const [key,count] of Object.entries(counts).sort((a,b)=>b[1]-a[1])){
+              const row=add(b,'p',zh?vocab[key]||topic(key):key);
+              add(row,'b',count+(n===56?' / '+targets[key]+'%':''));
+              if(g.length&&n!==56)row.style.setProperty('--share',100*count/g.length+'%');
+            }
           }
         }
       }
       if(i===5){
-        add(main,'p',Object.entries(health.stages).map(([k,v])=>k+' '+v).join(' · '));
-        for(const [name,h] of sources){
-          const a=add(main,'article');link(a,name,h.url);add(a,'p',[h.status,h.error,h.counts?.qualified,h.last_success].filter(x=>x!=null).join(' · '));
+        const stats=health.stages;
+        add(main,'h3',failed+t(' 项检查失败',' failed checks'));
+        add(main,'p',stats.window+t(' 条窗口内记录',' in window')+' · '+stats.unique+t(' 条去重记录',' unique')+' · '+stats.qualified_unique+t(' 条通过筛选',' qualified'));
+        for(const [name,h] of [...sources].sort((a,b)=>b[1].failures-a[1].failures)){
+          const a=add(main,'article','',{class:'source-row'});
+          link(a,name,h.url);
+          const status={'checked':'已检查','collection failed':'采集失败','parsing failed':'解析失败','no new articles':'没有新增','no qualifying articles':'没有符合条件的文章'};
+          add(a,'b',(zh?status[h.status]||h.status:h.status)+(h.error?' · '+h.error:''),{class:h.failures?'partial':'ok'});
+          if(h.last_success)add(a,'small',t('上次成功 ','Last success ')+h.last_success.slice(0,16).replace('T',' '));
         }
         add(add(main,'p'),'a','Markdown',{href:'research-stream.md'});
         files.forEach(f=>add(add(main,'p'),'a',f+'.json',{href:f+'.json'}));
       }
     };
+    document.querySelector('[data-nav=lab]').addEventListener('click',()=>{if(!root.closest('[hidden]'))open(0)});
+    document.querySelector('button[data-lang="'+(zh?'en':'zh')+'"]').addEventListener('click',()=>{
+      if(root.closest("[hidden]"))return;
+      const other=document.getElementById('lab-'+(zh?'en':'zh'));
+      other.dispatchEvent(new CustomEvent('syncView',{detail:{lastTab,values}}));
+    },true);
+    root.addEventListener('syncView',({detail})=>{Object.assign(values,detail.values);open(detail.lastTab)});
     tabs.forEach((s,i)=>button(nav,s,()=>open(i)));
     const now=issues[0]?.snapshot||[];
     const leads=add(root,'details');
@@ -129,7 +179,8 @@
     for(const id of new Set(now.map(row=>row.analysis.question))){
       button(add(leads,'p'),id+' · '+questions[id][lang],()=>{open(2,{id});nav.scrollIntoView()});
     }
-    root.insertBefore(leads,main);
+    rail.insertBefore(leads,healthNote);
+    button(healthNote,t('查看来源状态 →','Source health →'),()=>{open(5);nav.scrollIntoView()});
     open(0);
   }
 })().catch(()=>console.warn('AIM4R index unavailable. See editions.'));

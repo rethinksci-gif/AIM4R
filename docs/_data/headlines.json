@@ -1,0 +1,26 @@
+{
+  "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222": {
+    "zh": "调度能否在维持产量的同时减缓电解槽老化？",
+    "en": "Can dispatch slow electrolyzer ageing without sacrificing output?",
+    "topic": {
+      "zh": "智能制造",
+      "en": "Manufacturing"
+    }
+  },
+  "https://doi.org/10.20944/preprints202612.2380.v1": {
+    "zh": "更换参照基准会逆转对采用障碍的判断吗？",
+    "en": "Can the benchmark reverse a conclusion about barriers to adoption?",
+    "topic": {
+      "zh": "产业经济",
+      "en": "Economics"
+    }
+  },
+  "https://arxiv.org/abs/2612.34004": {
+    "zh": "机器人基准能否识别导致策略失效的具体变化？",
+    "en": "Can a robot benchmark reveal which changes break a policy?",
+    "topic": {
+      "zh": "物理 AI",
+      "en": "Physical AI"
+    }
+  }
+}

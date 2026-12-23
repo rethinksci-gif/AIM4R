@@ -35,6 +35,11 @@
     languageSections.forEach(function (section) { section.hidden = section.lang !== lang; });
     languageButtons.forEach(function (button) { button.setAttribute('aria-pressed', String(button.dataset.lang === lang)); });
     root.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    const names=lang==='zh'?['周刊','研究流','专题','归档','方法','RSS ↗']:['Brief','Stream','Cases','Archive','Method','RSS ↗'];
+    document.querySelectorAll('.sections a').forEach((a,i)=>{
+      a.textContent=names[i];
+      if(i<4) a.href='#'+a.dataset.nav+'-'+lang;
+    });
     var archiveLink = document.querySelector('.site-masthead nav a[data-nav="archive"]');
     var feedLink = document.querySelector('.site-masthead nav a[data-nav="feed"]');
     if (archiveLink) archiveLink.href = '#archive-' + lang;
