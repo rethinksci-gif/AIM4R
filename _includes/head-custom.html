@@ -1,11 +1,7 @@
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<meta name="theme-color" content="#f3f5f8">
+<meta name="theme-color" content="#fcfbf8">
 <link rel="alternate" type="application/atom+xml" title="AIM4R 中文日报" href="{{ '/feed-zh.xml' | relative_url }}">
 <link rel="alternate" type="application/atom+xml" title="AIM4R English Digest" href="{{ '/feed-en.xml' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/aim4r.css' | relative_url }}">
 <script src="{{ '/assets/js/aim4r.js' | relative_url }}" defer></script>
-{% if page.page_kind == "home" %}<script src="{{ "/assets/js/stream.js" | relative_url }}" defer></script>{% endif %}
+{% if page.view == "lab" %}<script src="{{ "/assets/js/stream.js" | relative_url }}" defer></script>{% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/edition.css' | relative_url }}">
-{% if page.page_kind == "home" %}<script defer src="{{ '/assets/js/mesh.js' | relative_url }}"></script>{% endif %}

@@ -1,0 +1,27 @@
+---
+layout: default
+page_kind: home
+view: lab
+lang: zh-CN
+title: 研究库 · Library
+description: AI, Materials & the Physical World · RethinkSciLab
+---
+
+{% assign languages = 'zh,en' | split: ',' %}
+{% assign radar_runs = site.data.aim4r_history.runs %}
+{% for language in languages %}
+{% assign posts = site.posts | where: 'lang', language %}
+{% assign editions = posts | where: 'edition', 'research-radar' %}
+{% assign latest = editions | first %}
+<div class="digest-language" id="lang-{{ language }}" lang="{{ language }}">
+  {% assign zh = false %}{% if language == 'zh' %}{% assign zh = true %}{% endif %}
+  <header class="library-heading">
+    <h1>{% if zh %}研究库{% else %}Research library{% endif %}</h1>
+    <p>{% if zh %}按主题、机构与证据类型查找原文。{% else %}Find original sources by topic, institution and evidence type.{% endif %}</p>
+  </header>
+  <div class="reading-grid">
+    <section class="lab" id="lab-{{ language }}"><a href="research-stream.json">Research stream · JSON</a></section>
+    <aside id="cases-{{ language }}"></aside>
+  </div>
+</div>
+{% endfor %}

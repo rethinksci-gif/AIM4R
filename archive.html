@@ -1,0 +1,56 @@
+---
+layout: default
+page_kind: home
+view: archive
+lang: zh-CN
+title: 周刊归档 · Archive
+description: AI, Materials & the Physical World · RethinkSciLab
+---
+
+{% assign languages = 'zh,en' | split: ',' %}
+{% assign radar_runs = site.data.aim4r_history.runs %}
+{% for language in languages %}
+{% assign posts = site.posts | where: 'lang', language %}
+{% assign editions = posts | where: 'edition', 'research-radar' %}
+{% assign latest = editions | first %}
+<div class="digest-language" id="lang-{{ language }}" lang="{{ language }}">
+  {% assign zh = false %}{% if language == 'zh' %}{% assign zh = true %}{% endif %}
+  <section class="archive-section" id="archive-{{ language }}">
+    <div class="archive-heading"><div><p class="section-number">{% if language == 'zh' %}归档 / {{ posts.size }} 期{% else %}THE ARCHIVE / {{ posts.size }} EDITIONS{% endif %}</p><h2>{% if language == 'zh' %}全部期次{% else %}All editions{% endif %}</h2></div><a href="{{ '/feed-' | append: language | append: '.xml' | relative_url }}">{% if language == 'zh' %}订阅中文 RSS{% else %}Subscribe via RSS{% endif %} ↗</a></div>
+    <div class="archive-tools"><label for="search-{{ language }}">{% if language == 'zh' %}查找期次{% else %}Find an edition{% endif %}</label><input id="search-{{ language }}" type="search" placeholder="{% if language == 'zh' %}输入日期或标题，如 2026-10{% else %}Date or title, e.g. 2026-10{% endif %}" aria-controls="list-{{ language }}"><span class="search-count" role="status" aria-live="polite"></span></div>
+    <div class="issue-list" id="list-{{ language }}">
+      {% for post in posts %}<a class="issue-row" href="{{ post.url | relative_url }}"><time class="issue-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y-%m-%d' }}</time><span class="issue-title">{% if post.edition == 'research-radar' %}
+          {% assign first_pick = post.picks | first %}
+          {% assign title_entry = site.data.headlines[first_pick.url] %}
+          {{ title_entry[language] | default: first_pick.question | default: first_pick.title | default: post.title | escape }}
+          <small>{% if zh %}本期 {{ post.picks_count }} 篇{% else %}{{ post.picks_count }} picks{% endif %}{% for pick in post.picks offset:1 limit:1 %}{% assign next_entry = site.data.headlines[pick.url] %} · {{ next_entry[language] | default: pick.question | default: pick.title | escape }}{% endfor %}</small>
+          <span hidden>{{ post.title | escape }}{% for pick in post.picks %} {{ pick.title | escape }}{% endfor %}</span>
+        {% else %}{% if language == 'zh' %}{{ post.title | replace: 'Horizon Summary:', 'AIM4R 日报 ·' | remove: '(ZH)' | escape }}<small>旧版通用科技简报</small>{% else %}{{ post.title | replace: 'Horizon Summary:', 'AIM4R Digest ·' | remove: '(EN)' | escape }}<small>Earlier general tech digest</small>{% endif %}{% endif %}</span><span class="issue-arrow" aria-hidden="true">↗</span></a>{% else %}<p>{% if language == 'zh' %}暂无期次。{% else %}No editions yet.{% endif %}</p>{% endfor %}
+    </div>
+    <p class="search-empty" hidden>{% if language == 'zh' %}没有匹配的期次，请尝试其他日期或关键词。{% else %}No matching editions. Try another date or keyword.{% endif %}</p>
+  </section>
+  {% if radar_runs %}
+  <details class="legacy-log"><summary>{% if zh %}旧版周刊运行记录{% else %}Horizon run history{% endif %}</summary>
+  <section class="run-status" aria-labelledby="status-{{ language }}">
+    <h2 class="section-number" id="status-{{ language }}">{% if language == 'zh' %}旧版周刊运行记录{% else %}HORIZON RUN HISTORY{% endif %}</h2>
+    <ol class="run-list">
+      {% for run in radar_runs limit: 7 %}
+      <li data-status="{{ run.status }}"><time>{{ run.date }}</time>
+        <span class="run-label">{% case run.status %}
+          {% when 'published' %}{% if language == 'zh' %}已发布 {{ run.selected }} 条{% else %}{{ run.selected }} published{% endif %}
+          {% when 'published_degraded' %}{% if language == 'zh' %}已发布 {{ run.selected }} 条 · 部分来源失败{% else %}{{ run.selected }} published · some sources failed{% endif %}
+          {% when 'no_qualified' %}{% if language == 'zh' %}无合格内容（筛查 {{ run.screened }} 条）{% else %}Nothing qualified ({{ run.screened }} screened){% endif %}
+          {% when 'no_new_items' %}{% if language == 'zh' %}无新内容{% else %}No new items{% endif %}
+          {% when 'source_failure' %}{% if language == 'zh' %}采集失败{% else %}Collection failed{% endif %}
+          {% when 'processing_failure' %}{% if language == 'zh' %}处理失败{% else %}Processing failed{% endif %}
+          {% when 'editorial_preview' %}{% if language == 'zh' %}编辑预览（非正式发布）{% else %}Editorial preview (not published){% endif %}
+          {% when 'already_published' %}{% if language == 'zh' %}重跑：当日已发布{% else %}Rerun: already published{% endif %}
+          {% else %}{{ run.status }}
+        {% endcase %}</span>{% if run.failed_sources.size > 0 %}<span class="run-failed">{% if language == 'zh' %}失败来源{% else %}Failed{% endif %}: {{ run.failed_sources | join: ', ' | escape }}</span>{% endif %}</li>
+      {% endfor %}
+    </ol>
+  </section></details>
+  {% endif %}
+
+</div>
+{% endfor %}

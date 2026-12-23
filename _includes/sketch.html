@@ -1,0 +1,23 @@
+<svg viewBox="0 0 96 76" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+{% case include.name %}
+{% when 'batch' %}
+{% for j in (0..2) %}{% for k in (0..2) %}
+<g transform="translate({{ j | minus: k | times: 13 | plus: 48 }} {{ j | plus: k | times: 7 | plus: 19 }})">
+<path d="M0 -7 11 -1V11L0 17 -11 11V-1Z" fill="{% if k == 1 and j == 2 %}var(--hot){% else %}var(--surface){% endif %}"/>
+<path d="m-11 -1 11 6 11 -6M0 5V17"/></g>
+{% endfor %}{% endfor %}
+{% when 'carryover' %}
+<g transform="rotate(-23 48 38)">
+<path d="M14 28H77L85 35V41L77 48H14Z M75 28V48 M8 35H16M8 41H16"/>
+<path d="M15 31H74V45H15Z" fill="var(--hot)" stroke="none"/>
+{% for n in (0..6) %}<path d="M{{ n | times: 8 | plus: 15 }} 28l9 20h5l-9-20Z" fill="var(--surface)"/>{% endfor %}
+<path d="M27 28V23L20 12H42L35 23V28M27 23H35M85 38H92"/>
+</g>
+{% when 'recovery' %}
+<path d="M15 65H81M20 65V59H50V65M24 59L34 23L45 26L44 59ZM39 18L68 27V36L37 31Z" fill="var(--surface)"/>
+<circle cx="34" cy="50" r="10" fill="var(--hot)"/><circle cx="34" cy="50" r="4"/>
+<circle cx="39" cy="24" r="8" fill="var(--surface)"/><circle cx="39" cy="24" r="3"/>
+<circle cx="68" cy="32" r="6" fill="var(--surface)"/><path d="M68 38V43M60 49V43H76V49"/>
+<rect x="63" y="52" width="10" height="10" fill="var(--hot)"/>
+{% endcase %}
+</svg>

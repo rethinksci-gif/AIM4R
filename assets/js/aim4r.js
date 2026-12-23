@@ -35,24 +35,30 @@
     languageSections.forEach(function (section) { section.hidden = section.lang !== lang; });
     languageButtons.forEach(function (button) { button.setAttribute('aria-pressed', String(button.dataset.lang === lang)); });
     root.lang = lang === 'zh' ? 'zh-CN' : 'en';
-    const names=lang==='zh'?['周刊','研究流','专题','归档','方法','RSS ↗']:['Brief','Stream','Cases','Archive','Method','RSS ↗'];
+    const names=lang==='zh'?['周刊','工程笔记','研究库','归档','方法']:['Brief','Notes','Library','Archive','Method'];
     document.querySelectorAll('.sections a').forEach((a,i)=>{
       a.textContent=names[i];
-      if(i<4) a.href='#'+a.dataset.nav+'-'+lang;
+      if(i<2) a.hash=a.dataset.nav+'-'+lang;
     });
-    var archiveLink = document.querySelector('.site-masthead nav a[data-nav="archive"]');
-    var feedLink = document.querySelector('.site-masthead nav a[data-nav="feed"]');
-    if (archiveLink) archiveLink.href = '#archive-' + lang;
-    if (feedLink) feedLink.href = 'feed-' + lang + '.xml';
+    document.querySelector('[data-nav="feed"]').href='feed-'+lang+'.xml';
     try { localStorage.setItem('aim4r-lang', lang); } catch (_) {}
   }
   if (languageSections.length) {
-    setLanguage(preference('lang', 'zh') === 'en' ? 'en' : 'zh');
-    languageButtons.forEach(function (button) { button.addEventListener('click', function () { setLanguage(button.dataset.lang); }); });
-    if (location.hash === '#archive') document.querySelector('.digest-language:not([hidden]) .archive-section').scrollIntoView();
+    const oldLink=location.hash.match(/^#(lab|archive)(?:-(en|zh))?$/);
+    if(oldLink&&!document.querySelector('.lab,.archive-section')){
+      location.replace((oldLink[1]==='lab'?'library':'archive')+'.html'+location.hash);
+    }
+    const fragment=location.hash.match(/^#(?:brief|cases|archive|lab)-(en|zh)$/);
+    setLanguage(fragment ? fragment[1] : preference('lang', 'zh') === 'en' ? 'en' : 'zh');
+    if(fragment)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    languageButtons.forEach(function (button) { button.addEventListener('click', function () { setLanguage(button.dataset.lang);
+      const target=location.hash.replace(/-(en|zh)$/, '-'+button.dataset.lang);
+      if(target!==location.hash)history.replaceState(null,'',target); }); });
+
   }
   languageSections.forEach(function (section) {
-    var input = section.querySelector('input[type="search"]');
+    var input = section.querySelector('.archive-tools input');
+    if (!input) return;
     var rows = section.querySelectorAll('.issue-row');
     input.addEventListener('input', function () {
       var query = input.value.trim().toLocaleLowerCase();
