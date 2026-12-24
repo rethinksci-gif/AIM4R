@@ -6,6 +6,12 @@ Digital Twin–Enabled Predictive Maintenance in Manufacturing Facility Manageme
 
 <https://doi.org/10.59429/scr.v4i1.15748>
 
+2026-12-23 · physical · abstract
+
+IC$^2$: Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation
+
+<https://arxiv.org/abs/2612.38689>
+
 2026-12-22 · economics · abstract
 
 From hype to choice: ranking AI–sustainability adoption paths in smart manufacturing using MCDA
@@ -29,6 +35,12 @@ PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive K
 When Innovation Benchmarks Disagree: Reported Barriers to AI Adoption in European Manufacturing, 2023–2025
 
 <https://doi.org/10.20944/preprints202612.2380.v1>
+
+2026-12-22 · science · abstract
+
+Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design
+
+<https://arxiv.org/abs/2612.37870>
 
 2026-12-22 · materials · abstract
 
@@ -96,17 +108,35 @@ Prediction of Electrical Characteristics and Inverse Process Optimization of VDM
 
 <https://doi.org/10.1088/2631-8695/aed10f>
 
+2026-12-20 · economics · abstract
+
+Productivity Dead-End When Not Everything We Value Can Be Produced: Long-Term Welfare with Scarce Assets and AI Acceleration
+
+<https://doi.org/10.65864/uuqyj1oec7>
+
 2026-12-20 · materials · abstract
 
 Large-scale Unified Integration and Structural Archive of Solid-State Electrolyte Databases Enabled by Retrieval-Augmented Generation (RAG)
 
 <https://arxiv.org/abs/2612.33421>
 
+2026-12-19 · physical · abstract
+
+Chapter 4: Artificial Intelligence and Machine Learning Approaches in Modern Robotic Systems
+
+<https://doi.org/10.68141/5y1wtt98>
+
 2026-12-19 · manufacturing · abstract
 
 Coverage-aware and process-informed sequential learning for filament width prediction in extrusion bioprinting
 
 <https://arxiv.org/abs/2612.32438>
+
+2026-12-19 · economics · abstract
+
+AI and Learning: Teacher AI Adoption and Student Achievement
+
+<https://doi.org/10.65864/xn4cpu8an7>
 
 2026-12-18 · materials · abstract
 
@@ -137,6 +167,12 @@ What Will Happen in AI in 2027? Eight Predictions from Stanford HAI Experts
 An Effective Energy Consumption Prediction Model in Robot-assisted Additive Manufacturing Using Physics-informed LSTM Neural Network
 
 <https://arxiv.org/abs/2612.28301>
+
+2026-12-17 · materials · abstract
+
+Machine Learning-Guided Design and Selection of Magnesium Alloys for Structural and Biomedical Applications
+
+<https://doi.org/10.3390/ma19245393>
 
 2026-12-17 · physical · abstract
 

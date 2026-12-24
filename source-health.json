@@ -22,107 +22,109 @@
  },
  "sources": {
   "npj Computational Materials": {
-   "status": "parsing failed",
-   "last_success": "2026-12-23T14:29:24+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "status": "no qualifying articles",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 8,
-   "etag": "\"d0eaf6815137f934f9e7b25cc5d13940\"",
+   "etag": "\"c0d9ff85d8cdbee8b16cb25bbfabc663\"",
    "url": "https://www.nature.com/npjcompumats.rss",
-   "failures": 1,
+   "failures": 0,
    "counts": {
     "dated": 8,
     "window": 6,
-    "matched": 2
-   },
-   "error": "ValueError"
+    "matched": 1
+   }
   },
   "Nature Communications · Materials science": {
-   "status": "parsing failed",
+   "status": "collection failed",
    "last_success": "2026-12-23T14:29:24+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 30,
    "etag": "\"3b5a73e78d59193d34d202ef25ed3a80\"",
    "url": "https://www.nature.com/subjects/materials-science/ncomms.rss",
-   "failures": 1,
+   "failures": 2,
    "counts": {
     "dated": 30,
     "window": 30
    },
-   "error": "ValueError"
+   "error": 503
   },
   "Nature Machine Intelligence": {
-   "status": "no qualifying articles",
+   "status": "collection failed",
    "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 8,
    "etag": "\"539b148e58b7ab9fd24803d790979276\"",
    "url": "https://www.nature.com/natmachintell.rss",
-   "failures": 0,
+   "failures": 1,
    "counts": {
     "dated": 8,
     "window": 7
-   }
+   },
+   "error": 503
   },
   "arXiv · AI for materials & polymers": {
    "status": "no new articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 200,
    "etag": null,
    "url": "https://export.arxiv.org/api/query?search_query=%28cat%3Acond-mat.mtrl-sci+OR+cat%3Acond-mat.soft+OR+cat%3Aphysics.chem-ph%29+AND+%28abs%3A%22machine+learning%22+OR+abs%3A%22active+learning%22+OR+abs%3A%22Bayesian+optimization%22+OR+abs%3A%22surrogate+model%22+OR+abs%3A%22deep+learning%22%29+AND+%28abs%3Apolymer+OR+abs%3Aformulation+OR+abs%3Acomposite+OR+abs%3Aexperimental+OR+abs%3Aprocessing+OR+abs%3Arecycl%2A%29&sortBy=submittedDate&sortOrder=descending&max_results=200",
    "failures": 0,
    "counts": {
     "dated": 200,
-    "window": 24,
+    "window": 22,
     "matched": 20,
-    "qualified": 7
+    "qualified": 5
    }
   },
   "npj Materials Degradation": {
-   "status": "no qualifying articles",
+   "status": "collection failed",
    "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 8,
    "etag": "\"6671be85195a21f19f12e1375b56ffa9\"",
    "url": "https://www.nature.com/npjmatdeg.rss",
-   "failures": 0,
+   "failures": 1,
    "counts": {
     "dated": 8,
     "window": 3
-   }
+   },
+   "error": 503
   },
   "Matter (Cell Press)": {
    "status": "no qualifying articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
-   "entries": 43,
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
+   "entries": 45,
    "etag": null,
    "url": "https://www.cell.com/matter/inpress.rss",
    "failures": 0,
    "counts": {
-    "dated": 43,
-    "window": 3
+    "dated": 45,
+    "window": 4,
+    "matched": 1
    }
   },
   "Patterns (Cell Press)": {
    "status": "no qualifying articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
-   "entries": 18,
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
+   "entries": 19,
    "etag": null,
    "url": "https://www.cell.com/patterns/inpress.rss",
    "failures": 0,
    "counts": {
-    "dated": 18,
-    "window": 2
+    "dated": 19,
+    "window": 1
    }
   },
   "Google DeepMind Blog": {
    "status": "no qualifying articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 100,
-   "etag": "\"G2rs_g\"",
+   "etag": "\"8f3lOw\"",
    "url": "https://deepmind.google/blog/rss.xml",
    "failures": 0,
    "counts": {
@@ -134,16 +136,16 @@
   "The Robot Report": {
    "status": "collection failed",
    "error": 403,
-   "checked": "2026-12-23T15:18:03+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "url": "https://www.therobotreport.com/feed/",
-   "failures": 3
+   "failures": 4
   },
   "Microsoft Research Blog": {
    "status": "no new articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 10,
-   "etag": "\"b24358f92d29c543de8dbd66757fd12d\"",
+   "etag": "\"9175ce32579bd58872ea26398f36bfb1\"",
    "url": "https://www.microsoft.com/en-us/research/feed/",
    "failures": 0,
    "counts": {
@@ -152,80 +154,81 @@
   },
   "NIST News": {
    "status": "no qualifying articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 40,
-   "etag": "\"1798035082-gzip\"",
+   "etag": "\"1798113687-gzip\"",
    "url": "https://www.nist.gov/news-events/news/rss.xml",
    "failures": 0,
    "counts": {
     "dated": 40,
-    "window": 2
+    "window": 1
    }
   },
   "Plastics Today": {
    "status": "no qualifying articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 50,
    "etag": null,
    "url": "https://www.plasticstoday.com/rss.xml",
    "failures": 0,
    "counts": {
     "dated": 50,
-    "window": 20,
-    "matched": 2
+    "window": 19,
+    "matched": 1
    }
   },
   "MIT News": {
    "status": "no new articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 50,
-   "etag": "\"1798034826\"",
+   "etag": "\"1798114178\"",
    "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
    "failures": 0,
    "counts": {
     "dated": 50,
     "window": 4,
-    "matched": 3,
+    "matched": 2,
     "qualified": 1
    }
   },
   "arXiv · Autonomous experiments & experiment design": {
-   "status": "no new articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "status": "checked",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 200,
    "etag": null,
    "url": "https://export.arxiv.org/api/query?search_query=%28cat%3Acond-mat.mtrl-sci+OR+cat%3Aphysics.chem-ph+OR+cat%3Acond-mat.soft+OR+cat%3Acs.LG+OR+cat%3Acs.RO+OR+cat%3Astat.ML%29+AND+%28abs%3Aautonomous+OR+abs%3A%22closed-loop%22+OR+abs%3A%22Bayesian+optimization%22+OR+abs%3A%22active+learning%22+OR+abs%3A%22design+of+experiments%22%29+AND+%28abs%3Asynthesis+OR+abs%3Alaboratory+OR+abs%3Aexperiments+OR+abs%3Amaterials%29&sortBy=submittedDate&sortOrder=descending&max_results=200",
    "failures": 0,
    "counts": {
     "dated": 200,
-    "window": 64,
-    "matched": 40,
-    "qualified": 10
+    "window": 63,
+    "matched": 41,
+    "qualified": 9,
+    "new": 2
    }
   },
   "arXiv · Manufacturing process, inspection & sorting": {
    "status": "no new articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 200,
    "etag": null,
    "url": "https://export.arxiv.org/api/query?search_query=%28cat%3Acs.LG+OR+cat%3Aeess.SY+OR+cat%3Acs.RO+OR+cat%3Acs.CV+OR+cat%3Aeess.SP+OR+cat%3Astat.AP%29+AND+%28abs%3A%22injection+molding%22+OR+abs%3Aextrusion+OR+abs%3A%22additive+manufacturing%22+OR+abs%3A%22process+monitoring%22+OR+abs%3A%22quality+control%22+OR+abs%3A%22plastic+sorting%22+OR+abs%3A%22waste+sorting%22+OR+abs%3A%22defect+detection%22+OR+abs%3A%22process+control%22%29&sortBy=submittedDate&sortOrder=descending&max_results=200",
    "failures": 0,
    "counts": {
     "dated": 200,
-    "window": 11,
-    "matched": 2,
-    "qualified": 2
+    "window": 9,
+    "matched": 1,
+    "qualified": 1
    }
   },
   "arXiv · Uncertainty, shift & provenance in materials/process data": {
-   "status": "no new articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "status": "no qualifying articles",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 200,
    "etag": null,
    "url": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22uncertainty+quantification%22+OR+abs%3A%22distribution+shift%22+OR+abs%3A%22domain+shift%22+OR+abs%3A%22out-of-distribution%22+OR+abs%3Aprovenance+OR+abs%3A%22batch+effect%22%29+AND+%28abs%3Amaterials+OR+abs%3Apolymer+OR+abs%3Amanufacturing+OR+abs%3A%22process+data%22+OR+abs%3Achemistry%29&sortBy=submittedDate&sortOrder=descending&max_results=200",
@@ -233,17 +236,16 @@
    "counts": {
     "dated": 200,
     "window": 9,
-    "matched": 5,
-    "qualified": 1
+    "matched": 7
    }
   },
   "Crossref · machine learning injection molding process optimization": {
    "status": "no new articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 12,
    "etag": null,
-   "url": "https://api.crossref.org/works?query.bibliographic=machine+learning+injection+molding+process+optimization&rows=12&filter=from-pub-date%3A2026-12-17%2Cuntil-pub-date%3A2026-12-23",
+   "url": "https://api.crossref.org/works?query.bibliographic=machine+learning+injection+molding+process+optimization&rows=12&filter=from-pub-date%3A2026-12-18%2Cuntil-pub-date%3A2026-12-24",
    "failures": 0,
    "counts": {
     "dated": 12,
@@ -253,57 +255,27 @@
    }
   },
   "Crossref · industrial AI manufacturing field experiment productivity": {
-   "status": "checked",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "status": "no new articles",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 12,
    "etag": null,
-   "url": "https://api.crossref.org/works?query.bibliographic=industrial+AI+manufacturing+field+experiment+productivity&rows=12&filter=from-pub-date%3A2026-12-17%2Cuntil-pub-date%3A2026-12-23",
+   "url": "https://api.crossref.org/works?query.bibliographic=industrial+AI+manufacturing+field+experiment+productivity&rows=12&filter=from-pub-date%3A2026-12-18%2Cuntil-pub-date%3A2026-12-24",
    "failures": 0,
    "counts": {
     "dated": 12,
     "window": 12,
     "matched": 4,
-    "qualified": 1,
-    "new": 1
+    "qualified": 3
    }
   },
   "Crossref · robotics failure recovery physical consistency": {
    "status": "no qualifying articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 12,
    "etag": null,
-   "url": "https://api.crossref.org/works?query.bibliographic=robotics+failure+recovery+physical+consistency&rows=12&filter=from-pub-date%3A2026-12-17%2Cuntil-pub-date%3A2026-12-23",
-   "failures": 0,
-   "counts": {
-    "dated": 12,
-    "window": 12,
-    "matched": 4
-   }
-  },
-  "Crossref · recycled polymer machine learning validation": {
-   "status": "no new articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
-   "entries": 12,
-   "etag": null,
-   "url": "https://api.crossref.org/works?query.bibliographic=recycled+polymer+machine+learning+validation&rows=12&filter=from-pub-date%3A2026-12-17%2Cuntil-pub-date%3A2026-12-23",
-   "failures": 0,
-   "counts": {
-    "dated": 12,
-    "window": 12,
-    "matched": 6,
-    "qualified": 2
-   }
-  },
-  "Crossref · self-driving laboratory experimental throughput": {
-   "status": "no qualifying articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
-   "entries": 12,
-   "etag": null,
-   "url": "https://api.crossref.org/works?query.bibliographic=self-driving+laboratory+experimental+throughput&rows=12&filter=from-pub-date%3A2026-12-17%2Cuntil-pub-date%3A2026-12-23",
+   "url": "https://api.crossref.org/works?query.bibliographic=robotics+failure+recovery+physical+consistency&rows=12&filter=from-pub-date%3A2026-12-18%2Cuntil-pub-date%3A2026-12-24",
    "failures": 0,
    "counts": {
     "dated": 12,
@@ -311,29 +283,56 @@
     "matched": 3
    }
   },
-  "Crossref · AI adoption manufacturing tacit knowledge": {
-   "status": "checked",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+  "Crossref · recycled polymer machine learning validation": {
+   "status": "no qualifying articles",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 12,
    "etag": null,
-   "url": "https://api.crossref.org/works?query.bibliographic=AI+adoption+manufacturing+tacit+knowledge&rows=12&filter=from-pub-date%3A2026-12-17%2Cuntil-pub-date%3A2026-12-23",
+   "url": "https://api.crossref.org/works?query.bibliographic=recycled+polymer+machine+learning+validation&rows=12&filter=from-pub-date%3A2026-12-18%2Cuntil-pub-date%3A2026-12-24",
    "failures": 0,
    "counts": {
     "dated": 12,
     "window": 12,
-    "matched": 8,
-    "qualified": 4,
-    "new": 1
+    "matched": 2
+   }
+  },
+  "Crossref · self-driving laboratory experimental throughput": {
+   "status": "no qualifying articles",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
+   "entries": 12,
+   "etag": null,
+   "url": "https://api.crossref.org/works?query.bibliographic=self-driving+laboratory+experimental+throughput&rows=12&filter=from-pub-date%3A2026-12-18%2Cuntil-pub-date%3A2026-12-24",
+   "failures": 0,
+   "counts": {
+    "dated": 12,
+    "window": 12,
+    "matched": 2
+   }
+  },
+  "Crossref · AI adoption manufacturing tacit knowledge": {
+   "status": "no new articles",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
+   "entries": 12,
+   "etag": null,
+   "url": "https://api.crossref.org/works?query.bibliographic=AI+adoption+manufacturing+tacit+knowledge&rows=12&filter=from-pub-date%3A2026-12-18%2Cuntil-pub-date%3A2026-12-24",
+   "failures": 0,
+   "counts": {
+    "dated": 12,
+    "window": 12,
+    "matched": 9,
+    "qualified": 4
    }
   },
   "Crossref · 人工智能 制造业 组织变革": {
    "status": "no qualifying articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 12,
    "etag": null,
-   "url": "https://api.crossref.org/works?query.bibliographic=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD+%E5%88%B6%E9%80%A0%E4%B8%9A+%E7%BB%84%E7%BB%87%E5%8F%98%E9%9D%A9&rows=12&filter=from-pub-date%3A2026-12-17%2Cuntil-pub-date%3A2026-12-23",
+   "url": "https://api.crossref.org/works?query.bibliographic=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD+%E5%88%B6%E9%80%A0%E4%B8%9A+%E7%BB%84%E7%BB%87%E5%8F%98%E9%9D%A9&rows=12&filter=from-pub-date%3A2026-12-18%2Cuntil-pub-date%3A2026-12-24",
    "failures": 0,
    "counts": {
     "dated": 12,
@@ -342,11 +341,11 @@
   },
   "Crossref · 再生塑料 机器学习 质量预测": {
    "status": "no qualifying articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 12,
    "etag": null,
-   "url": "https://api.crossref.org/works?query.bibliographic=%E5%86%8D%E7%94%9F%E5%A1%91%E6%96%99+%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0+%E8%B4%A8%E9%87%8F%E9%A2%84%E6%B5%8B&rows=12&filter=from-pub-date%3A2026-12-17%2Cuntil-pub-date%3A2026-12-23",
+   "url": "https://api.crossref.org/works?query.bibliographic=%E5%86%8D%E7%94%9F%E5%A1%91%E6%96%99+%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0+%E8%B4%A8%E9%87%8F%E9%A2%84%E6%B5%8B&rows=12&filter=from-pub-date%3A2026-12-18%2Cuntil-pub-date%3A2026-12-24",
    "failures": 0,
    "counts": {
     "dated": 12,
@@ -355,101 +354,114 @@
   },
   "Crossref · 具身智能 工业制造 真实场景": {
    "status": "no qualifying articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 12,
    "etag": null,
-   "url": "https://api.crossref.org/works?query.bibliographic=%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD+%E5%B7%A5%E4%B8%9A%E5%88%B6%E9%80%A0+%E7%9C%9F%E5%AE%9E%E5%9C%BA%E6%99%AF&rows=12&filter=from-pub-date%3A2026-12-17%2Cuntil-pub-date%3A2026-12-23",
+   "url": "https://api.crossref.org/works?query.bibliographic=%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD+%E5%B7%A5%E4%B8%9A%E5%88%B6%E9%80%A0+%E7%9C%9F%E5%AE%9E%E5%9C%BA%E6%99%AF&rows=12&filter=from-pub-date%3A2026-12-18%2Cuntil-pub-date%3A2026-12-24",
    "failures": 0,
    "counts": {
     "dated": 12,
     "window": 12
    }
   },
-  "Crossref · Georgia Tech industrial AI manufacturing": {
+  "Crossref · Nature Communications materials machine learning": {
    "status": "no new articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 12,
    "etag": null,
-   "url": "https://api.crossref.org/works?query.bibliographic=Georgia+Tech+industrial+AI+manufacturing&rows=12&filter=from-pub-date%3A2026-12-17%2Cuntil-pub-date%3A2026-12-23",
+   "url": "https://api.crossref.org/works?query.bibliographic=Nature+Communications+materials+machine+learning&rows=12&filter=from-pub-date%3A2026-12-18%2Cuntil-pub-date%3A2026-12-24",
    "failures": 0,
    "counts": {
     "dated": 12,
     "window": 12,
-    "matched": 7,
-    "qualified": 3
-   }
-  },
-  "Crossref · University of Michigan manufacturing digital twin": {
-   "status": "no new articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
-   "entries": 12,
-   "etag": null,
-   "url": "https://api.crossref.org/works?query.bibliographic=University+of+Michigan+manufacturing+digital+twin&rows=12&filter=from-pub-date%3A2026-12-17%2Cuntil-pub-date%3A2026-12-23",
-   "failures": 0,
-   "counts": {
-    "dated": 12,
-    "window": 12,
-    "matched": 3,
+    "matched": 4,
     "qualified": 1
    }
   },
-  "Crossref · Nature Communications materials machine learning": {
-   "status": "checked",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+  "Crossref · University of Illinois Urbana-Champaign materials informatics": {
+   "status": "no qualifying articles",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 12,
    "etag": null,
-   "url": "https://api.crossref.org/works?query.bibliographic=Nature+Communications+materials+machine+learning&rows=12&filter=from-pub-date%3A2026-12-17%2Cuntil-pub-date%3A2026-12-23",
+   "url": "https://api.crossref.org/works?query.bibliographic=University+of+Illinois+Urbana-Champaign+materials+informatics&rows=12&filter=from-pub-date%3A2026-12-18%2Cuntil-pub-date%3A2026-12-24",
    "failures": 0,
    "counts": {
     "dated": 12,
     "window": 12,
-    "matched": 6,
-    "qualified": 2,
+    "matched": 2
+   }
+  },
+  "Crossref · NBER automation productivity empirical": {
+   "status": "no qualifying articles",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
+   "entries": 12,
+   "etag": null,
+   "url": "https://api.crossref.org/works?query.bibliographic=NBER+automation+productivity+empirical&rows=12&filter=from-pub-date%3A2026-12-18%2Cuntil-pub-date%3A2026-12-24",
+   "failures": 0,
+   "counts": {
+    "dated": 12,
+    "window": 12,
+    "matched": 2
+   }
+  },
+  "Crossref · Nature Machine Intelligence robotics": {
+   "status": "checked",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
+   "entries": 12,
+   "etag": null,
+   "url": "https://api.crossref.org/works?query.bibliographic=Nature+Machine+Intelligence+robotics&rows=12&filter=from-pub-date%3A2026-12-18%2Cuntil-pub-date%3A2026-12-24",
+   "failures": 0,
+   "counts": {
+    "dated": 12,
+    "window": 12,
+    "matched": 1,
+    "qualified": 1,
     "new": 1
    }
   },
-  "Crossref · npj Computational Materials machine learning": {
+  "Crossref · npj Materials Degradation machine learning": {
    "status": "no qualifying articles",
-   "last_success": "2026-12-23T15:18:03+01:00",
-   "checked": "2026-12-23T15:18:03+01:00",
+   "last_success": "2026-12-24T13:25:02+01:00",
+   "checked": "2026-12-24T13:25:02+01:00",
    "entries": 12,
    "etag": null,
-   "url": "https://api.crossref.org/works?query.bibliographic=npj+Computational+Materials+machine+learning&rows=12&filter=from-pub-date%3A2026-12-17%2Cuntil-pub-date%3A2026-12-23",
+   "url": "https://api.crossref.org/works?query.bibliographic=npj+Materials+Degradation+machine+learning&rows=12&filter=from-pub-date%3A2026-12-18%2Cuntil-pub-date%3A2026-12-24",
    "failures": 0,
    "counts": {
     "dated": 12,
     "window": 12,
-    "matched": 5
+    "matched": 2
    }
   }
  },
  "stages": {
-  "dated": 1283,
-  "window": 306,
-  "matched": 122,
-  "qualified": 36,
+  "dated": 1290,
+  "window": 307,
+  "matched": 109,
+  "qualified": 27,
   "new": 3,
-  "unique": 285,
-  "stream": 163,
-  "qualified_unique": 33,
-  "weekly_pool": 28
+  "unique": 286,
+  "stream": 166,
+  "qualified_unique": 24,
+  "weekly_pool": 22
  },
- "weekly": "brief generated",
+ "weekly": "not due",
  "coverage": "partial",
  "analysis": {
   "calls": 0,
   "failed": 0,
   "selected_last_56_days": {
-   "physical": 3,
-   "manufacturing": 1,
+   "materials": 1,
    "economics": 1,
-   "materials": 1
+   "manufacturing": 1,
+   "physical": 3
   }
  },
- "generated": "2026-12-23T15:18:03+01:00",
+ "generated": "2026-12-24T13:25:02+01:00",
  "days": 7
 }
