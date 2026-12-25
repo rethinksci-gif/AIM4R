@@ -1,5 +1,23 @@
 # AIM4R · Research stream
 
+2026-12-25 · manufacturing · abstract
+
+Machine Learning-Assisted Reaction Kinetics and Process Optimization for Continuous-Flow Chemical Manufacturing: A Comparative Study of Arrhenius, Random Forest, XGBoost, CatBoost, and Hybrid Kinetic–XGBoost Models
+
+<https://doi.org/10.37082/ijirmps.v14.i6.233258>
+
+2026-12-24 · materials · abstract
+
+Cross-Geometry Transferability Assessment of Universal Machine Learning Interatomic Potentials: From Bulk Materials to Atomic Nanowires
+
+<https://doi.org/10.1021/acsanm.6c03788>
+
+2026-12-24 · materials · abstract
+
+Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations
+
+<https://arxiv.org/abs/2612.40667>
+
 2026-12-23 · manufacturing · abstract
 
 Digital Twin–Enabled Predictive Maintenance in Manufacturing Facility Management: A Systematic Review, Research Gaps, and Future Directions
@@ -65,6 +83,12 @@ Agentic AI in Manufacturing: A Critical Review and a Verification-Gated Autonomy
 EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works
 
 <https://arxiv.org/abs/2612.34004>
+
+2026-12-21 · materials · abstract
+
+Fullerene C 60 -Catalyzed Styrene Polymerization: A Virtual Analysis and Review Experiment
+
+<https://doi.org/10.20944/preprints202612.2273.v1>
 
 2026-12-21 · materials · abstract
 
