@@ -6,6 +6,12 @@ Machine Learning-Assisted Reaction Kinetics and Process Optimization for Continu
 
 <https://doi.org/10.37082/ijirmps.v14.i6.233258>
 
+2026-12-25 · manufacturing · abstract
+
+A Smart Halal System Based on Blockchain and Machine Learning for Process Optimization and Fraud Detection
+
+<https://doi.org/10.29207/resti.v10i6.6809>
+
 2026-12-24 · materials · abstract
 
 Cross-Geometry Transferability Assessment of Universal Machine Learning Interatomic Potentials: From Bulk Materials to Atomic Nanowires
@@ -59,6 +65,12 @@ When Innovation Benchmarks Disagree: Reported Barriers to AI Adoption in Europea
 Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design
 
 <https://arxiv.org/abs/2612.37870>
+
+2026-12-22 · physical · abstract
+
+DoRobot Studio
+
+<https://doi.org/10.31224/9160>
 
 2026-12-22 · materials · abstract
 
