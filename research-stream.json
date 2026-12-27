@@ -60,7 +60,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-25",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "0ef3fc8292e03a289956411799b31e2bdd51a8d24b8e6eb7730277d1ece6fa76",
    "version": 2
   },
@@ -129,7 +129,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-26",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "50d27ffd9275575666464480c7e3078a908c75bf873281d4c849330c78aacced",
    "version": 2
   },
@@ -193,7 +193,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-25",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "016b3e6a012913f89dcc9b7528354984f5e250aac24df9674a93128b5ae8a599",
    "version": 2
   },
@@ -267,7 +267,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-25",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "62fc8d0e74236d1d19c9c747e5064a3585e346cc367dbf848b9b7658850278b6",
    "version": 2
   },
@@ -407,7 +407,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-24",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "be99dab9a6178caa2a7934808f248b56159043a251a9ae55cac732c8c2e06f1e",
    "version": 2
   },
@@ -475,7 +475,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-23",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "1ab9a4f671f4a9db3999760b53c5373c92c59b76e9df009691de5f56a087593a",
    "version": 2
   },
@@ -550,7 +550,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-23",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "dbe46bf70bfd2346ac257288ede2cc89abe9872a29cbb577c5b9761b93e46899",
    "version": 2,
    "analysis": {
@@ -668,7 +668,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-23",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "00e1af769f5a17422f17b9d8ffc9cc57eeeb596220c373333246820b2800e28e",
    "version": 2
   },
@@ -683,7 +683,7 @@
     "Sulman Saeed"
    ],
    "institution": "",
-   "source": "Crossref · AI adoption manufacturing tacit knowledge",
+   "source": "Crossref · industrial AI manufacturing field experiment productivity",
    "venue": "",
    "date": "2026-12-22",
    "event_date": null,
@@ -725,7 +725,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-23",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "b662acfd7c5adee9584db1fe3de9ee18077042f8ac0684328f9bd482d8737242",
    "version": 2,
    "analysis": {
@@ -831,7 +831,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-24",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "c533d75e2c3d80b4433efb9c441def76e48f1317b1f8e3ba9d627e328f1719bc",
    "version": 2
   },
@@ -976,7 +976,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-23",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "3711bc9d443469fb69e5adb7204f3685ed3ac6cb9c1932680f846afa3264c4db",
    "version": 2
   },
@@ -1046,7 +1046,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-23",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "29540770b73b689dc467e4dd470de000234667f8972c6552aafe18fbeb7b5baf",
    "version": 2
   },
@@ -1113,7 +1113,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-23",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "ef6566e3856f4a2c42cf902969f18c7e96630096e9bca3e305aec2cdb04c2155",
    "version": 2
   },
@@ -1180,7 +1180,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-23",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "e20227d48579cd5e0312865ed6f5dafe0f4a02e6b3ec46134c5d37743e9d5bdb",
    "version": 2,
    "analysis": {
@@ -1345,7 +1345,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-23",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "df0d35d334bd0e910eb1a8ae14401a67702454f62b078a3ec788ce83c568cc0c",
    "version": 2
   },
@@ -1408,7 +1408,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-23",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "5c0af263a2f5d41207136c7d8161fe849f09131c09890eef83ceabedb52bfd07",
    "version": 2
   },
@@ -1482,7 +1482,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-23",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "77d609460000fdbbdee8d51d7094aa3d5ee596022695a53b7852ef895801c5e7",
    "version": 2,
    "analysis": {
@@ -1599,7 +1599,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-23",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "f111c17ef355fd13e407447e4492c08a78369f950c65ee54773dad046124366e",
    "version": 2
   },
@@ -1668,7 +1668,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-23",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "76b39e9613c0d25f727095c15513c491e731e93aad8f2a01aaaaf91100ba3c25",
    "version": 2
   },
@@ -2403,7 +2403,7 @@
    "lane": "perspective",
    "status": "stream",
    "first_seen": "2026-12-23",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "d32ef6dd4b9abe3cd9bf8e38b9dcfdc91c5c665fcc2b268abddbb348dbb97708",
    "version": 2,
    "analysis": {
@@ -3274,7 +3274,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-21",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "5d86dc7f732d10bf3b4037cb554374ceb096c3aa69a4eae5d33f1d03f5df17e1",
    "version": 2,
    "archive": "2026-12-21"
@@ -4281,7 +4281,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-21",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "661a54200ed3aab4041e12168b47b4d083a41e605100af525168820358a57933",
    "version": 2,
    "archive": "2026-12-21"
@@ -4551,7 +4551,7 @@
    "lane": "perspective",
    "status": "stream",
    "first_seen": "2026-12-23",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "390964b102856a984d791c1ca32b8d39c538d98c1e12d164480d22bee1c71a19",
    "version": 2
   },
@@ -4813,7 +4813,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-14",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "be8b7db4ba79cd56a3db76a0051d6b6ad7682245a532b604ec0a7a6cee00dfb4",
    "version": 2,
    "archive": "2026-12-14"
@@ -5757,7 +5757,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-14",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "96680074e877efa95ea6900eac2b682c6cec6b9d768b21a62e19545964491aa6",
    "version": 2,
    "archive": "2026-12-14"
@@ -7740,7 +7740,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-07",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "2989c995170d459f61ec252762f1779f20ad39e8057839e12dc19c166afefcdd",
    "version": 2,
    "archive": "2026-12-07"
@@ -7806,7 +7806,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-12-07",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "11101ee4332a52b70fb3973a8e121b02dfab8e822e35822f946c1a9f055f3a53",
    "version": 2,
    "archive": "2026-12-07"
@@ -9375,7 +9375,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-11-16",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "9103ce5a9ce59f4556c41d663780c11a6bcfcc3e9874507d348079c5b30a54b1",
    "version": 2,
    "archive": "2026-11-16"
@@ -10198,7 +10198,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-11-09",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "d1bc35d16956433c1ab9ce42f429dddd845ecf6870469d920a7cc38a8079ac58",
    "version": 2,
    "archive": "2026-11-09"
@@ -10541,7 +10541,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "ffba379882b88b8f62492ed20d88c48a8a9bd4bb03f7777e233120c2bd6a156c",
    "version": 2,
    "archive": "2026-11-02"
@@ -10676,7 +10676,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-11-02",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "cec14b1ef987537a9a595fa6e4e39c4143ef6baea3af32d3b80f41012fc692db",
    "version": 2,
    "archive": "2026-11-02"
@@ -11235,7 +11235,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-10-26",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "a600a181918eb5cda99a592523fbe3b6fd3557b83a6fdbedae16f75d9908d188",
    "version": 2,
    "archive": "2026-10-26"
@@ -11301,7 +11301,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-10-26",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "80f8a0a1a68f4b183c72bb716d5449694bb41291d5a2a3473f2feac75f301efe",
    "version": 2,
    "archive": "2026-10-26"
@@ -11657,7 +11657,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-10-19",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "2e07c2777aecfbea5291246d5dd2305807c225574eb6d12f24bc1b6a3d88a6f5",
    "version": 2,
    "archive": "2026-10-19"
@@ -11799,7 +11799,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-10-19",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "9ea18e5dcdf8958d95e5017ef94d4bb174ae7aab9e61cace348ab95adb514c8a",
    "version": 2,
    "archive": "2026-10-19"
@@ -11935,7 +11935,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-10-12",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "16bcca59d275d2549e044df0bc8462b361d29675c34ca0f51610339d66ee1f25",
    "version": 2,
    "archive": "2026-10-12"
@@ -12006,7 +12006,7 @@
    "lane": "research",
    "status": "stream",
    "first_seen": "2026-10-11",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "bed8493a9bf0e285cd76c2cbf502a6d0f4286494802245fd47539ccc2f36bf4a",
    "version": 2,
    "archive": "2026-10-11"
@@ -12338,7 +12338,7 @@
    "lane": "perspective",
    "status": "stream",
    "first_seen": "2026-12-23",
-   "last_checked": "2026-12-26T12:39:27+01:00",
+   "last_checked": "2026-12-27T12:46:35+01:00",
    "hash": "d4c03adfdcfd3c747305257cdf37644d722f7b4c0e7fa4fd98717aecc127e9a9",
    "version": 2
   }
