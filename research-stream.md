@@ -1,5 +1,41 @@
 # AIM4R · Research stream
 
+2026-12-29 · materials · abstract
+
+SMILES-Driven Machine Learning Prediction of Dielectric Constant for Chemical and Materials Screening
+
+<https://doi.org/10.66248/cumfad.1970938>
+
+2026-12-28 · materials · abstract
+
+Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model
+
+<https://arxiv.org/abs/2612.44665>
+
+2026-12-28 · physical · abstract
+
+SimFoundry: Closed-Loop Simulation Generation with Embodied Program Validation
+
+<https://arxiv.org/abs/2612.44077>
+
+2026-12-28 · physical · partial text
+
+10 most popular robotics stories of 2026
+
+<https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026>
+
+2026-12-27 · physical · abstract
+
+VGN: Value-Guided Navigation from RGB for Robot Motion Planning
+
+<https://arxiv.org/abs/2612.43132>
+
+2026-12-26 · science · abstract
+
+Late indica rice price forecasts through Gaussian process regression based machine learning models tuned with Bayesian optimization
+
+<https://doi.org/10.1142/s2661335226500127>
+
 2026-12-25 · manufacturing · abstract
 
 Machine Learning-Assisted Reaction Kinetics and Process Optimization for Continuous-Flow Chemical Manufacturing: A Comparative Study of Arrhenius, Random Forest, XGBoost, CatBoost, and Hybrid Kinetic–XGBoost Models
@@ -12,11 +48,29 @@ A Smart Halal System Based on Blockchain and Machine Learning for Process Optimi
 
 <https://doi.org/10.29207/resti.v10i6.6809>
 
+2026-12-25 · physical · abstract
+
+JoyBench 1.0: A Benchmark and Paired Egocentric Dataset for Long-Horizon Robotic Manipulation
+
+<https://arxiv.org/abs/2612.41875>
+
 2026-12-24 · materials · abstract
 
 Cross-Geometry Transferability Assessment of Universal Machine Learning Interatomic Potentials: From Bulk Materials to Atomic Nanowires
 
 <https://doi.org/10.1021/acsanm.6c03788>
+
+2026-12-24 · physical · abstract
+
+The Laboratory as a World Model: An Agentic Physical AI Platform for Science
+
+<https://arxiv.org/abs/2612.43759>
+
+2026-12-24 · physical · abstract
+
+RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents
+
+<https://arxiv.org/abs/2612.41437>
 
 2026-12-24 · materials · abstract
 
