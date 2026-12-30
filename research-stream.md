@@ -1,10 +1,34 @@
 # AIM4R · Research stream
 
+2026-12-30 · science · abstract
+
+Validation-guided active learning for scientific machine learning under hidden distribution shift
+
+<https://doi.org/10.1007/s40747-026-02584-x>
+
+2026-12-29 · materials · abstract
+
+Thermal-Signature-Informed Machine Learning and Optimization of Laser-Cladded NiCrBSi/WC Composite Coatings
+
+<https://doi.org/10.3390/jmmp0004758996>
+
 2026-12-29 · materials · abstract
 
 SMILES-Driven Machine Learning Prediction of Dielectric Constant for Chemical and Materials Screening
 
 <https://doi.org/10.66248/cumfad.1970938>
+
+2026-12-29 · materials · abstract
+
+Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential
+
+<https://arxiv.org/abs/2612.46237>
+
+2026-12-29 · physical · abstract
+
+Marker-Free Infrastructure-Based Localization of Multiple Ground Robots with Two Stereo Depth Cameras
+
+<https://arxiv.org/abs/2612.46003>
 
 2026-12-28 · materials · abstract
 
