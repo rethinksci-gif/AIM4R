@@ -18,12 +18,12 @@ description: AI, Materials & the Physical World · RethinkSciLab
     {% assign path = '/notes/batch-' | append: language | append: '.html' | relative_url %}
     <div class="lead-copy">
       <div class="kicker">{% if zh %}专题文章　/　材料智能{% else %}Feature　/　Materials intelligence{% endif %}</div>
-      <h1><a href="{{ path }}">{% if zh %}换一批原料，<br>模型还准吗？{% else %}New batch, same accuracy?{% endif %}</a></h1>
+      <h1><a href="{{ path }}">{% if zh %}换一批原料，模型还准吗？{% else %}New batch, same accuracy?{% endif %}</a></h1>
       <p>{% if zh %}同一组再生骨料混凝土数据，从随机划分改为留出整篇文献，预测误差从 3.55 MPa 升到 7.63 MPa。这对再生塑料的来料验收意味着什么？{% else %}Holding out entire publications instead of random records raised error on a recycled concrete dataset from 3.55 to 7.63 MPa. What can that teach a buyer testing recycled plastics?{% endif %}</p>
       <a class="read-feature" href="{{ path }}">{% if zh %}阅读专题{% else %}Read the feature{% endif %} <span>→</span></a>
     </div>
     <figure>
-      <a href="{{ path }}" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/batch-1280.webp' | relative_url }}" srcset="{{ '/assets/batch-640.webp' | relative_url }} 640w, {{ '/assets/batch-1280.webp' | relative_url }} 1280w" sizes="(max-width:740px) 92vw, (max-width:1250px) 47vw, 600px" width="1280" height="853" fetchpriority="high" alt=""></a>
+      <a href="{{ path }}" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/batch-1280.webp' | relative_url }}" srcset="{{ '/assets/batch-640.webp' | relative_url }} 640w, {{ '/assets/batch-1280.webp' | relative_url }} 1280w" sizes="(max-width:959px) 92vw, (max-width:1565px) 49vw, 757px" width="1280" height="853" fetchpriority="high" alt=""></a>
       <figcaption>{% if zh %}AI 生成概念图{% else %}AI-generated illustration{% endif %}</figcaption>
     </figure>
   </section>
