@@ -1,10 +1,34 @@
 # AIM4R · Research stream
 
+2026-12-31 · manufacturing · abstract
+
+Prediction of Injection Molding Process Parameters from Multi Sensor Data with Multicollinearity Mitigation
+
+<https://doi.org/10.7469/jksqm.2026.54.4.773>
+
+2026-12-31 · manufacturing · abstract
+
+Explainable AI for Dynamic Production Scheduling in Smart Manufacturing: Benchmark Evidence and Implications for Digital Twins
+
+<https://doi.org/10.63084/algora.v3i2.147>
+
 2026-12-30 · science · abstract
 
 Validation-guided active learning for scientific machine learning under hidden distribution shift
 
 <https://doi.org/10.1007/s40747-026-02584-x>
+
+2026-12-30 · physical · abstract
+
+Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation
+
+<https://arxiv.org/abs/2612.48815>
+
+2026-12-30 · manufacturing · abstract
+
+Learning-augmented robotic automation for real-world manufacturing
+
+<https://doi.org/10.1038/s41467-026-79488-4>
 
 2026-12-29 · materials · abstract
 
