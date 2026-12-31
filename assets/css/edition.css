@@ -1,6 +1,5 @@
 /* Type, page measure and editorial colours */
 :root {
-  --gutter:max(5.5vw, (100vw - 1140px)/2);
   --hot:#f05222;
   --display:Georgia,"Songti SC","STSong","Noto Serif CJK SC",serif;
 }
@@ -31,47 +30,46 @@ body{font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC
 .find{display:grid;place-items:center;min-height:36px}
 .reading-settings summary{font:18px/1.2 Georgia,serif;border:0;padding:7px 0}
 .home-page .main-content{font-size:calc(var(--body-size) - 2px)}
-.lead-story,.journal-grid,.about-journal,.reading-grid,.library-heading,.legacy-log{margin-inline:var(--gutter)}
-.lead-story{display:grid;grid-template-columns: .87fr 1.13fr;gap:6%;align-items:center;margin-block:clamp(32px,3.8vw,56px) 42px}
+.lead-story{display:grid;grid-template-columns: minmax(0,9fr) minmax(0,11fr);gap:var(--column-gap);align-items:center;margin-block:var(--section-gap)}
+.lead-story > *, .highlights a > *, .journal-grid .series a > *{min-width:0}
 .lead-copy{padding-bottom:8px}
 .kicker,.highlights small,.series small,.section-top time{font:500 13px/1.5 "SFMono-Regular",Consolas,monospace;letter-spacing:.03em}
 .kicker{display:flex;align-items:center;gap:10px;color:var(--accent)}
 .kicker::before{content:'';width:8px;height:8px;background:var(--hot);border-radius:50%}
-.lead-copy h1{font:700 clamp(38px,4.35vw,62px)/1.23 var(--display);letter-spacing:-.025em;margin:18px 0;text-wrap:balance}
-.lead-copy:lang(en) h1{font:500 clamp(50px,5.2vw,76px)/1.03 Georgia,serif;letter-spacing:-.05em;text-wrap:balance}
-.lead-copy p{font-size:var(--body-size);line-height:1.8;color:var(--muted);margin:0 0 22px;max-width:26em;text-wrap:pretty}
+.lead-copy h1{font:700 clamp(38px,4.6vw,72px)/1.16 var(--display);letter-spacing:-.025em;margin:18px 0;text-wrap:balance}
+.lead-copy:lang(en) h1{font:500 clamp(38px,5vw,76px)/1.08 Georgia,serif;letter-spacing:-.05em;text-wrap:balance}
+.lead-copy p{font-size:var(--body-size);line-height:1.72;color:var(--muted);margin:0 0 22px;max-width:32em;text-wrap:pretty}
 .lead-story a,.journal-grid a{text-decoration:none}
 .read-feature{display:inline-flex;align-items:center;gap:18px;font-size:.96em;font-weight:600;border-bottom:1px solid;padding-bottom:4px}
 .read-feature span{font-size:20px;line-height:1;color:var(--accent)}
 .lead-story figure{margin:0;position:relative}
 .lead-story img{width:100%;height:auto;display:block}
-.lead-story figcaption{position:absolute;bottom:8px;right:9px;color:white;background:#191918b3;font-size:10px;padding:2px 6px}
-.journal-grid{display:grid;grid-template-columns:minmax(0,1.87fr) minmax(0,1fr);gap:clamp(36px,4vw,56px);margin-bottom:52px}
+.lead-story figcaption{max-width:100%;position:absolute;bottom:8px;right:9px;color:white;background:#191918b3;font-size:10px;padding:2px 6px}
+.journal-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:var(--column-gap);margin-bottom:var(--section-gap)}
 .journal-grid>section,.journal-grid>aside{border-top:2px solid var(--ink);padding:0;border-bottom:none;min-width:0}
 .journal-grid h2::before{content:"";display:inline-block;width:4px;height:.85em;margin-right:.45em;background:var(--hot);vertical-align:-.02em}
 .section-top{display:flex;flex-wrap:wrap;align-items:center;gap:18px;border-bottom:1px solid var(--line)}
-.journal-grid h2{font:700 1.55em/1.25 var(--display);margin:0;letter-spacing:-.02em;padding-block:19px}
+.journal-grid h2{font:700 clamp(28px,2.2vw,36px)/1.2 var(--display);margin:0;letter-spacing:-.02em;padding-block:19px}
 .section-top time,.number,.series small{color:var(--muted)}
 .full-brief{margin-left:auto;font-size:.9em}
 .highlights{list-style:none;padding:0;margin:0 0 18px}
-.highlights a{display:grid;grid-template-columns:2.4em 1fr;padding-block:21px;border-bottom:1px solid var(--line)}
+.highlights a{display:grid;grid-template-columns:2.4em minmax(0,1fr);padding-block:21px;border-bottom:1px solid var(--line)}
 .number{font:italic 1.2em/1.3 Georgia,serif}
 .highlights small{color:var(--accent)}
-.highlights h3,.journal-grid .series strong,.article-heading h1,.issue-title{text-wrap:balance;overflow-wrap:anywhere}
-.highlights h3{margin:6px 0;font:700 1.32em/1.5 var(--display);letter-spacing:-.015em}
-.highlights p{margin:0;line-height:1.75;text-wrap:pretty;color:var(--muted);font-size:.96em}
+.highlights h3,.journal-grid .series strong,.article-heading h1,.issue-title{text-wrap:balance;overflow-wrap:break-word}
+.highlights h3{margin:6px 0;font:700 clamp(1.25em,1.65vw,1.5em)/1.36 var(--display);letter-spacing:-.015em}
+.highlights p{margin:0;line-height:1.75;text-wrap:pretty;color:var(--muted);font-size:1.0625em}
 .journal-grid .series a{display:flex;align-items:center;gap:16px;padding:22px 0;line-height:1.55}
-.journal-grid .series svg{width:25%;flex-shrink:0;background:var(--surface)}
+.journal-grid .series svg{width:min(25%,124px);flex-shrink:0;background:var(--surface)}
 .journal-grid .series small{display:block;font-size:.78em;margin-bottom:5px}
-.journal-grid .series strong{display:block;font:700 1.1em/1.5 var(--display)}
+.journal-grid .series strong{display:block;font:700 1.25em/1.38 var(--display)}
 .past,.explore{font-size:.93em;font-weight:600}
 .lead-story a:hover,.journal-grid a:hover,.highlights a:hover h3,.about-journal a{color:var(--accent);text-decoration:none}
 .about-journal{padding:30px 0 42px;border-top:1px solid var(--line)}
 .about-journal p{color:var(--muted);margin:.4em 0;max-width:40em}
 .about-journal h2{font:700 1.3em/1.45 var(--display);margin:0}
-.signal-footer{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-start;background:var(--surface);color:var(--muted);font-size:13px;letter-spacing:0;padding:28px var(--gutter)}
+.signal-footer{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-start;color:var(--muted);border-top:1px solid var(--line);font-size:13px;letter-spacing:0;padding-block:28px}
 .signal-footer a:first-child{margin-right:auto}
-.article-shell{box-sizing:content-box;max-width:1050px;margin-inline:auto;grid-template-columns:210px minmax(0,740px);gap:70px;padding:58px 5%}
 .article-heading h1{font-family:var(--display);line-height:1.23;letter-spacing:-.025em;font-size:clamp(32px,3.5vw,50px)}
 .article-content h2,.archive-heading h2{font-family:var(--display);line-height:1.4}
 .article-content a,.article-toc a:hover{color:var(--accent)}
@@ -81,7 +79,7 @@ body{font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC
 .library-heading{padding:46px 0 26px}
 .library-heading h1{font:700 2.4em/1.25 var(--display);margin:0}
 .library-heading p{color:var(--muted);margin:8px 0}
-.reading-grid{display:grid;grid-template-columns:minmax(0,1fr) 22%;gap:5%}
+.reading-grid{display:grid;grid-template-columns:minmax(0,1fr) 24%;gap:var(--column-gap)}
 .reading-grid aside{min-width:0}
 .reading-grid aside details{border-block:1px solid var(--line);padding:16px 0;margin-top:8px}
 .reading-grid aside summary{cursor:pointer;font-weight:600}
@@ -119,35 +117,37 @@ body{font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC
  .reading-grid aside{padding-bottom:32px}
  .site-masthead{gap:16px}
  .publisher{display:none}
- .journal-grid{gap:4%;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
- .lead-story{gap:4%;grid-template-columns:1fr 1.1fr}
- .lead-copy p{font-size:calc(var(--body-size) - 2px);line-height:1.65}
  .lead-copy h1{margin:13px 0}
- .lead-copy:lang(en) h1{font-size:44px}
+ .section-top{gap:10px}
 }
-@media(max-width:900px){
+@media(max-width:959px){
+ .lead-story,.journal-grid{display:block}
+ .lead-copy p{max-width:100%;margin-bottom:16px}
+ .lead-story figure{margin-top:24px}
+ .journal-grid .series{margin-top:var(--section-gap)}
+ .lead-copy:lang(en) h1{font-size:clamp(38px,8vw,60px)}
+ .lead-copy h1{font-size:clamp(36px,7vw,56px)}
+ .article-shell{max-width:var(--reading-max-width)}
+ .article-body{margin-inline:auto}
  .article-shell{display:block}
  .article-sidebar{position:static;max-height:none}
 }
-@media(max-width:740px){
+@media(max-width:767px){
  .site-masthead{gap:14px;padding-block:10px 0;flex-wrap:wrap}
  .wordmark{font-size:29px;margin-right:auto}
  .site-masthead .sections{width:100%;margin:0;order:5;gap:6px;padding:0;justify-content:space-between;font-size:14px;border-top:1px solid var(--line)}
  .site-masthead .sections a{display:flex;align-items:center;min-height:44px}
  .language-switch button{min-height:40px;min-width:32px}
- .lead-story,.journal-grid{display:block}
  .lead-story{margin-block:24px 30px}
  .lead-story figure{max-width:100%;margin-top:20px}
  .lead-copy h1{font-size:clamp(35px,8.5vw,48px)}
- .lead-copy h1 br{display:none}
  .lead-copy:lang(en) h1{font-size:clamp(36px,10vw,50px)}
- .lead-copy p{margin-bottom:16px;max-width:100%}
  .lead-copy{padding-bottom:0}
  .journal-grid .series{margin-top:36px}
- .journal-grid h2{font-size:1.25em;padding:16px 0}
+ .journal-grid h2{font-size:1.5em;padding:16px 0}
  .section-top{gap:8px}
  .section-top time{font-size:11px}
- .highlights h3{font-size:1.13em}
+ .highlights h3{font-size:1.25em}
  .highlights a{grid-template-columns:1.9em minmax(0,1fr);padding:19px 0}
  .journal-grid .series svg{max-width:100px}
  .signal-footer a:first-child{flex-basis:100%}
@@ -162,10 +162,11 @@ body{font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC
  .lab .controls input{font-size:16px;padding-left:9px}
 }
 @media(max-width:560px){
- .lead-copy h1 br{display:block}
  .full-brief{font-size:13px}
 }
 @media(max-width:370px){
+ .site-masthead{gap:7px}
+ .language-switch{gap:4px}
  .site-masthead .sections{font-size:13px}
  .lab nav{font-size:12px}
  .section-top time{display:none}
@@ -178,7 +179,7 @@ body{font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC
 .source-row b{font-size:.85em}
 .partial{color:var(--warn)}
 .ok{color:var(--ok)}
-.browse{display:flex;flex-wrap:wrap;gap:12px 26px;margin-inline:var(--gutter);padding:22px 0;border-top:1px solid var(--line);font-size:.92em}
+.browse{display:flex;flex-wrap:wrap;gap:12px 26px;padding:22px 0;border-top:1px solid var(--line);font-size:.92em}
 .browse a{color:var(--muted);text-decoration:none}
 .browse a:hover,.past:hover,.full-brief:hover{color:var(--accent);text-decoration:underline}
 .issue-title{font:600 1.16em/1.5 var(--display)}
@@ -188,7 +189,7 @@ body{font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC
 .reading-grid aside button{line-height:1.55;font-size:.94em}
 .reading-grid aside p{margin:10px 0}
 .reading-grid aside summary{font-family:var(--display)}
-@media(max-width:740px){
+@media(max-width:767px){
  .article-shell{padding-top:22px}
  .article-sidebar{display:none}
  .article-heading{margin-bottom:18px;padding-bottom:15px}
