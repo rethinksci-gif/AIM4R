@@ -1,142 +1,10 @@
 # AIM4R · Research stream
 
-2026-12-31 · manufacturing · abstract
-
-Prediction of Injection Molding Process Parameters from Multi Sensor Data with Multicollinearity Mitigation
-
-<https://doi.org/10.7469/jksqm.2026.54.4.773>
-
-2026-12-31 · manufacturing · abstract
-
-Explainable AI for Dynamic Production Scheduling in Smart Manufacturing: Benchmark Evidence and Implications for Digital Twins
-
-<https://doi.org/10.63084/algora.v3i2.147>
-
-2026-12-30 · science · abstract
-
-Validation-guided active learning for scientific machine learning under hidden distribution shift
-
-<https://doi.org/10.1007/s40747-026-02584-x>
-
-2026-12-30 · physical · abstract
-
-Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation
-
-<https://arxiv.org/abs/2612.48815>
-
-2026-12-30 · manufacturing · abstract
-
-Learning-augmented robotic automation for real-world manufacturing
-
-<https://doi.org/10.1038/s41467-026-79488-4>
-
-2026-12-29 · materials · abstract
-
-Thermal-Signature-Informed Machine Learning and Optimization of Laser-Cladded NiCrBSi/WC Composite Coatings
-
-<https://doi.org/10.3390/jmmp0004758996>
-
-2026-12-29 · materials · abstract
-
-SMILES-Driven Machine Learning Prediction of Dielectric Constant for Chemical and Materials Screening
-
-<https://doi.org/10.66248/cumfad.1970938>
-
-2026-12-29 · materials · abstract
-
-Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential
-
-<https://arxiv.org/abs/2612.46237>
-
-2026-12-29 · physical · abstract
-
-Marker-Free Infrastructure-Based Localization of Multiple Ground Robots with Two Stereo Depth Cameras
-
-<https://arxiv.org/abs/2612.46003>
-
-2026-12-28 · materials · abstract
-
-Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model
-
-<https://arxiv.org/abs/2612.44665>
-
-2026-12-28 · physical · abstract
-
-SimFoundry: Closed-Loop Simulation Generation with Embodied Program Validation
-
-<https://arxiv.org/abs/2612.44077>
-
-2026-12-28 · physical · partial text
-
-10 most popular robotics stories of 2026
-
-<https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026>
-
-2026-12-27 · physical · abstract
-
-VGN: Value-Guided Navigation from RGB for Robot Motion Planning
-
-<https://arxiv.org/abs/2612.43132>
-
-2026-12-26 · science · abstract
-
-Late indica rice price forecasts through Gaussian process regression based machine learning models tuned with Bayesian optimization
-
-<https://doi.org/10.1142/s2661335226500127>
-
-2026-12-25 · manufacturing · abstract
-
-Machine Learning-Assisted Reaction Kinetics and Process Optimization for Continuous-Flow Chemical Manufacturing: A Comparative Study of Arrhenius, Random Forest, XGBoost, CatBoost, and Hybrid Kinetic–XGBoost Models
-
-<https://doi.org/10.37082/ijirmps.v14.i6.233258>
-
-2026-12-25 · manufacturing · abstract
-
-A Smart Halal System Based on Blockchain and Machine Learning for Process Optimization and Fraud Detection
-
-<https://doi.org/10.29207/resti.v10i6.6809>
-
-2026-12-25 · physical · abstract
-
-JoyBench 1.0: A Benchmark and Paired Egocentric Dataset for Long-Horizon Robotic Manipulation
-
-<https://arxiv.org/abs/2612.41875>
-
-2026-12-24 · materials · abstract
-
-Cross-Geometry Transferability Assessment of Universal Machine Learning Interatomic Potentials: From Bulk Materials to Atomic Nanowires
-
-<https://doi.org/10.1021/acsanm.6c03788>
-
-2026-12-24 · physical · abstract
-
-The Laboratory as a World Model: An Agentic Physical AI Platform for Science
-
-<https://arxiv.org/abs/2612.43759>
-
-2026-12-24 · physical · abstract
-
-RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents
-
-<https://arxiv.org/abs/2612.41437>
-
-2026-12-24 · materials · abstract
-
-Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations
-
-<https://arxiv.org/abs/2612.40667>
-
 2026-12-23 · manufacturing · abstract
 
 Digital Twin–Enabled Predictive Maintenance in Manufacturing Facility Management: A Systematic Review, Research Gaps, and Future Directions
 
 <https://doi.org/10.59429/scr.v4i1.15748>
-
-2026-12-23 · physical · abstract
-
-IC$^2$: Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation
-
-<https://arxiv.org/abs/2612.38689>
 
 2026-12-22 · economics · abstract
 
@@ -162,18 +30,6 @@ When Innovation Benchmarks Disagree: Reported Barriers to AI Adoption in Europea
 
 <https://doi.org/10.20944/preprints202612.2380.v1>
 
-2026-12-22 · science · abstract
-
-Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design
-
-<https://arxiv.org/abs/2612.37870>
-
-2026-12-22 · physical · abstract
-
-DoRobot Studio
-
-<https://doi.org/10.31224/9160>
-
 2026-12-22 · materials · abstract
 
 Machine learning-based optimization of a hybrid laminated composite electric vehicle battery enclosure
@@ -197,12 +53,6 @@ Agentic AI in Manufacturing: A Critical Review and a Verification-Gated Autonomy
 EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works
 
 <https://arxiv.org/abs/2612.34004>
-
-2026-12-21 · materials · abstract
-
-Fullerene C 60 -Catalyzed Styrene Polymerization: A Virtual Analysis and Review Experiment
-
-<https://doi.org/10.20944/preprints202612.2273.v1>
 
 2026-12-21 · materials · abstract
 
@@ -246,35 +96,17 @@ Prediction of Electrical Characteristics and Inverse Process Optimization of VDM
 
 <https://doi.org/10.1088/2631-8695/aed10f>
 
-2026-12-20 · economics · abstract
-
-Productivity Dead-End When Not Everything We Value Can Be Produced: Long-Term Welfare with Scarce Assets and AI Acceleration
-
-<https://doi.org/10.65864/uuqyj1oec7>
-
 2026-12-20 · materials · abstract
 
 Large-scale Unified Integration and Structural Archive of Solid-State Electrolyte Databases Enabled by Retrieval-Augmented Generation (RAG)
 
 <https://arxiv.org/abs/2612.33421>
 
-2026-12-19 · physical · abstract
-
-Chapter 4: Artificial Intelligence and Machine Learning Approaches in Modern Robotic Systems
-
-<https://doi.org/10.68141/5y1wtt98>
-
 2026-12-19 · manufacturing · abstract
 
 Coverage-aware and process-informed sequential learning for filament width prediction in extrusion bioprinting
 
 <https://arxiv.org/abs/2612.32438>
-
-2026-12-19 · economics · abstract
-
-AI and Learning: Teacher AI Adoption and Student Achievement
-
-<https://doi.org/10.65864/xn4cpu8an7>
 
 2026-12-18 · materials · abstract
 
@@ -305,12 +137,6 @@ What Will Happen in AI in 2027? Eight Predictions from Stanford HAI Experts
 An Effective Energy Consumption Prediction Model in Robot-assisted Additive Manufacturing Using Physics-informed LSTM Neural Network
 
 <https://arxiv.org/abs/2612.28301>
-
-2026-12-17 · materials · abstract
-
-Machine Learning-Guided Design and Selection of Magnesium Alloys for Structural and Biomedical Applications
-
-<https://doi.org/10.3390/ma19245393>
 
 2026-12-17 · physical · abstract
 
