@@ -55,10 +55,10 @@
    ],
    "candidates": [
     "0c510d9bd20ec208",
+    "2af6fff8802db2ba",
+    "8636a4251abdb709",
     "085c042dea0cecad",
-    "a5b81df3b1651f11",
-    "32b48b3cccd9d61d",
-    "35b71d0ae26512e5"
+    "a5b81df3b1651f11"
    ]
   },
   "Q04": {
@@ -93,11 +93,11 @@
    "reviews": [],
    "related": [],
    "candidates": [
+    "2af6fff8802db2ba",
+    "8636a4251abdb709",
     "243ac6c76f2a4db0",
     "2ba46c1978c39cf6",
-    "32b48b3cccd9d61d",
-    "d790e9727e796c4b",
-    "9ac5fb2b47cf014e"
+    "32b48b3cccd9d61d"
    ]
   },
   "Q07": {
@@ -200,11 +200,11 @@
     "e77e3a85e59dbea6"
    ],
    "candidates": [
+    "2af6fff8802db2ba",
+    "8636a4251abdb709",
     "243ac6c76f2a4db0",
     "2ba46c1978c39cf6",
-    "32b48b3cccd9d61d",
-    "d790e9727e796c4b",
-    "9ac5fb2b47cf014e"
+    "32b48b3cccd9d61d"
    ]
   },
   "Q12": {
@@ -267,11 +267,11 @@
    "reviews": [],
    "related": [],
    "candidates": [
+    "fc4ecdd67b74887d",
     "d7d5133e876499ee",
     "3d5673616db50bf3",
     "81c5f2acd6ad0638",
-    "55b5202616e3da4d",
-    "b5c193e6cae3abcd"
+    "55b5202616e3da4d"
    ]
   },
   "Q14": {
@@ -301,11 +301,11 @@
     "51dd749bfd9f4180"
    ],
    "candidates": [
+    "fc4ecdd67b74887d",
     "d7d5133e876499ee",
     "3d5673616db50bf3",
     "81c5f2acd6ad0638",
-    "55b5202616e3da4d",
-    "b5c193e6cae3abcd"
+    "55b5202616e3da4d"
    ]
   },
   "Q15": {
@@ -315,10 +315,10 @@
    "related": [],
    "candidates": [
     "0c510d9bd20ec208",
+    "2af6fff8802db2ba",
+    "8636a4251abdb709",
     "085c042dea0cecad",
-    "a5b81df3b1651f11",
-    "32b48b3cccd9d61d",
-    "35b71d0ae26512e5"
+    "a5b81df3b1651f11"
    ]
   }
  }
